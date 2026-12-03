@@ -1,0 +1,36 @@
+---
+import BaseHead from '../../components/BaseHead.astro';
+import Masthead from '../../components/Masthead.astro';
+import Footer from '../../components/Footer.astro';
+import { LOCALES, UI, type Locale } from '../../i18n';
+
+export function getStaticPaths() {
+  return LOCALES.map((lang) => ({ params: { lang } }));
+}
+
+const lang = Astro.params.lang as Locale;
+const ui = UI[lang];
+const equivalents = Object.fromEntries(LOCALES.map((l) => [l, `/${l}/about/`]));
+---
+
+<html lang={lang}>
+  <BaseHead
+    lang={lang}
+    title={`${ui.aboutTitle} · HubPunk`}
+    description={ui.aboutBody[0]}
+    path={`/${lang}/about/`}
+    alternates={LOCALES.map((l) => ({ lang: l, path: `/${l}/about/` }))}
+  />
+  <body>
+    <Masthead lang={lang} equivalents={equivalents} />
+    <main>
+      <div class="page-head">
+        <h1>{ui.aboutTitle}</h1>
+      </div>
+      <div class="prose">
+        {ui.aboutBody.map((p) => <p>{p}</p>)}
+      </div>
+    </main>
+    <Footer lang={lang} />
+  </body>
+</html>

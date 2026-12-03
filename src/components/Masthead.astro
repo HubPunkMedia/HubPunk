@@ -1,0 +1,55 @@
+---
+import { CATEGORIES, LOCALES, UI, type Locale } from '../i18n';
+import { sectionPath } from '../lib/articles';
+
+interface Props {
+  lang: Locale;
+  equivalents?: Partial<Record<Locale, string>>;
+  currentSection?: string;
+}
+
+const { lang, equivalents = {}, currentSection } = Astro.props;
+const ui = UI[lang];
+const today = new Intl.DateTimeFormat(lang === 'es' ? 'es-ES' : 'en-US', {
+  weekday: 'long',
+  day: 'numeric',
+  month: 'long',
+  year: 'numeric',
+  timeZone: 'UTC',
+}).format(new Date());
+---
+
+<header class="masthead">
+  <div class="wrap masthead-top">
+    <span class="mono">{today}</span>
+    <div class="lang-switch" aria-label={ui.switchLang}>
+      {
+        LOCALES.map((l) => (
+          <a href={equivalents[l] ?? `/${l}/`} aria-current={l === lang ? 'true' : undefined} hreflang={l}>
+            {l.toUpperCase()}
+          </a>
+        ))
+      }
+    </div>
+  </div>
+  <div class="wrap masthead-main">
+    <a class="brand" href={`/${lang}/`}>
+      <img src="/brand/hubpunk-avatar.png" alt="" width="52" height="52" />
+      <span>
+        <span class="wordmark">HUBPUNK</span>
+        <br />
+        <span class="tagline">{ui.tagline}</span>
+      </span>
+    </a>
+    <nav>
+      {
+        CATEGORIES.map((c) => (
+          <a href={sectionPath(lang, c)} aria-current={currentSection === c ? 'page' : undefined}>
+            {ui.sections[c]}
+          </a>
+        ))
+      }
+      <a href={`/${lang}/about/`}>{ui.about}</a>
+    </nav>
+  </div>
+</header>

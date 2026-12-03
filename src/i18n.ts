@@ -1,0 +1,110 @@
+export const LOCALES = ['es', 'en'] as const;
+export type Locale = (typeof LOCALES)[number];
+
+// Prepared for future expansion: add the locale to LOCALES, to astro.config i18n
+// and sitemap, and create src/content/articles/<locale>/ to activate it.
+export const PLANNED_LOCALES = ['es', 'en', 'fr', 'de', 'it', 'pt'] as const;
+
+export const LOCALE_NAMES: Record<string, string> = {
+  es: 'Español',
+  en: 'English',
+  fr: 'Français',
+  de: 'Deutsch',
+  it: 'Italiano',
+  pt: 'Português',
+};
+
+export const LOCALE_TAGS: Record<Locale, string> = {
+  es: 'es-ES',
+  en: 'en-US',
+};
+
+export const CATEGORIES = ['networks', 'quantum', 'computing', 'crypto', 'science'] as const;
+export type Category = (typeof CATEGORIES)[number];
+
+interface UIStrings {
+  tagline: string;
+  sections: Record<Category, string>;
+  sectionSlugs: Record<Category, string>;
+  latest: string;
+  moreNews: string;
+  readMore: string;
+  sources: string;
+  aiDisclosure: string;
+  byline: string;
+  about: string;
+  aboutTitle: string;
+  aboutBody: string[];
+  footerNote: string;
+  rss: string;
+  published: string;
+  updated: string;
+  allNews: string;
+  switchLang: string;
+  minutesRead: string;
+}
+
+export const UI: Record<Locale, UIStrings> = {
+  es: {
+    tagline: 'Redes · Quantum · Informática · Cripto · Ciencia',
+    sections: { networks: 'Redes', quantum: 'Quantum', computing: 'Informática', crypto: 'Cripto', science: 'Ciencia' },
+    sectionSlugs: { networks: 'redes', quantum: 'quantum', computing: 'informatica', crypto: 'cripto', science: 'ciencia' },
+    latest: 'Última hora',
+    moreNews: 'Más noticias',
+    readMore: 'Leer más',
+    sources: 'Fuentes',
+    aiDisclosure:
+      'Contenido e imagen generados por IA y verificados contra las fuentes citadas. HubPunk declara su uso de IA en cada artículo.',
+    byline: 'Redacción HubPunk · IA',
+    about: 'Nosotros',
+    aboutTitle: 'Qué es HubPunk',
+    aboutBody: [
+      'HubPunk es un periódico digital sobre redes, computación cuántica, informática, criptoactivos y ciencia, publicado en español e inglés (francés, alemán, italiano y portugués en preparación).',
+      'Los artículos los redacta un agente de IA a partir de fuentes públicas, que se citan al pie de cada pieza. Ningún contenido se publica sin referencia verificable.',
+      'El proyecto es open-source: el sitio se genera con Astro y cada artículo queda versionado en Git, de modo que cualquier corrección es auditable y reversible.',
+      '¿Detectas un error? Escríbenos y lo corregimos con nota de cambios visible.',
+    ],
+    footerNote: 'Noticias generadas con IA · fuentes citadas · open-source',
+    rss: 'RSS',
+    published: 'Publicado',
+    updated: 'Actualizado',
+    allNews: 'Portada',
+    switchLang: 'Idioma',
+    minutesRead: 'min de lectura',
+  },
+  en: {
+    tagline: 'Networks · Quantum · Computing · Crypto · Science',
+    sections: { networks: 'Networks', quantum: 'Quantum', computing: 'Computing', crypto: 'Crypto', science: 'Science' },
+    sectionSlugs: { networks: 'networks', quantum: 'quantum', computing: 'computing', crypto: 'crypto', science: 'science' },
+    latest: 'Latest',
+    moreNews: 'More news',
+    readMore: 'Read more',
+    sources: 'Sources',
+    aiDisclosure:
+      'AI-generated content and image, checked against the cited sources. HubPunk discloses its use of AI on every article.',
+    byline: 'HubPunk Desk · AI',
+    about: 'About',
+    aboutTitle: 'What is HubPunk',
+    aboutBody: [
+      'HubPunk is a digital newspaper about networks, quantum computing, computing, cryptoassets and science, published in Spanish and English (French, German, Italian and Portuguese in preparation).',
+      'Articles are written by an AI agent from public sources, cited at the foot of every piece. Nothing is published without a verifiable reference.',
+      'The project is open-source: the site is built with Astro and every article is versioned in Git, so any correction is auditable and reversible.',
+      'Spot an error? Write to us and we will fix it with a visible change note.',
+    ],
+    footerNote: 'AI-generated news · cited sources · open-source',
+    rss: 'RSS',
+    published: 'Published',
+    updated: 'Updated',
+    allNews: 'Front page',
+    switchLang: 'Language',
+    minutesRead: 'min read',
+  },
+};
+
+export function isLocale(value: string): value is Locale {
+  return (LOCALES as readonly string[]).includes(value);
+}
+
+export function sectionFromSlug(lang: Locale, slug: string): Category | undefined {
+  return CATEGORIES.find((c) => UI[lang].sectionSlugs[c] === slug);
+}

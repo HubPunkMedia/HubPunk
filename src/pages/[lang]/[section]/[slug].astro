@@ -1,0 +1,83 @@
+---
+import { render } from 'astro:content';
+import BaseHead from '../../../components/BaseHead.astro';
+import Masthead from '../../../components/Masthead.astro';
+import Footer from '../../../components/Footer.astro';
+import { LOCALES, UI, type Locale } from '../../../i18n';
+import {
+  articlePath,
+  formatDate,
+  langOf,
+  publishedArticles,
+  readingMinutes,
+  translationOf,
+} from '../../../lib/articles';
+
+export async function getStaticPaths() {
+  const all = await publishedArticles();
+  return all.map((article) => {
+    const lang = langOf(article);
+    return {
+      params: {
+        lang,
+        section: UI[lang].sectionSlugs[article.data.category],
+        slug: article.id.split('/').slice(1).join('/'),
+      },
+      props: { article, all },
+    };
+  });
+}
+
+const { article, all } = Astro.props;
+const lang = langOf(article);
+const ui = UI[lang];
+const { title, description, category, pubDate, updatedDate, sources, image, imageAlt } = article.data;
+const { Content } = await render(article);
+const translations = LOCALES.map((l) => translationOf(article, all, l)).filter(Boolean);
+const alternates = translations.map((t) => ({ lang: langOf(t), path: articlePath(t) }));
+const equivalents = Object.fromEntries(
+  LOCALES.map((l) => {
+    const t = translationOf(article, all, l);
+    return [l, t ? articlePath(t) : `/${l}/`];
+  }),
+);
+---
+
+<html lang={lang}>
+  <BaseHead lang={lang} title={`${title} · HubPunk`} description={description} path={articlePath(article)} alternates={alternates} ogImage={image} />
+  <body>
+    <Masthead lang={lang} equivalents={equivalents} currentSection={category} />
+    <main>
+      <article class="article">
+        <span class={`badge ${category}`}>{ui.sections[category]}</span>
+        <h1>{title}</h1>
+        <p class="dek">{description}</p>
+        <div class="meta mono">
+          <span>{ui.byline}</span>
+          <span>{ui.published}: {formatDate(lang, pubDate)}</span>
+          {updatedDate && <span>{ui.updated}: {formatDate(lang, updatedDate)}</span>}
+          <span>{readingMinutes(article)} {ui.minutesRead}</span>
+        </div>
+        <div class="article-body">
+          <figure class="article-hero">
+            <img src={image} alt={imageAlt} />
+            <figcaption class="mono">{imageAlt} · HubPunk / IA</figcaption>
+          </figure>
+          <Content />
+        </div>
+        <section class="sources">
+          <h2>{ui.sources}</h2>
+          <ol>
+            {sources.map((s) => (
+              <li>
+                <a href={s.url} rel="noopener noreferrer">{s.title}</a>
+              </li>
+            ))}
+          </ol>
+        </section>
+        <p class="disclosure">{ui.aiDisclosure}</p>
+      </article>
+    </main>
+    <Footer lang={lang} />
+  </body>
+</html>

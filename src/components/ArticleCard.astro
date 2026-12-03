@@ -1,0 +1,43 @@
+---
+import { UI } from '../i18n';
+import { articlePath, formatDate, langOf, readingMinutes, type Article } from '../lib/articles';
+
+interface Props {
+  article: Article;
+  lead?: boolean;
+}
+
+const { article, lead = false } = Astro.props;
+const lang = langOf(article);
+const ui = UI[lang];
+const { title, description, category, pubDate, image } = article.data;
+const href = articlePath(article);
+---
+
+{
+  lead ? (
+    <article class="lead">
+      <img src={image} alt="" loading="lazy" />
+      <span class={`badge ${category}`}>{ui.sections[category]}</span>
+      <h2>
+        <a href={href}>{title}</a>
+      </h2>
+      <p>{description}</p>
+      <span class="meta mono">
+        {formatDate(lang, pubDate)} · {readingMinutes(article)} {ui.minutesRead}
+      </span>
+    </article>
+  ) : (
+    <article class="card">
+      <img src={image} alt="" loading="lazy" />
+      <span class={`badge ${category}`}>{ui.sections[category]}</span>
+      <h3>
+        <a href={href}>{title}</a>
+      </h3>
+      <p>{description}</p>
+      <span class="meta mono">
+        {formatDate(lang, pubDate)} · {readingMinutes(article)} {ui.minutesRead}
+      </span>
+    </article>
+  )
+}

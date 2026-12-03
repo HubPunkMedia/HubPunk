@@ -1,0 +1,49 @@
+---
+import BaseHead from '../../../components/BaseHead.astro';
+import Masthead from '../../../components/Masthead.astro';
+import Footer from '../../../components/Footer.astro';
+import ArticleCard from '../../../components/ArticleCard.astro';
+import { CATEGORIES, LOCALES, UI, type Locale } from '../../../i18n';
+import { publishedArticles, sectionPath } from '../../../lib/articles';
+
+export function getStaticPaths() {
+  return LOCALES.flatMap((lang) =>
+    CATEGORIES.map((category) => ({
+      params: { lang, section: UI[lang].sectionSlugs[category] },
+      props: { category },
+    })),
+  );
+}
+
+const { lang } = Astro.params;
+const { category } = Astro.props;
+const locale = lang as Locale;
+const ui = UI[locale];
+const articles = (await publishedArticles(locale)).filter((a) => a.data.category === category);
+const equivalents = Object.fromEntries(LOCALES.map((l) => [l, sectionPath(l, category)]));
+---
+
+<html lang={locale}>
+  <BaseHead
+    lang={locale}
+    title={`${ui.sections[category]} · HubPunk`}
+    description={`${ui.sections[category]} — HubPunk`}
+    path={sectionPath(locale, category)}
+    alternates={LOCALES.map((l) => ({ lang: l, path: sectionPath(l, category) }))}
+  />
+  <body>
+    <Masthead lang={locale} equivalents={equivalents} currentSection={category} />
+    <main>
+      <div class="page-head">
+        <h1>{ui.sections[category]}</h1>
+        <span class="mono">
+          {articles.length} {locale === 'es' ? (articles.length === 1 ? 'artículo' : 'artículos') : articles.length === 1 ? 'article' : 'articles'}
+        </span>
+      </div>
+      <div class="grid">
+        {articles.map((article) => <ArticleCard article={article} />)}
+      </div>
+    </main>
+    <Footer lang={locale} />
+  </body>
+</html>

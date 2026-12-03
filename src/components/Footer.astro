@@ -1,0 +1,21 @@
+---
+import { UI, type Locale } from '../i18n';
+
+interface Props {
+  lang: Locale;
+}
+
+const { lang } = Astro.props;
+const ui = UI[lang];
+---
+
+<footer>
+  <div class="wrap">
+    <span class="mono">© 2026 HubPunk · {ui.footerNote}</span>
+    <nav class="mono">
+      <a href={`/${lang}/about/`}>{ui.about}</a>
+      <a href={`/${lang}/rss.xml`}>{ui.rss}</a>
+      <a href="https://x.com/hubpunkmedia">@hubpunkmedia</a>
+    </nav>
+  </div>
+</footer>
