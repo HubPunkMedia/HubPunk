@@ -28,16 +28,21 @@ No toca artículos de noticias ni entradas diarias anteriores.
 
 ## 4. Viñeta (`comic`)
 
-- Estilo cómic de periódico tipo Dilbert: 3 paneles horizontales, línea clara, colores planos,
-  fondo blanco, chiste de ciencia/tecnología en el trabajo (laboratorio, servidores, gadgets…).
+- Estilo cómic de periódico tipo Dilbert: tira de 3 paneles apaisados en fila (proporción
+  total ≈ 3,75:1, altura ≈ 40 % del ancho), línea clara, colores planos, fondo blanco,
+  chiste de ciencia/tecnología en el trabajo (laboratorio, servidores, gadgets…).
+- Cada panel es UNA imagen independiente de 1280x1024 (5:4), sin borde de panel; el componente
+  los coloca en fila con separación negra. Genera los 3 paneles con la misma referencia y el
+  mismo estilo para que la tira sea coherente.
 - Protagonista OBLIGATORIO: **Dr. Punkarra**, el personaje de `public/brand/punk-scientist.png`
   (cresta cian, bata blanca sobre camiseta de grupo, gafas en la frente). Usa esa imagen como
   referencia en el generador para mantener el diseño idéntico en todas las viñetas.
 - El nombre es siempre «Dr. Punkarra» (igual en ES y EN); puede aparecer en globos o rótulos
   de la viñeta, pero nunca sustituye al diseño de referencia.
 - Diálogos cortos (≤ 6 palabras por globo), humor blanco, sin personas reales ni contenido ofensivo.
-- DOS imágenes por día, misma viñeta con diálogos en cada idioma:
-  `public/images/comic/<YYYY-MM-DD>-es.png` y `public/images/comic/<YYYY-MM-DD>-en.png` (1536x1024).
+- DOS tiras por día (ES y EN), cada una con 3 paneles = 6 imágenes:
+  `public/images/comic/<YYYY-MM-DD>-es-1.png` … `-es-3.png` y `-en-1.png` … `-en-3.png` (1280x1024 cada una).
+  Los arrays `comic.es` y `comic.en` del JSON listan las 3 rutas en orden de lectura.
 - `altEs` / `altEn`: descripción de la viñeta y del chiste en cada idioma.
 - Verifica que el texto renderizado en la imagen coincide exactamente con el guion;
   si sale mal escrito, regenera esa versión.

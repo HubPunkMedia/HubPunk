@@ -27,8 +27,16 @@
     }
   ],
   "comic": {
-    "es": "/images/comic/2026-12-03-es.png",
-    "en": "/images/comic/2026-12-03-en.png",
+    "es": [
+      "/images/comic/2026-12-03-es-1.png",
+      "/images/comic/2026-12-03-es-2.png",
+      "/images/comic/2026-12-03-es-3.png"
+    ],
+    "en": [
+      "/images/comic/2026-12-03-en-1.png",
+      "/images/comic/2026-12-03-en-2.png",
+      "/images/comic/2026-12-03-en-3.png"
+    ],
     "altEs": "Viñeta de tres paneles: un científico punk con cresta cian sostiene un matraz burbujeante; un colega pregunta «¿Es seguro?»; él responde «Es ciencia.»; tras una pequeña explosión, el colega sentencia «Entonces no.»",
     "altEn": "Three-panel strip: a punk scientist with a cyan mohawk holds a bubbling flask; a colleague asks «Is it safe?»; he answers «It's science.»; after a small explosion, the colleague deadpans «So that's a no.»"
   }

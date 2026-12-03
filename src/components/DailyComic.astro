@@ -12,12 +12,18 @@ const comic = daily.data.comic;
 ---
 
 <figure class="daily-comic">
-  <img
-    src={comic[lang]}
-    alt={lang === 'es' ? comic.altEs : comic.altEn}
-    width="1536"
-    height="1024"
-    loading="lazy"
-  />
+  <div class="panels">
+    {
+      comic[lang].map((src, i) => (
+        <img
+          src={src}
+          alt={lang === 'es' ? comic.altEs : comic.altEn}
+          width="1280"
+          height="1024"
+          loading={i === 0 ? 'eager' : 'lazy'}
+        />
+      ))
+    }
+  </div>
   <figcaption class="mono">{UI[lang].dailyComic} · {COMIC_HERO}</figcaption>
 </figure>

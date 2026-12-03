@@ -33,8 +33,8 @@ const daily = defineCollection({
       .min(2)
       .max(5),
     comic: z.object({
-      es: z.string(),
-      en: z.string(),
+      es: z.array(z.string()).length(3),
+      en: z.array(z.string()).length(3),
       altEs: z.string(),
       altEn: z.string(),
     }),
