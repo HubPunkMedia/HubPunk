@@ -1,7 +1,7 @@
 ---
 title: 'Wi-Fi 8: la fiabilidad se vende antes de que el estándar esté cerrado'
 description: 'Routers y pasarelas basados en borradores de Wi-Fi 8 llegan al mercado mientras el IEEE 802.11bn sigue resolviendo comentarios hacia 2028. Qué promete de verdad la ultra alta fiabilidad (UHR) y cómo separar el avance técnico del escaparate.'
-pubDate: 2026-12-03
+pubDate: 2026-12-03T17:26:26Z
 category: networks
 translationKey: wifi8-uhr
 image: /images/wifi8-uhr.png

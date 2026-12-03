@@ -11,7 +11,7 @@ Cada ejecución produce **un par de artículos nuevo (ES + EN)** con una imagen 
 ## 2. Archivos y frontmatter
 - `src/content/articles/es/<slug-es>.md` y `src/content/articles/en/<slug-en>.md` (slugs traducidos, kebab-case).
 - Frontmatter exacto del esquema (`src/content.config.ts`):
-  `title`, `description`, `pubDate` (hoy, UTC), `category`, `translationKey` (nuevo, compartido), `image: /images/<translationKey>.png`, `imageAlt` (traducido por idioma), `sources` (2 entradas `{title, url}`), `draft: false`.
+  `title`, `description`, `pubDate` (fecha y hora UTC de la ejecución, formato `YYYY-MM-DDTHH:MM:SSZ`; la portada ordena por hora, no solo por día), `category`, `translationKey` (nuevo, compartido), `image: /images/<translationKey>.png`, `imageAlt` (traducido por idioma), `sources` (2 entradas `{title, url}`), `draft: false`.
 - Cuerpo: **950–1100 palabras por idioma** (≈5 min a 200 ppm). Estructura: entradilla + 4–6 secciones `##` + como mucho una lista y una cita `>`.
 - ES en es-ES natural; EN en en-US natural (traducción de sentido, no literal). Sin palabras sueltas del otro idioma.
 

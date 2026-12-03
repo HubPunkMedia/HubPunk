@@ -1,7 +1,7 @@
 ---
 title: 'Wi-Fi 8: reliability is on sale before the standard is finished'
 description: '"Wi-Fi 8" routers and gateways built on drafts are reaching shelves while IEEE 802.11bn keeps resolving comments toward 2028. What ultra-high reliability (UHR) really promises, and how to separate engineering progress from shelf talk.'
-pubDate: 2026-12-03
+pubDate: 2026-12-03T17:26:26Z
 category: networks
 translationKey: wifi8-uhr
 image: /images/wifi8-uhr.png
