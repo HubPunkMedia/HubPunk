@@ -3,8 +3,12 @@ import BaseHead from '../../components/BaseHead.astro';
 import Masthead from '../../components/Masthead.astro';
 import Footer from '../../components/Footer.astro';
 import ArticleCard from '../../components/ArticleCard.astro';
+import DailyQuote from '../../components/DailyQuote.astro';
+import DailyComic from '../../components/DailyComic.astro';
+import DailyEvents from '../../components/DailyEvents.astro';
 import { LOCALES, UI, type Locale } from '../../i18n';
 import { publishedArticles } from '../../lib/articles';
+import { latestDaily } from '../../lib/daily';
 
 export function getStaticPaths() {
   return LOCALES.map((lang) => ({ params: { lang } }));
@@ -14,6 +18,7 @@ const lang = Astro.params.lang as Locale;
 const ui = UI[lang];
 const articles = await publishedArticles(lang);
 const [lead, ...rest] = articles;
+const daily = await latestDaily();
 const equivalents = Object.fromEntries(LOCALES.map((l) => [l, `/${l}/`]));
 ---
 
@@ -28,12 +33,15 @@ const equivalents = Object.fromEntries(LOCALES.map((l) => [l, `/${l}/`]));
   <body>
     <Masthead lang={lang} equivalents={equivalents} />
     <main>
+      {daily && <DailyQuote lang={lang} daily={daily} />}
       <span class="kicker">{ui.latest}</span>
       {lead && <ArticleCard article={lead} lead />}
+      {daily && <DailyComic lang={lang} daily={daily} />}
       <span class="kicker">{ui.moreNews}</span>
       <div class="grid">
         {rest.map((article) => <ArticleCard article={article} />)}
       </div>
+      {daily && <DailyEvents lang={lang} daily={daily} />}
     </main>
     <Footer lang={lang} />
   </body>

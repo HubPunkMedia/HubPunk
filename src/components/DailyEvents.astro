@@ -1,0 +1,30 @@
+---
+import { UI, type Locale } from '../i18n';
+import type { DailyEntry } from '../lib/daily';
+
+interface Props {
+  lang: Locale;
+  daily: DailyEntry;
+}
+
+const { lang, daily } = Astro.props;
+---
+
+<section class="daily-events">
+  <h2>{UI[lang].dailyEvents}</h2>
+  <ol>
+    {
+      daily.data.events.map((event) => (
+        <li>
+          <span class="mono year">{event.year}</span>
+          <span>
+            {event[lang]}{' '}
+            <a href={event.source} rel="noopener" aria-label={UI[lang].sources}>
+              ↗
+            </a>
+          </span>
+        </li>
+      ))
+    }
+  </ol>
+</section>

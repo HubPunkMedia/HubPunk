@@ -454,6 +454,84 @@ h3 {
   padding-block: 1rem 3rem;
 }
 
+/* Daily blocks */
+.daily-quote {
+  margin: 1.6rem 0 0;
+  padding: 0.9rem 1.2rem;
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--magenta);
+  border-radius: 6px;
+  background: var(--panel);
+}
+
+.daily-quote blockquote {
+  margin: 0.3rem 0 0;
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  line-height: 1.4;
+}
+
+.daily-quote figcaption {
+  margin-top: 0.4rem;
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+
+.daily-comic {
+  margin: 1.2rem 0;
+  padding: 0.5rem;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: #f2f2f2;
+}
+
+.daily-comic img {
+  display: block;
+  width: 100%;
+  border-radius: 4px;
+}
+
+.daily-comic figcaption {
+  margin-top: 0.4rem;
+  color: #444;
+}
+
+.daily-events {
+  margin: 2rem 0;
+  padding: 1.2rem;
+  border: 1px dashed var(--line);
+  border-radius: 6px;
+}
+
+.daily-events h2 {
+  margin: 0 0 0.8rem;
+  font-size: 1rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--cyan);
+}
+
+.daily-events ol {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.6rem;
+}
+
+.daily-events li {
+  display: flex;
+  gap: 0.8rem;
+  align-items: baseline;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.daily-events .year {
+  color: var(--magenta);
+  min-width: 3.2rem;
+}
+
 /* Footer */
 footer {
   border-top: 1px solid var(--line);

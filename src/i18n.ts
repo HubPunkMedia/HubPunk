@@ -42,6 +42,9 @@ interface UIStrings {
   allNews: string;
   switchLang: string;
   minutesRead: string;
+  dailyQuote: string;
+  dailyComic: string;
+  dailyEvents: string;
 }
 
 export const UI: Record<Locale, UIStrings> = {
@@ -71,6 +74,9 @@ export const UI: Record<Locale, UIStrings> = {
     allNews: 'Portada',
     switchLang: 'Idioma',
     minutesRead: 'min de lectura',
+    dailyQuote: 'La frase del día',
+    dailyComic: 'La viñeta del día',
+    dailyEvents: 'Efemérides · un día como hoy',
   },
   en: {
     tagline: 'Networks · Quantum · Computing · Gadgets · Crypto · Science',
@@ -98,6 +104,9 @@ export const UI: Record<Locale, UIStrings> = {
     allNews: 'Front page',
     switchLang: 'Language',
     minutesRead: 'min read',
+    dailyQuote: 'Quote of the day',
+    dailyComic: "Today's strip",
+    dailyEvents: 'On this day in science & tech',
   },
 };
 

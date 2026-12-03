@@ -18,4 +18,27 @@ const articles = defineCollection({
   }),
 });
 
-export const collections = { articles };
+const daily = defineCollection({
+  loader: glob({ pattern: '**/*.json', base: './src/content/daily' }),
+  schema: z.object({
+    date: z.coerce.date(),
+    quote: z.object({
+      es: z.string(),
+      en: z.string(),
+      author: z.string(),
+      source: z.string().url(),
+    }),
+    events: z
+      .array(z.object({ year: z.number().int(), es: z.string(), en: z.string(), source: z.string().url() }))
+      .min(2)
+      .max(5),
+    comic: z.object({
+      es: z.string(),
+      en: z.string(),
+      altEs: z.string(),
+      altEn: z.string(),
+    }),
+  }),
+});
+
+export const collections = { articles, daily };
