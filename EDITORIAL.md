@@ -3,7 +3,7 @@
 Cada ejecución produce **un par de artículos nuevo (ES + EN)** con una imagen héroe IA, y lo publica en `main`. Nada más.
 
 ## 1. Tema y fuentes
-- Elige un desarrollo verificable y reciente (≤ 7 días) en una de las secciones: `networks`, `quantum`, `computing`, `crypto`, `science`. Prioriza networks (~40% de las ejecuciones); rota el resto.
+- Elige un desarrollo verificable y reciente (≤ 7 días) en una de las secciones: `networks`, `quantum`, `computing`, `gadgets`, `crypto`, `science`. Prioriza networks (~40% de las ejecuciones); rota el resto.
 - Comprueba los `translationKey` existentes en `src/content/articles/` y no repitas tema ni clave.
 - Busca en la web y cita **2 fuentes reales y fiables** (blog oficial, paper, regulador, medio reputado) con URL comprobada. Prohibido inventar fuentes, cifras o citas.
 - Tono: riguroso y escéptico con el hype; explica el mecanismo, no solo el titular; cierra con qué métrica vigilar.
@@ -16,7 +16,7 @@ Cada ejecución produce **un par de artículos nuevo (ES + EN)** con una imagen 
 - ES en es-ES natural; EN en en-US natural (traducción de sentido, no literal). Sin palabras sueltas del otro idioma.
 
 ## 3. Imagen
-- Genera una ilustración 1536x1024, neón sobre fondo oscuro `#0a0a12`, cian `#00e5ff` y magenta `#ff2ec4`; acento ámbar `#ffb020` si es crypto, violeta `#a78bfa` si es science. Sin texto ni marcas de agua.
+- Genera una ilustración 1536x1024, neón sobre fondo oscuro `#0a0a12`, cian `#00e5ff` y magenta `#ff2ec4`; acento ámbar `#ffb020` si es crypto, violeta `#a78bfa` si es science, blanco `#e8e8f2` si es gadgets. Sin texto ni marcas de agua.
 - Guárdala en `public/images/<translationKey>.png`.
 
 ## 4. Verificación antes de publicar

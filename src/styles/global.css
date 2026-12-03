@@ -344,6 +344,11 @@ h3 {
   border-color: rgba(167, 139, 250, 0.4);
 }
 
+.badge.gadgets {
+  color: #e8e8f2;
+  border-color: rgba(232, 232, 242, 0.4);
+}
+
 .card .meta,
 .lead .meta {
   margin-top: auto;
