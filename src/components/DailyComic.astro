@@ -1,5 +1,5 @@
 ---
-import { UI, type Locale } from '../i18n';
+import { COMIC_HERO, UI, type Locale } from '../i18n';
 import type { DailyEntry } from '../lib/daily';
 
 interface Props {
@@ -19,5 +19,5 @@ const comic = daily.data.comic;
     height="1024"
     loading="lazy"
   />
-  <figcaption class="mono">{UI[lang].dailyComic}</figcaption>
+  <figcaption class="mono">{UI[lang].dailyComic} · {COMIC_HERO}</figcaption>
 </figure>

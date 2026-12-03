@@ -22,6 +22,8 @@ export const LOCALE_TAGS: Record<Locale, string> = {
 export const CATEGORIES = ['networks', 'quantum', 'computing', 'gadgets', 'crypto', 'science'] as const;
 export type Category = (typeof CATEGORIES)[number];
 
+export const COMIC_HERO = 'Dr. Punkarra';
+
 interface UIStrings {
   tagline: string;
   sections: Record<Category, string>;

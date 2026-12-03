@@ -30,9 +30,11 @@ No toca artículos de noticias ni entradas diarias anteriores.
 
 - Estilo cómic de periódico tipo Dilbert: 3 paneles horizontales, línea clara, colores planos,
   fondo blanco, chiste de ciencia/tecnología en el trabajo (laboratorio, servidores, gadgets…).
-- Protagonista OBLIGATORIO: el personaje de `public/brand/punk-scientist.png`
+- Protagonista OBLIGATORIO: **Dr. Punkarra**, el personaje de `public/brand/punk-scientist.png`
   (cresta cian, bata blanca sobre camiseta de grupo, gafas en la frente). Usa esa imagen como
   referencia en el generador para mantener el diseño idéntico en todas las viñetas.
+- El nombre es siempre «Dr. Punkarra» (igual en ES y EN); puede aparecer en globos o rótulos
+  de la viñeta, pero nunca sustituye al diseño de referencia.
 - Diálogos cortos (≤ 6 palabras por globo), humor blanco, sin personas reales ni contenido ofensivo.
 - DOS imágenes por día, misma viñeta con diálogos en cada idioma:
   `public/images/comic/<YYYY-MM-DD>-es.png` y `public/images/comic/<YYYY-MM-DD>-en.png` (1536x1024).
