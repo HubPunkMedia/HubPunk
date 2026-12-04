@@ -1,0 +1,26 @@
+---
+import { UI, type Locale } from '../i18n';
+import { placeFor } from '../lib/places';
+
+interface Props {
+  lang: Locale;
+  seed: string;
+}
+const { lang, seed } = Astro.props;
+const ui = UI[lang];
+const place = placeFor(seed);
+---
+
+<aside class="places-rail" aria-label={ui.placesKicker}>
+  <figure>
+    <img
+      src={place.tall}
+      alt={place.alt[lang]}
+      width="512"
+      height="896"
+      loading="lazy"
+      decoding="async"
+    />
+    <figcaption class="mono">{ui.placesNote}</figcaption>
+  </figure>
+</aside>

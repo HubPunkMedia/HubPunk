@@ -1,0 +1,133 @@
+---
+import { UI, type Locale } from '../i18n';
+import { PLACES } from '../lib/places';
+
+interface Props {
+  lang: Locale;
+}
+const { lang } = Astro.props;
+const ui = UI[lang];
+---
+
+<section
+  class="places-band"
+  data-places-band
+  aria-roledescription="carousel"
+  aria-label={ui.placesKicker}
+>
+  <div class="places-head">
+    <span class="kicker">{ui.placesKicker}</span>
+    <span class="mono places-note">{ui.placesNote}</span>
+  </div>
+  <div class="places-viewport">
+    {PLACES.map((p, i) => (
+      <figure
+        class={`places-slide${i === 0 ? ' is-active' : ''}`}
+        data-slide={i}
+        data-name={p.name}
+        aria-hidden={i === 0 ? undefined : 'true'}
+      >
+        <img
+          src={p.wide}
+          alt={p.alt[lang]}
+          width="2240"
+          height="945"
+          loading={i === 0 ? 'eager' : 'lazy'}
+          decoding="async"
+        />
+      </figure>
+    ))}
+    <div class="places-controls">
+      <button type="button" data-prev aria-label={ui.placesPrev}>‹</button>
+      <button type="button" data-next aria-label={ui.placesNext}>›</button>
+      <button
+        type="button"
+        class="mono"
+        data-auto
+        aria-pressed="true"
+        data-label-on={ui.placesPause}
+        data-label-off={ui.placesPlay}
+      >{ui.placesPause}</button>
+    </div>
+  </div>
+  <div class="places-foot">
+    <div class="places-dots">
+      {PLACES.map((p, i) => (
+        <button
+          type="button"
+          class="places-dot"
+          data-dot={i}
+          aria-label={p.name}
+          aria-current={i === 0 ? 'true' : undefined}
+        ></button>
+      ))}
+    </div>
+    <span class="mono places-counter" data-counter>1 / {PLACES.length} · {PLACES[0].name}</span>
+  </div>
+</section>
+
+<script>
+  function initPlacesBand(root: HTMLElement) {
+    if (root.dataset.init) return;
+    root.dataset.init = '1';
+    const slides = Array.from(root.querySelectorAll<HTMLElement>('[data-slide]'));
+    const dots = Array.from(root.querySelectorAll<HTMLButtonElement>('[data-dot]'));
+    const counter = root.querySelector<HTMLElement>('[data-counter]');
+    const prev = root.querySelector<HTMLButtonElement>('[data-prev]');
+    const next = root.querySelector<HTMLButtonElement>('[data-next]');
+    const autoBtn = root.querySelector<HTMLButtonElement>('[data-auto]');
+    if (!slides.length || !counter || !prev || !next || !autoBtn) return;
+
+    let idx = 0;
+    let auto = !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    let held = false;
+
+    const show = (i: number) => {
+      idx = (i + slides.length) % slides.length;
+      slides.forEach((s, j) => {
+        s.classList.toggle('is-active', j === idx);
+        if (j === idx) s.removeAttribute('aria-hidden');
+        else s.setAttribute('aria-hidden', 'true');
+      });
+      dots.forEach((d, j) => {
+        if (j === idx) d.setAttribute('aria-current', 'true');
+        else d.removeAttribute('aria-current');
+      });
+      counter.textContent = `${idx + 1} / ${slides.length} · ${slides[idx].dataset.name ?? ''}`;
+    };
+
+    const syncAuto = () => {
+      autoBtn.setAttribute('aria-pressed', String(auto));
+      autoBtn.textContent = auto ? autoBtn.dataset.labelOn ?? '' : autoBtn.dataset.labelOff ?? '';
+    };
+    syncAuto();
+    show(0);
+
+    prev.addEventListener('click', () => show(idx - 1));
+    next.addEventListener('click', () => show(idx + 1));
+    dots.forEach((d, j) => d.addEventListener('click', () => show(j)));
+    autoBtn.addEventListener('click', () => {
+      auto = !auto;
+      syncAuto();
+    });
+    root.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowLeft') show(idx - 1);
+      if (e.key === 'ArrowRight') show(idx + 1);
+    });
+    root.addEventListener('pointerenter', () => { held = true; });
+    root.addEventListener('pointerleave', () => { held = false; });
+    root.addEventListener('focusin', () => { held = true; });
+    root.addEventListener('focusout', () => { held = false; });
+
+    const inView = () => {
+      const r = root.getBoundingClientRect();
+      return r.top < window.innerHeight && r.bottom > 0;
+    };
+
+    window.setInterval(() => {
+      if (auto && !held && inView()) show(idx + 1);
+    }, 6500);
+  }
+
+  document.querySelectorAll<HTMLElement>('[data-places-band]').forEach(initPlacesBand);
+</script>

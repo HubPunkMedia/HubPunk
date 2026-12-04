@@ -65,6 +65,12 @@ interface UIStrings {
   eclipseBlogCta: string;
   eclipseBadge: string;
   eclipseMapCaption: string;
+  placesKicker: string;
+  placesNote: string;
+  placesPrev: string;
+  placesNext: string;
+  placesPause: string;
+  placesPlay: string;
 }
 
 export const UI: Record<Locale, UIStrings> = {
@@ -117,6 +123,12 @@ export const UI: Record<Locale, UIStrings> = {
     eclipseBadge: 'Eclipse 2027',
     eclipseMapCaption:
       'La banda ámbar es la franja de totalidad: entra por el Atlántico, cruza el estrecho de Gibraltar y el sur de España, y barre el norte de África hasta Arabia.',
+    placesKicker: 'Lugares especiales',
+    placesNote: 'Promoción gratuita · lugares queridos',
+    placesPrev: 'Lugar anterior',
+    placesNext: 'Lugar siguiente',
+    placesPause: 'Pausa',
+    placesPlay: 'Auto',
   },
   en: {
     tagline: 'Networks · Quantum · Computing · AI · Gadgets · Crypto · Science',
@@ -167,6 +179,12 @@ export const UI: Record<Locale, UIStrings> = {
     eclipseBadge: 'Eclipse 2027',
     eclipseMapCaption:
       'The amber band is the path of totality: it enters from the Atlantic, crosses the Strait of Gibraltar and southern Spain, then sweeps North Africa into Arabia.',
+    placesKicker: 'Special places',
+    placesNote: 'Free promotion · beloved places',
+    placesPrev: 'Previous place',
+    placesNext: 'Next place',
+    placesPause: 'Pause',
+    placesPlay: 'Auto',
   },
 };
 

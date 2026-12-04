@@ -5,6 +5,7 @@
   --line: #1e2436;
   --cyan: #00e5ff;
   --magenta: #ff2ec4;
+  --amber: #ffb020;
   --text: #e8ecf4;
   --muted: #9aa3b5;
   --font-display: 'Chakra Petch', 'Segoe UI', sans-serif;
@@ -768,5 +769,203 @@ footer nav {
   }
   .eclipse-card {
     min-height: 170px;
+  }
+}
+
+/* Places promo */
+html {
+  scrollbar-color: #2a3348 var(--bg);
+  scrollbar-width: thin;
+}
+
+html::-webkit-scrollbar {
+  width: 10px;
+}
+
+html::-webkit-scrollbar-track {
+  background: var(--bg);
+}
+
+html::-webkit-scrollbar-thumb {
+  background: var(--line);
+  border-radius: 5px;
+  border: 2px solid var(--bg);
+}
+
+html::-webkit-scrollbar-thumb:hover {
+  background: var(--cyan);
+}
+
+.places-band {
+  margin-block: 2.5rem 3rem;
+}
+
+.places-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.places-viewport {
+  position: relative;
+  aspect-ratio: 2240 / 945;
+  margin-top: 0.6rem;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  overflow: hidden;
+  background: var(--panel);
+}
+
+.places-slide {
+  position: absolute;
+  inset: 0;
+  margin: 0;
+  opacity: 0;
+  transition: opacity 0.7s ease;
+}
+
+.places-slide.is-active {
+  opacity: 1;
+}
+
+.places-slide img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.places-controls {
+  position: absolute;
+  top: 0.6rem;
+  right: 0.6rem;
+  display: flex;
+  gap: 0.4rem;
+  z-index: 2;
+}
+
+.places-controls button {
+  font: 600 1rem/1 var(--font-display);
+  color: var(--cyan);
+  background: rgba(10, 10, 18, 0.78);
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  padding: 0.45rem 0.6rem;
+  cursor: pointer;
+  backdrop-filter: blur(4px);
+}
+
+.places-controls button:hover {
+  border-color: var(--cyan);
+  box-shadow: 0 0 10px rgba(0, 229, 255, 0.3);
+}
+
+.places-controls button.mono {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+  padding: 0.5rem 0.6rem;
+}
+
+.places-controls button.mono[aria-pressed='true'] {
+  color: var(--cyan);
+}
+
+.places-foot {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 0.6rem;
+  flex-wrap: wrap;
+}
+
+.places-dots {
+  display: flex;
+  gap: 0.45rem;
+}
+
+.places-dot {
+  width: 12px;
+  height: 12px;
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: 3px;
+  background: transparent;
+  cursor: pointer;
+}
+
+.places-dot:hover {
+  border-color: var(--cyan);
+}
+
+.places-dot[aria-current='true'] {
+  background: var(--amber);
+  border-color: var(--amber);
+  transform: scale(1.25);
+}
+
+.places-counter {
+  color: var(--amber);
+}
+
+.article-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 76ch) 232px;
+  gap: 2.5rem;
+  justify-content: center;
+  align-items: start;
+}
+
+.places-rail {
+  position: sticky;
+  top: 12rem;
+}
+
+.places-rail figure {
+  margin: 0;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  overflow: hidden;
+  background: var(--panel);
+}
+
+.places-rail img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.places-rail figcaption {
+  padding: 0.5rem 0.6rem;
+  border-top: 1px solid var(--line);
+  font-size: 0.62rem;
+}
+
+@media (max-width: 1020px) {
+  .article-layout {
+    display: block;
+  }
+  .places-rail {
+    display: none;
+  }
+}
+
+@media (max-width: 720px) {
+  .places-foot {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+  }
+  .places-controls button {
+    padding: 0.55rem 0.75rem;
+  }
+  .places-dot {
+    width: 16px;
+    height: 16px;
   }
 }
