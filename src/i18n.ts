@@ -116,7 +116,7 @@ export const UI: Record<Locale, UIStrings> = {
     eclipseBlogCta: 'Blog del eclipse →',
     eclipseBadge: 'Eclipse 2027',
     eclipseMapCaption:
-      'La banda azul es la franja de totalidad: entra por el Atlántico, cruza el estrecho de Gibraltar y el sur de España, y barre el norte de África hasta Arabia.',
+      'La banda ámbar es la franja de totalidad: entra por el Atlántico, cruza el estrecho de Gibraltar y el sur de España, y barre el norte de África hasta Arabia.',
   },
   en: {
     tagline: 'Networks · Quantum · Computing · AI · Gadgets · Crypto · Science',
@@ -166,7 +166,7 @@ export const UI: Record<Locale, UIStrings> = {
     eclipseBlogCta: 'Eclipse blog →',
     eclipseBadge: 'Eclipse 2027',
     eclipseMapCaption:
-      'The blue band is the path of totality: it enters from the Atlantic, crosses the Strait of Gibraltar and southern Spain, then sweeps North Africa into Arabia.',
+      'The amber band is the path of totality: it enters from the Atlantic, crosses the Strait of Gibraltar and southern Spain, then sweeps North Africa into Arabia.',
   },
 };
 

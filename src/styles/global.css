@@ -602,28 +602,26 @@ a.eclipse-card:hover {
 
 .eclipse-map {
   margin: 1.2rem 0;
-  padding: 0.8rem;
+  padding: 0.5rem;
   border: 1px solid var(--line);
   border-radius: 6px;
-  background: #f2f2f2;
+  background: #0d0d18;
 }
 
 .eclipse-map img {
   display: block;
   width: 100%;
-  max-width: 640px;
   height: auto;
-  margin: 0 auto;
 }
 
 .eclipse-map figcaption {
   margin-top: 0.5rem;
-  color: #444;
+  color: var(--muted);
   font-size: 0.72rem;
 }
 
 .eclipse-map figcaption a {
-  color: #006e8c;
+  color: var(--cyan);
 }
 
 .blog-intro {
