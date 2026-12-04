@@ -23,12 +23,20 @@ const equivalents = Object.fromEntries(LOCALES.map((l) => [l, eclipseBlogPath(l)
     description={ui.eclipseBlogIntro}
     path={eclipseBlogPath(lang)}
     alternates={LOCALES.map((l) => ({ lang: l, path: eclipseBlogPath(l) }))}
-    ogImage="/images/eclipse-card.jpg"
+    ogImage="/images/eclipse-blog-hero.jpg"
     rssPath={`/${lang}/eclipse/rss.xml`}
   />
   <body>
     <Masthead lang={lang} equivalents={equivalents} />
     <main>
+      <img
+        class="archive-hero"
+        src="/images/eclipse-blog-hero.jpg"
+        alt={lang === 'es' ? 'Eclipse solar total sobre el estrecho de Gibraltar' : 'Total solar eclipse over the Strait of Gibraltar'}
+        width="2560"
+        height="1080"
+        loading="eager"
+      />
       <div class="page-head">
         <h1>{ui.eclipseBlogTitle}</h1>
         <span class="mono">
@@ -40,6 +48,19 @@ const equivalents = Object.fromEntries(LOCALES.map((l) => [l, eclipseBlogPath(l)
         {ui.eclipseBlogInfo} ·
         <a href="https://www.timeanddate.com/eclipse/in/spain/cadiz?iso=20270802" rel="noopener noreferrer">{ui.sources} ↗</a>
       </p>
+      <figure class="eclipse-map">
+        <img
+          src="/images/eclipse-2027-path-nasa.png"
+          alt={lang === 'es' ? 'Mapa de NASA: la franja de totalidad del 2 de agosto de 2027 sobre el Atlántico, Gibraltar, el sur de España, el norte de África y Arabia' : 'NASA map: the 2 August 2027 path of totality across the Atlantic, Gibraltar, southern Spain, North Africa and Arabia'}
+          width="728"
+          height="729"
+          loading="lazy"
+        />
+        <figcaption class="mono">
+          {ui.eclipseMapCaption} ·
+          <a href="https://eclipse.gsfc.nasa.gov/SEplot/SEplot2001/SE2027Aug02T.GIF" rel="noopener noreferrer">NASA GSFC ↗</a>
+        </figcaption>
+      </figure>
       <div class="grid">
         {articles.map((article) => (
           <article class="card">
