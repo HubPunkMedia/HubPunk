@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-04",
+  "quote": {
+    "es": "El primer principio es que no debes engañarte a ti mismo, y eres la persona más fácil de engañar.",
+    "en": "The first principle is that you must not fool yourself, and you are the easiest person to fool.",
+    "author": "Richard Feynman",
+    "source": "https://en.wikiquote.org/wiki/Richard_Feynman"
+  },
+  "events": [
+    {
+      "year": 1965,
+      "es": "Despega la misión Gemini 7 con Frank Borman y Jim Lovell, que pasarán 14 días en órbita y protagonizarán el primer encuentro tripulado entre dos naves espaciales.",
+      "en": "Gemini 7 lifts off with Frank Borman and Jim Lovell, who spend 14 days in orbit and perform the first crewed rendezvous between two spacecraft.",
+      "source": "https://en.wikipedia.org/wiki/Gemini_7"
+    },
+    {
+      "year": 1978,
+      "es": "La sonda Pioneer Venus Orbiter (Pioneer 12) entra en órbita alrededor de Venus, donde estudiará la atmósfera y la superficie del planeta hasta 1992.",
+      "en": "The Pioneer Venus Orbiter (Pioneer 12) enters orbit around Venus, where it studies the planet's atmosphere and surface until 1992.",
+      "source": "https://en.wikipedia.org/wiki/Pioneer_Venus_Orbiter"
+    },
+    {
+      "year": 1996,
+      "es": "NASA lanza Mars Pathfinder a bordo de un cohete Delta II; la misión desplegará en Marte el rover Sojourner, el primero de su clase.",
+      "en": "NASA launches Mars Pathfinder aboard a Delta II rocket; the mission will deploy the Sojourner rover on Mars, the first of its kind.",
+      "source": "https://en.wikipedia.org/wiki/Mars_Pathfinder"
+    },
+    {
+      "year": 1998,
+      "es": "El transbordador Endeavour despega en la misión STS-88 con el módulo Unity, el primer componente estadounidense de la Estación Espacial Internacional.",
+      "en": "Space Shuttle Endeavour lifts off on STS-88 carrying the Unity module, the first US component of the International Space Station.",
+      "source": "https://en.wikipedia.org/wiki/Unity_(ISS_module)"
+    }
+  ],
+  "comic": {
+    "es": [
+      "/images/comic/2026-12-04-es-1.png",
+      "/images/comic/2026-12-04-es-2.png",
+      "/images/comic/2026-12-04-es-3.png"
+    ],
+    "en": [
+      "/images/comic/2026-12-04-en-1.png",
+      "/images/comic/2026-12-04-en-2.png",
+      "/images/comic/2026-12-04-en-3.png"
+    ],
+    "altEs": "Viñeta de tres paneles: el colega de Dr. Punkarra pregunta «¿El modelo ya está listo?»; Punkarra responde «Aprobó sus propios tests.»; ante la pantalla con un 100 % de tests superados, el colega pregunta «¿Sin datos reales?» y Punkarra contesta «Optimismo puro.»",
+    "altEn": "Three-panel strip: Dr. Punkarra's colleague asks «Is the model ready yet?»; Punkarra answers «It passed its own tests.»; in front of a screen showing 100% tests passed, the colleague asks «With no real data?» and Punkarra replies «Pure optimism.»"
+  }
+}
