@@ -55,6 +55,12 @@ interface UIStrings {
   eclipseMins: string;
   eclipseSecs: string;
   eclipseNow: string;
+  eclipseBlogKicker: string;
+  eclipseBlogTitle: string;
+  eclipseBlogIntro: string;
+  eclipseBlogInfo: string;
+  eclipseBlogCta: string;
+  eclipseBadge: string;
 }
 
 export const UI: Record<Locale, UIStrings> = {
@@ -95,6 +101,13 @@ export const UI: Record<Locale, UIStrings> = {
     eclipseMins: 'min',
     eclipseSecs: 'seg',
     eclipseNow: '¡Totalidad ahora en Cádiz!',
+    eclipseBlogKicker: 'Blog temporal',
+    eclipseBlogTitle: 'Eclipse solar total · 2 ago 2027',
+    eclipseBlogIntro:
+      'Cobertura del eclipse total de sol del 2 de agosto de 2027, visible desde Cádiz y el sur de España: ciencia del eclipse, observación segura y preparativos. Una pieza nueva cada 72 horas hasta el eclipse; después, archivo.',
+    eclipseBlogInfo: 'Totalidad en Cádiz: ~10:45 CEST · 2 min 56 s de oscuridad',
+    eclipseBlogCta: 'Blog del eclipse →',
+    eclipseBadge: 'Eclipse 2027',
   },
   en: {
     tagline: 'Networks · Quantum · Computing · AI · Gadgets · Crypto · Science',
@@ -133,6 +146,13 @@ export const UI: Record<Locale, UIStrings> = {
     eclipseMins: 'min',
     eclipseSecs: 'sec',
     eclipseNow: 'Totality now in Cádiz!',
+    eclipseBlogKicker: 'Temporary blog',
+    eclipseBlogTitle: 'Total solar eclipse · 2 Aug 2027',
+    eclipseBlogIntro:
+      'Coverage of the total solar eclipse of 2 August 2027, visible from Cádiz and southern Spain: eclipse science, safe viewing and preparations. A new piece every 72 hours until the eclipse; afterwards, an archive.',
+    eclipseBlogInfo: 'Totality in Cádiz: ~10:45 CEST · 2 min 56 s of darkness',
+    eclipseBlogCta: 'Eclipse blog →',
+    eclipseBadge: 'Eclipse 2027',
   },
 };
 

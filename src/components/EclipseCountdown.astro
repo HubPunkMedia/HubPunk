@@ -1,5 +1,6 @@
 ---
 import { UI, type Locale } from '../i18n';
+import { eclipseBlogPath } from '../lib/eclipse';
 
 interface Props {
   lang: Locale;
@@ -19,7 +20,7 @@ const init = {
 const pad = (n: number) => String(n).padStart(2, '0');
 ---
 
-<section class="eclipse-card" data-target={TARGET}>
+<a class="eclipse-card" href={eclipseBlogPath(lang)} data-target={TARGET}>
   <span class="mono eclipse-kicker">{t.eclipseKicker}</span>
   <h2>{t.eclipseTitle}</h2>
   <p class="eclipse-when">{t.eclipseWhen}</p>
@@ -30,8 +31,8 @@ const pad = (n: number) => String(n).padStart(2, '0');
     <span class="unit"><b data-u="s">{pad(init.s)}</b><i>{t.eclipseSecs}</i></span>
   </div>
   <p class="eclipse-now">{t.eclipseNow}</p>
-  <a class="eclipse-src" href="https://www.timeanddate.com/eclipse/in/spain/cadiz?iso=20270802" rel="noopener">{t.sources} ↗</a>
-</section>
+  <span class="eclipse-src">{t.eclipseBlogCta}</span>
+</a>
 
 <script is:inline>
   (function () {

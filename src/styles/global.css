@@ -582,6 +582,33 @@ h3 {
   font-size: 0.68rem;
   letter-spacing: 0.1em;
   text-transform: uppercase;
+  color: var(--cyan);
+}
+
+a.eclipse-card {
+  color: inherit;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+a.eclipse-card:hover {
+  border-color: rgba(0, 229, 255, 0.6);
+}
+
+.badge.eclipse {
+  color: #ffb020;
+  border-color: rgba(255, 176, 32, 0.4);
+}
+
+.blog-intro {
+  max-width: 70ch;
+  color: var(--muted);
+}
+
+.blog-info {
+  margin: 0.6rem 0 1.2rem;
+  font-size: 0.72rem;
+  color: var(--muted);
 }
 
 .daily-comic {

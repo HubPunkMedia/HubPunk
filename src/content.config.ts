@@ -18,6 +18,21 @@ const articles = defineCollection({
   }),
 });
 
+const eclipse = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/eclipse' }),
+  schema: z.object({
+    title: z.string(),
+    description: z.string(),
+    pubDate: z.coerce.date(),
+    updatedDate: z.coerce.date().optional(),
+    translationKey: z.string(),
+    image: z.string(),
+    imageAlt: z.string(),
+    sources: z.array(z.object({ title: z.string(), url: z.string().url() })).min(1),
+    draft: z.boolean().default(false),
+  }),
+});
+
 const daily = defineCollection({
   loader: glob({ pattern: '**/*.json', base: './src/content/daily' }),
   schema: z.object({
@@ -41,4 +56,4 @@ const daily = defineCollection({
   }),
 });
 
-export const collections = { articles, daily };
+export const collections = { articles, eclipse, daily };

@@ -31,7 +31,7 @@ export function translationOf(article: Article, all: Article[], lang: Locale): A
   return all.find((a) => a.data.translationKey === article.data.translationKey && langOf(a) === lang);
 }
 
-export function readingMinutes(article: Article): number {
+export function readingMinutes(article: { body?: string }): number {
   return Math.max(1, Math.round((article.body ?? '').split(/\s+/).length / 200));
 }
 
