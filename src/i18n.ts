@@ -47,6 +47,14 @@ interface UIStrings {
   dailyQuote: string;
   dailyComic: string;
   dailyEvents: string;
+  eclipseKicker: string;
+  eclipseTitle: string;
+  eclipseWhen: string;
+  eclipseDays: string;
+  eclipseHours: string;
+  eclipseMins: string;
+  eclipseSecs: string;
+  eclipseNow: string;
 }
 
 export const UI: Record<Locale, UIStrings> = {
@@ -79,6 +87,14 @@ export const UI: Record<Locale, UIStrings> = {
     dailyQuote: 'La frase del día',
     dailyComic: 'La viñeta del día',
     dailyEvents: 'Efemérides · un día como hoy',
+    eclipseKicker: 'Cuenta atrás',
+    eclipseTitle: 'Eclipse solar total · Cádiz',
+    eclipseWhen: '2 ago 2027 · totalidad ~10:45 CEST',
+    eclipseDays: 'días',
+    eclipseHours: 'horas',
+    eclipseMins: 'min',
+    eclipseSecs: 'seg',
+    eclipseNow: '¡Totalidad ahora en Cádiz!',
   },
   en: {
     tagline: 'Networks · Quantum · Computing · Gadgets · Crypto · Science',
@@ -109,6 +125,14 @@ export const UI: Record<Locale, UIStrings> = {
     dailyQuote: 'Quote of the day',
     dailyComic: "Today's strip",
     dailyEvents: 'On this day in science & tech',
+    eclipseKicker: 'Countdown',
+    eclipseTitle: 'Total solar eclipse · Cádiz',
+    eclipseWhen: '2 Aug 2027 · totality ~10:45 CEST',
+    eclipseDays: 'days',
+    eclipseHours: 'hrs',
+    eclipseMins: 'min',
+    eclipseSecs: 'sec',
+    eclipseNow: 'Totality now in Cádiz!',
   },
 };
 

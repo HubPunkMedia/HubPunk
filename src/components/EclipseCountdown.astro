@@ -1,0 +1,62 @@
+---
+import { UI, type Locale } from '../i18n';
+
+interface Props {
+  lang: Locale;
+}
+
+const { lang } = Astro.props;
+const t = UI[lang];
+// Second contact (totality begins) in Cádiz, from timeanddate.com ephemeris for 2027-08-02.
+const TARGET = '2027-08-02T08:45:27Z';
+const left = Math.max(0, Date.parse(TARGET) - Date.now());
+const init = {
+  d: Math.floor(left / 86400000),
+  h: Math.floor(left / 3600000) % 24,
+  m: Math.floor(left / 60000) % 60,
+  s: Math.floor(left / 1000) % 60,
+};
+const pad = (n: number) => String(n).padStart(2, '0');
+---
+
+<section class="eclipse-card" data-target={TARGET}>
+  <span class="mono eclipse-kicker">{t.eclipseKicker}</span>
+  <h2>{t.eclipseTitle}</h2>
+  <p class="eclipse-when">{t.eclipseWhen}</p>
+  <div class="eclipse-clock" role="timer" aria-label={t.eclipseTitle}>
+    <span class="unit"><b data-u="d">{init.d}</b><i>{t.eclipseDays}</i></span>
+    <span class="unit"><b data-u="h">{pad(init.h)}</b><i>{t.eclipseHours}</i></span>
+    <span class="unit"><b data-u="m">{pad(init.m)}</b><i>{t.eclipseMins}</i></span>
+    <span class="unit"><b data-u="s">{pad(init.s)}</b><i>{t.eclipseSecs}</i></span>
+  </div>
+  <p class="eclipse-now">{t.eclipseNow}</p>
+  <a class="eclipse-src" href="https://www.timeanddate.com/eclipse/in/spain/cadiz?iso=20270802" rel="noopener">{t.sources} ↗</a>
+</section>
+
+<script is:inline>
+  (function () {
+    var card = document.querySelector('.eclipse-card');
+    if (!card) return;
+    var target = Date.parse(card.getAttribute('data-target'));
+    var nodes = {};
+    card.querySelectorAll('[data-u]').forEach(function (n) {
+      nodes[n.getAttribute('data-u')] = n;
+    });
+    var pad = function (n) { return String(n).padStart(2, '0'); };
+    var iv;
+    function tick() {
+      var ms = target - Date.now();
+      if (ms <= 0) {
+        card.classList.add('is-now');
+        clearInterval(iv);
+        return;
+      }
+      nodes.d.textContent = Math.floor(ms / 86400000);
+      nodes.h.textContent = pad(Math.floor(ms / 3600000) % 24);
+      nodes.m.textContent = pad(Math.floor(ms / 60000) % 60);
+      nodes.s.textContent = pad(Math.floor(ms / 1000) % 60);
+    }
+    tick();
+    iv = setInterval(tick, 1000);
+  })();
+</script>

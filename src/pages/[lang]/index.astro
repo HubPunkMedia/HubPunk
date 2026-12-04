@@ -6,6 +6,7 @@ import ArticleCard from '../../components/ArticleCard.astro';
 import DailyQuote from '../../components/DailyQuote.astro';
 import DailyComic from '../../components/DailyComic.astro';
 import DailyEvents from '../../components/DailyEvents.astro';
+import EclipseCountdown from '../../components/EclipseCountdown.astro';
 import { LOCALES, UI, type Locale } from '../../i18n';
 import { publishedArticles } from '../../lib/articles';
 import { latestDaily } from '../../lib/daily';
@@ -33,7 +34,10 @@ const equivalents = Object.fromEntries(LOCALES.map((l) => [l, `/${l}/`]));
   <body>
     <Masthead lang={lang} equivalents={equivalents} />
     <main>
-      {daily && <DailyQuote lang={lang} daily={daily} />}
+      <div class="daily-band">
+        {daily && <DailyQuote lang={lang} daily={daily} />}
+        <EclipseCountdown lang={lang} />
+      </div>
       <span class="kicker">{ui.latest}</span>
       {lead && <ArticleCard article={lead} lead />}
       {daily && <DailyComic lang={lang} daily={daily} />}

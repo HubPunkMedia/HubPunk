@@ -455,8 +455,16 @@ h3 {
 }
 
 /* Daily blocks */
+.daily-band {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(280px, 360px);
+  gap: 1rem;
+  align-items: stretch;
+  margin-top: 1.6rem;
+}
+
 .daily-quote {
-  margin: 1.6rem 0 0;
+  margin: 0;
   padding: 0.9rem 1.2rem;
   border: 1px solid var(--line);
   border-left: 3px solid var(--magenta);
@@ -475,6 +483,100 @@ h3 {
   margin-top: 0.4rem;
   font-size: 0.8rem;
   color: var(--muted);
+}
+
+.eclipse-card {
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0.3rem;
+  padding: 0.9rem 1.1rem;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: url('/images/eclipse-card.jpg') center / cover no-repeat var(--panel);
+}
+
+.eclipse-card::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(100deg, rgba(10, 10, 18, 0.93) 0%, rgba(10, 10, 18, 0.8) 50%, rgba(10, 10, 18, 0.45) 100%);
+}
+
+.eclipse-card > * {
+  position: relative;
+}
+
+.eclipse-kicker {
+  color: var(--cyan);
+}
+
+.eclipse-card h2 {
+  margin: 0;
+  font-size: 1.02rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--text);
+}
+
+.eclipse-when {
+  margin: 0;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.08em;
+  color: var(--muted);
+}
+
+.eclipse-clock {
+  display: flex;
+  gap: 0.9rem;
+  margin-top: 0.2rem;
+}
+
+.eclipse-clock b {
+  display: block;
+  font-family: var(--font-mono);
+  font-weight: 600;
+  font-size: 1.45rem;
+  line-height: 1.1;
+  font-variant-numeric: tabular-nums;
+  color: var(--cyan);
+  text-shadow: 0 0 12px rgba(0, 229, 255, 0.45);
+}
+
+.eclipse-clock i {
+  font-style: normal;
+  font-family: var(--font-mono);
+  font-size: 0.6rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.eclipse-now {
+  display: none;
+  margin: 0.2rem 0 0;
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  color: var(--magenta);
+}
+
+.eclipse-card.is-now .eclipse-clock {
+  display: none;
+}
+
+.eclipse-card.is-now .eclipse-now {
+  display: block;
+}
+
+.eclipse-src {
+  align-self: flex-start;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
 }
 
 .daily-comic {
@@ -570,5 +672,11 @@ footer nav {
   }
   .daily-comic .panels {
     grid-template-columns: minmax(0, 1fr);
+  }
+  .daily-band {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .eclipse-card {
+    min-height: 170px;
   }
 }
