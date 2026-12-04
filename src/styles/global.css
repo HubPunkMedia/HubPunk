@@ -653,6 +653,15 @@ a.comic-link:hover .daily-comic {
   font-weight: 600;
 }
 
+.archive-hero {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 0 0 1.2rem;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+}
+
 .archive-strip {
   margin: 1.6rem 0;
 }

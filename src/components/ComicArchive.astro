@@ -23,11 +23,19 @@ const equivalents = Object.fromEntries(LOCALES.map((l) => [l, comicArchivePath(l
     description={ui.comicArchiveIntro}
     path={comicArchivePath(lang)}
     alternates={LOCALES.map((l) => ({ lang: l, path: comicArchivePath(l) }))}
-    ogImage={entries[0]?.data.comic[lang][0]}
+    ogImage="/images/punkarra-archive.jpg"
   />
   <body>
     <Masthead lang={lang} equivalents={equivalents} />
     <main>
+      <img
+        class="archive-hero"
+        src="/images/punkarra-archive.jpg"
+        alt={lang === 'es' ? 'Dr. Punkarra presenta su galería de viñetas' : 'Dr. Punkarra presenting his strip gallery'}
+        width="2560"
+        height="1080"
+        loading="eager"
+      />
       <div class="page-head">
         <h1>{ui.comicArchiveTitle}</h1>
         <span class="mono">
