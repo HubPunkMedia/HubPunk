@@ -1,6 +1,6 @@
 ---
 import { UI, type Locale } from '../i18n';
-import { placeFor } from '../lib/places';
+import { PLACES, placeFor } from '../lib/places';
 
 interface Props {
   lang: Locale;
@@ -9,10 +9,11 @@ interface Props {
 const { lang, seed } = Astro.props;
 const ui = UI[lang];
 const place = placeFor(seed);
+const catalog = PLACES.map((p) => ({ src: p.tall, alt: p.alt[lang] }));
 ---
 
 <aside class="places-rail" aria-label={ui.placesKicker}>
-  <figure>
+  <figure data-places={JSON.stringify(catalog)}>
     <img
       src={place.tall}
       alt={place.alt[lang]}
@@ -23,4 +24,15 @@ const place = placeFor(seed);
     />
     <figcaption class="mono">{ui.placesNote}</figcaption>
   </figure>
+  <script is:inline>
+    (function () {
+      var fig = document.currentScript.closest('.places-rail').querySelector('figure');
+      var list = JSON.parse(fig.getAttribute('data-places') || '[]');
+      if (!list.length) return;
+      var p = list[Math.floor(Math.random() * list.length)];
+      var img = fig.querySelector('img');
+      img.src = p.src;
+      img.alt = p.alt;
+    })();
+  </script>
 </aside>

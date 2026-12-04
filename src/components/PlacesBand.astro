@@ -22,7 +22,7 @@ const ui = UI[lang];
   <div class="places-viewport">
     {PLACES.map((p, i) => (
       <figure
-        class={`places-slide${i === 0 ? ' is-active' : ''}`}
+        class="places-slide"
         data-slide={i}
         data-name={p.name}
         aria-hidden={i === 0 ? undefined : 'true'}
@@ -64,6 +64,31 @@ const ui = UI[lang];
     </div>
     <span class="mono places-counter" data-counter>1 / {PLACES.length} · {PLACES[0].name}</span>
   </div>
+  <noscript><style>.places-slide:first-of-type { opacity: 1; }</style></noscript>
+  <script is:inline>
+    (function () {
+      var root = document.currentScript.closest('[data-places-band]');
+      if (!root) return;
+      var slides = root.querySelectorAll('[data-slide]');
+      var i = Math.floor(Math.random() * slides.length);
+      for (var j = 0; j < slides.length; j++) {
+        slides[j].classList.toggle('is-active', j === i);
+        if (j === i) {
+          slides[j].removeAttribute('aria-hidden');
+          slides[j].querySelector('img').loading = 'eager';
+        } else {
+          slides[j].setAttribute('aria-hidden', 'true');
+        }
+      }
+      var dots = root.querySelectorAll('[data-dot]');
+      for (var k = 0; k < dots.length; k++) {
+        if (k === i) dots[k].setAttribute('aria-current', 'true');
+        else dots[k].removeAttribute('aria-current');
+      }
+      var c = root.querySelector('[data-counter]');
+      if (c) c.textContent = (i + 1) + ' / ' + slides.length + ' · ' + (slides[i].getAttribute('data-name') || '');
+    })();
+  </script>
 </section>
 
 <script>
@@ -78,7 +103,7 @@ const ui = UI[lang];
     const autoBtn = root.querySelector<HTMLButtonElement>('[data-auto]');
     if (!slides.length || !counter || !prev || !next || !autoBtn) return;
 
-    let idx = 0;
+    let idx = Math.max(0, slides.findIndex((s) => s.classList.contains('is-active')));
     let auto = !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     let held = false;
 
@@ -101,7 +126,7 @@ const ui = UI[lang];
       autoBtn.textContent = auto ? autoBtn.dataset.labelOn ?? '' : autoBtn.dataset.labelOff ?? '';
     };
     syncAuto();
-    show(0);
+    show(idx);
 
     prev.addEventListener('click', () => show(idx - 1));
     next.addEventListener('click', () => show(idx + 1));
