@@ -19,7 +19,7 @@ export const LOCALE_TAGS: Record<Locale, string> = {
   en: 'en-US',
 };
 
-export const CATEGORIES = ['networks', 'quantum', 'computing', 'gadgets', 'crypto', 'science'] as const;
+export const CATEGORIES = ['networks', 'quantum', 'computing', 'ai', 'gadgets', 'crypto', 'science'] as const;
 export type Category = (typeof CATEGORIES)[number];
 
 export const COMIC_HERO = 'Dr. Punkarra';
@@ -59,9 +59,9 @@ interface UIStrings {
 
 export const UI: Record<Locale, UIStrings> = {
   es: {
-    tagline: 'Redes · Quantum · Informática · Gadgets · Cripto · Ciencia',
-    sections: { networks: 'Redes', quantum: 'Quantum', computing: 'Informática', gadgets: 'Gadgets', crypto: 'Cripto', science: 'Ciencia' },
-    sectionSlugs: { networks: 'redes', quantum: 'quantum', computing: 'informatica', gadgets: 'gadgets', crypto: 'cripto', science: 'ciencia' },
+    tagline: 'Redes · Quantum · Informática · IA · Gadgets · Cripto · Ciencia',
+    sections: { networks: 'Redes', quantum: 'Quantum', computing: 'Informática', ai: 'IA', gadgets: 'Gadgets', crypto: 'Cripto', science: 'Ciencia' },
+    sectionSlugs: { networks: 'redes', quantum: 'quantum', computing: 'informatica', ai: 'ia', gadgets: 'gadgets', crypto: 'cripto', science: 'ciencia' },
     latest: 'Última hora',
     moreNews: 'Más noticias',
     readMore: 'Leer más',
@@ -72,7 +72,7 @@ export const UI: Record<Locale, UIStrings> = {
     about: 'Nosotros',
     aboutTitle: 'Qué es HubPunk',
     aboutBody: [
-      'HubPunk es un periódico digital sobre redes, computación cuántica, informática, gadgets, criptoactivos y ciencia, publicado en español e inglés (francés, alemán, italiano y portugués en preparación).',
+      'HubPunk es un periódico digital sobre redes, computación cuántica, informática, inteligencia artificial, gadgets, criptoactivos y ciencia, publicado en español e inglés (francés, alemán, italiano y portugués en preparación).',
       'Los artículos los redacta un agente de IA a partir de fuentes públicas, que se citan al pie de cada pieza. Ningún contenido se publica sin referencia verificable.',
       'El proyecto es open-source: el sitio se genera con Astro y cada artículo queda versionado en Git, de modo que cualquier corrección es auditable y reversible.',
       '¿Detectas un error? Escríbenos y lo corregimos con nota de cambios visible.',
@@ -97,9 +97,9 @@ export const UI: Record<Locale, UIStrings> = {
     eclipseNow: '¡Totalidad ahora en Cádiz!',
   },
   en: {
-    tagline: 'Networks · Quantum · Computing · Gadgets · Crypto · Science',
-    sections: { networks: 'Networks', quantum: 'Quantum', computing: 'Computing', gadgets: 'Gadgets', crypto: 'Crypto', science: 'Science' },
-    sectionSlugs: { networks: 'networks', quantum: 'quantum', computing: 'computing', gadgets: 'gadgets', crypto: 'crypto', science: 'science' },
+    tagline: 'Networks · Quantum · Computing · AI · Gadgets · Crypto · Science',
+    sections: { networks: 'Networks', quantum: 'Quantum', computing: 'Computing', ai: 'AI', gadgets: 'Gadgets', crypto: 'Crypto', science: 'Science' },
+    sectionSlugs: { networks: 'networks', quantum: 'quantum', computing: 'computing', ai: 'ai', gadgets: 'gadgets', crypto: 'crypto', science: 'science' },
     latest: 'Latest',
     moreNews: 'More news',
     readMore: 'Read more',
@@ -110,7 +110,7 @@ export const UI: Record<Locale, UIStrings> = {
     about: 'About',
     aboutTitle: 'What is HubPunk',
     aboutBody: [
-      'HubPunk is a digital newspaper about networks, quantum computing, computing, gadgets, cryptoassets and science, published in Spanish and English (French, German, Italian and Portuguese in preparation).',
+      'HubPunk is a digital newspaper about networks, quantum computing, computing, artificial intelligence, gadgets, cryptoassets and science, published in Spanish and English (French, German, Italian and Portuguese in preparation).',
       'Articles are written by an AI agent from public sources, cited at the foot of every piece. Nothing is published without a verifiable reference.',
       'The project is open-source: the site is built with Astro and every article is versioned in Git, so any correction is auditable and reversible.',
       'Spot an error? Write to us and we will fix it with a visible change note.',
