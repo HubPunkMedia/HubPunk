@@ -1,0 +1,60 @@
+---
+import BaseHead from './BaseHead.astro';
+import Masthead from './Masthead.astro';
+import Footer from './Footer.astro';
+import { COMIC_HERO, LOCALES, UI, type Locale } from '../i18n';
+import { formatDate } from '../lib/articles';
+import { allDaily, comicArchivePath } from '../lib/daily';
+
+interface Props {
+  lang: Locale;
+}
+
+const { lang } = Astro.props;
+const ui = UI[lang];
+const entries = await allDaily();
+const equivalents = Object.fromEntries(LOCALES.map((l) => [l, comicArchivePath(l)]));
+---
+
+<html lang={lang}>
+  <BaseHead
+    lang={lang}
+    title={`${ui.comicArchiveTitle} · HubPunk`}
+    description={ui.comicArchiveIntro}
+    path={comicArchivePath(lang)}
+    alternates={LOCALES.map((l) => ({ lang: l, path: comicArchivePath(l) }))}
+    ogImage={entries[0]?.data.comic[lang][0]}
+  />
+  <body>
+    <Masthead lang={lang} equivalents={equivalents} />
+    <main>
+      <div class="page-head">
+        <h1>{ui.comicArchiveTitle}</h1>
+        <span class="mono">
+          {entries.length} {lang === 'es' ? (entries.length === 1 ? 'tira' : 'tiras') : entries.length === 1 ? 'strip' : 'strips'}
+        </span>
+      </div>
+      <p class="blog-intro">{ui.comicArchiveIntro}</p>
+      {entries.map((entry, idx) => (
+        <section class="archive-strip">
+          <h2 class="mono archive-date">{formatDate(lang, entry.data.date)}</h2>
+          <figure class="daily-comic">
+            <div class="panels">
+              {entry.data.comic[lang].map((src, i) => (
+                <img
+                  src={src}
+                  alt={lang === 'es' ? entry.data.comic.altEs : entry.data.comic.altEn}
+                  width="1280"
+                  height="1024"
+                  loading={idx === 0 && i === 0 ? 'eager' : 'lazy'}
+                />
+              ))}
+            </div>
+            <figcaption class="mono">{ui.dailyComic} · {COMIC_HERO}</figcaption>
+          </figure>
+        </section>
+      ))}
+    </main>
+    <Footer lang={lang} />
+  </body>
+</html>

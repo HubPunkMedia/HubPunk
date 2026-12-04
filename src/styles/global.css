@@ -638,6 +638,31 @@ a.eclipse-card:hover {
   color: #444;
 }
 
+a.comic-link {
+  display: block;
+  color: inherit;
+  text-decoration: none;
+}
+
+a.comic-link:hover .daily-comic {
+  border-color: rgba(0, 229, 255, 0.6);
+}
+
+.comic-cta {
+  color: #006e8c;
+  font-weight: 600;
+}
+
+.archive-strip {
+  margin: 1.6rem 0;
+}
+
+.archive-date {
+  margin: 0 0 0.4rem;
+  font-size: 0.85rem;
+  color: var(--cyan);
+}
+
 .daily-events {
   margin: 2rem 0;
   padding: 1.2rem;

@@ -47,6 +47,9 @@ interface UIStrings {
   dailyQuote: string;
   dailyComic: string;
   dailyEvents: string;
+  comicArchiveTitle: string;
+  comicArchiveIntro: string;
+  comicArchiveCta: string;
   eclipseKicker: string;
   eclipseTitle: string;
   eclipseWhen: string;
@@ -93,6 +96,9 @@ export const UI: Record<Locale, UIStrings> = {
     dailyQuote: 'La frase del día',
     dailyComic: 'La viñeta del día',
     dailyEvents: 'Efemérides · un día como hoy',
+    comicArchiveTitle: 'Archivo de viñetas · Dr. Punkarra',
+    comicArchiveIntro: 'Todas las tiras diarias de Dr. Punkarra, de la más reciente a la más antigua. Una nueva cada mañana.',
+    comicArchiveCta: 'Histórico de viñetas →',
     eclipseKicker: 'Cuenta atrás',
     eclipseTitle: 'Eclipse solar total · Cádiz',
     eclipseWhen: '2 ago 2027 · totalidad ~10:45 CEST',
@@ -138,6 +144,9 @@ export const UI: Record<Locale, UIStrings> = {
     dailyQuote: 'Quote of the day',
     dailyComic: "Today's strip",
     dailyEvents: 'On this day in science & tech',
+    comicArchiveTitle: 'Strip archive · Dr. Punkarra',
+    comicArchiveIntro: 'Every daily Dr. Punkarra strip, newest first. A new one each morning.',
+    comicArchiveCta: 'Strip archive →',
     eclipseKicker: 'Countdown',
     eclipseTitle: 'Total solar eclipse · Cádiz',
     eclipseWhen: '2 Aug 2027 · totality ~10:45 CEST',

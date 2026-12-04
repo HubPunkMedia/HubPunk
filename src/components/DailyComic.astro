@@ -1,6 +1,6 @@
 ---
 import { COMIC_HERO, UI, type Locale } from '../i18n';
-import type { DailyEntry } from '../lib/daily';
+import { comicArchivePath, type DailyEntry } from '../lib/daily';
 
 interface Props {
   lang: Locale;
@@ -11,19 +11,23 @@ const { lang, daily } = Astro.props;
 const comic = daily.data.comic;
 ---
 
-<figure class="daily-comic">
-  <div class="panels">
-    {
-      comic[lang].map((src, i) => (
-        <img
-          src={src}
-          alt={lang === 'es' ? comic.altEs : comic.altEn}
-          width="1280"
-          height="1024"
-          loading={i === 0 ? 'eager' : 'lazy'}
-        />
-      ))
-    }
-  </div>
-  <figcaption class="mono">{UI[lang].dailyComic} · {COMIC_HERO}</figcaption>
-</figure>
+<a class="comic-link" href={comicArchivePath(lang)}>
+  <figure class="daily-comic">
+    <div class="panels">
+      {
+        comic[lang].map((src, i) => (
+          <img
+            src={src}
+            alt={lang === 'es' ? comic.altEs : comic.altEn}
+            width="1280"
+            height="1024"
+            loading={i === 0 ? 'eager' : 'lazy'}
+          />
+        ))
+      }
+    </div>
+    <figcaption class="mono">
+      {UI[lang].dailyComic} · {COMIC_HERO} · <span class="comic-cta">{UI[lang].comicArchiveCta}</span>
+    </figcaption>
+  </figure>
+</a>

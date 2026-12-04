@@ -1,0 +1,9 @@
+---
+import ComicArchive from '../../components/ComicArchive.astro';
+
+export function getStaticPaths() {
+  return [{ params: { lang: 'en' } }];
+}
+---
+
+<ComicArchive lang="en" />
