@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-05",
+  "quote": {
+    "es": "Si he visto más lejos, es porque me he aupado a hombros de gigantes.",
+    "en": "If I have seen further it is by standing on the shoulders of Giants.",
+    "author": "Isaac Newton",
+    "source": "https://en.wikiquote.org/wiki/Isaac_Newton"
+  },
+  "events": [
+    {
+      "year": 1945,
+      "es": "Cinco bombarderos torpederos Avenger de la Armada estadounidense desaparecen sobre el triángulo de las Bermudas durante un vuelo de entrenamiento; también se pierde el hidroavión que salió a buscarlos, con 27 víctimas en total.",
+      "en": "Five US Navy Avenger torpedo bombers vanish over the Bermuda Triangle during a training flight; the seaplane sent to search for them is also lost, with 27 fatalities in total.",
+      "source": "https://en.wikipedia.org/wiki/Flight_19"
+    },
+    {
+      "year": 1952,
+      "es": "Comienza el Gran Smog de Londres: una densa mezcla de humo de carbón y niebla cubre la ciudad durante cinco días y provoca miles de muertes por problemas respiratorios.",
+      "en": "The Great Smog of London begins: a dense mix of coal smoke and fog blankets the city for five days, causing thousands of deaths from respiratory problems.",
+      "source": "https://en.wikipedia.org/wiki/Great_Smog_of_London"
+    },
+    {
+      "year": 2011,
+      "es": "La NASA anuncia el descubrimiento de Kepler-22b, el primer exoplaneta confirmado que orbita en la zona habitable de una estrella similar al Sol.",
+      "en": "NASA announces the discovery of Kepler-22b, the first confirmed exoplanet orbiting in the habitable zone of a Sun-like star.",
+      "source": "https://en.wikipedia.org/wiki/Kepler-22b"
+    },
+    {
+      "year": 2014,
+      "es": "La cápsula Orion de la NASA despega en su primer vuelo de prueba no tripulado (EFT-1), un lanzamiento con un cohete Delta IV Heavy que la lleva a órbita y la devuelve al Pacífico.",
+      "en": "NASA's Orion capsule lifts off on its first uncrewed test flight (EFT-1), a Delta IV Heavy launch that takes it to orbit and returns it to the Pacific.",
+      "source": "https://en.wikipedia.org/wiki/Exploration_Flight_Test-1"
+    }
+  ],
+  "comic": {
+    "es": [
+      "/images/comic/2026-12-05-es-1.png",
+      "/images/comic/2026-12-05-es-2.png",
+      "/images/comic/2026-12-05-es-3.png"
+    ],
+    "en": [
+      "/images/comic/2026-12-05-en-1.png",
+      "/images/comic/2026-12-05-en-2.png",
+      "/images/comic/2026-12-05-en-3.png"
+    ],
+    "altEs": "Viñeta de tres paneles: en una sala de servidores, un colega pregunta a Dr. Punkarra «¿El clúster nuevo?» y él responde «Casi listo.»; al verlo pegar un servidor con cinta adhesiva, el colega pregunta «¿Solo con cinta?» y Punkarra contesta «Cinta y fe.»; cuando el rack echa humo y chispas, el colega pregunta «¿Y la fe?» y Punkarra responde «Se quemó.»",
+    "altEn": "Three-panel strip: in a server room, a colleague asks Dr. Punkarra «The new cluster?» and he answers «Almost ready.»; seeing him tape a server together, the colleague asks «Just with tape?» and Punkarra replies «Tape and faith.»; when the rack starts smoking and sparking, the colleague asks «And the faith?» and Punkarra answers «It burned.»"
+  }
+}
