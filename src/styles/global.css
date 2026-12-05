@@ -134,8 +134,8 @@ h3 {
 }
 
 .brand img {
-  width: 52px;
-  height: 52px;
+  width: 60px;
+  height: 60px;
   border-radius: 8px;
   border: 1px solid var(--line);
 }
@@ -143,20 +143,12 @@ h3 {
 .wordmark {
   font-family: var(--font-display);
   font-weight: 700;
-  font-size: clamp(1.6rem, 4vw, 2.3rem);
+  font-size: clamp(2.2rem, 5.5vw, 3.4rem);
   letter-spacing: 0.06em;
   color: var(--text);
   text-shadow:
     2px 0 0 rgba(255, 46, 196, 0.75),
     -2px 0 0 rgba(0, 229, 255, 0.75);
-}
-
-.tagline {
-  font-family: var(--font-mono);
-  font-size: 0.7rem;
-  letter-spacing: 0.22em;
-  text-transform: uppercase;
-  color: var(--muted);
 }
 
 .masthead nav {
@@ -923,7 +915,7 @@ html::-webkit-scrollbar-thumb:hover {
 
 .places-rail {
   position: sticky;
-  top: 12rem;
+  top: 10.5rem;
 }
 
 .places-rail figure {
