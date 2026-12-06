@@ -43,10 +43,14 @@ No toca artículos de noticias ni entradas diarias anteriores.
   de Aragón. Dr. Punkarra es investigador permanente del AIT; las tiras ocurren en sus
   laboratorios, sala de servidores, despachos o cafetería. Rótulos, carteles o credenciales
   pueden llevar el texto exacto «Aragon Institute of Technology» o «AIT».
-- Reparto de apoyo recurrente, coherente entre tiras: «El Director» del AIT (traje gris,
-  corbata granate, taza en la mano, optimismo corporativo absurdo) y compañeros de
-  laboratorio sin nombre propio. Sátira de oficina tipo Dilbert: burocracia, grants,
+- Reparto de apoyo recurrente, coherente entre tiras: «El Director» del AIT y compañeros
+  de laboratorio sin nombre propio. Sátira de oficina tipo Dilbert: burocracia, grants,
   revisiones por pares, demos que fallan, reuniones que pudieron ser un correo.
+- El Director tiene referencia OBLIGATORIA: `public/brand/el-director.png` (calvo, corpulento,
+  cara redonda, sin gafas ni barba, traje gris, camisa blanca, corbata granate, taza blanca
+  con café, optimismo corporativo absurdo). Usa esa imagen como referencia en el generador
+  en CADA panel en que aparezca, junto a la de Dr. Punkarra, y mantén el diseño idéntico
+  entre paneles y entre tiras: prohibido añadir pelo, gafas o barba, o cambiar el traje.
 - Temas propuestos: lee `COMIC_IDEAS.md` en la raíz del repo. Si hay líneas `- [ ]` en
   «Pendientes», usa la PRIMERA como tema de la tira de hoy (ES y EN), adaptada al escenario
   AIT, y en el mismo commit muévela a «Usadas» como `- [x] <YYYY-MM-DD> — <tema>`.
