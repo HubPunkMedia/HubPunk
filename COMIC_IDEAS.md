@@ -15,8 +15,8 @@ Escenario fijo: Aragon Institute of Technology (AIT), donde Dr. Punkarra es inve
 
 ## Pendientes
 
-- [ ] puente de la Constitución (5–8 dic): El Director quiere desplegar en producción justo antes del puente; chiste principal de oficina TIC (demos, grants, «nadie despliega en puente»), y el Día de la Constitución solo como detalle colateral: calendario de pared con el 6 de diciembre marcado «Constitución» y cartel de «Puente: del 5 al 8».
+(ninguna por ahora)
 
 ## Usadas
 
-(ninguna todavía)
+- [x] 2026-12-06 — puente de la Constitución (5–8 dic): El Director quiere desplegar en producción justo antes del puente; chiste principal de oficina TIC (demos, grants, «nadie despliega en puente»), y el Día de la Constitución solo como detalle colateral: calendario de pared con el 6 de diciembre marcado «Constitución» y cartel de «Puente: del 5 al 8».
