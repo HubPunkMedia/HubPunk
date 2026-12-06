@@ -39,6 +39,18 @@ No toca artículos de noticias ni entradas diarias anteriores.
   referencia en el generador para mantener el diseño idéntico en todas las viñetas.
 - El nombre es siempre «Dr. Punkarra» (igual en ES y EN); puede aparecer en globos o rótulos
   de la viñeta, pero nunca sustituye al diseño de referencia.
+- Escenario FIJO: **Aragon Institute of Technology (AIT)**, centro de investigación ficticio
+  de Aragón. Dr. Punkarra es investigador permanente del AIT; las tiras ocurren en sus
+  laboratorios, sala de servidores, despachos o cafetería. Rótulos, carteles o credenciales
+  pueden llevar el texto exacto «Aragon Institute of Technology» o «AIT».
+- Reparto de apoyo recurrente, coherente entre tiras: «El Director» del AIT (traje gris,
+  corbata granate, taza en la mano, optimismo corporativo absurdo) y compañeros de
+  laboratorio sin nombre propio. Sátira de oficina tipo Dilbert: burocracia, grants,
+  revisiones por pares, demos que fallan, reuniones que pudieron ser un correo.
+- Temas propuestos: lee `COMIC_IDEAS.md` en la raíz del repo. Si hay líneas `- [ ]` en
+  «Pendientes», usa la PRIMERA como tema de la tira de hoy (ES y EN), adaptada al escenario
+  AIT, y en el mismo commit muévela a «Usadas» como `- [x] <YYYY-MM-DD> — <tema>`.
+  Si no hay pendientes, inventa el tema como siempre. No borres ni reordenes el resto.
 - Diálogos cortos (≤ 6 palabras por globo), humor blanco, sin personas reales ni contenido ofensivo.
 - DOS tiras por día (ES y EN), cada una con 3 paneles = 6 imágenes:
   `public/images/comic/<YYYY-MM-DD>-es-1.png` … `-es-3.png` y `-en-1.png` … `-en-3.png` (1280x1024 cada una).
