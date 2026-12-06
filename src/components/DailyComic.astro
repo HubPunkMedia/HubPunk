@@ -1,6 +1,6 @@
 ---
 import { COMIC_HERO, UI, type Locale } from '../i18n';
-import { comicArchivePath, type DailyEntry } from '../lib/daily';
+import { comicArchivePath, comicSrc, type DailyEntry } from '../lib/daily';
 
 interface Props {
   lang: Locale;
@@ -17,7 +17,7 @@ const comic = daily.data.comic;
       {
         comic[lang].map((src, i) => (
           <img
-            src={src}
+            src={comicSrc(src)}
             alt={lang === 'es' ? comic.altEs : comic.altEn}
             width="1280"
             height="1024"

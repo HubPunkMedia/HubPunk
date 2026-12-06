@@ -4,7 +4,7 @@ import Masthead from './Masthead.astro';
 import Footer from './Footer.astro';
 import { COMIC_HERO, LOCALES, UI, type Locale } from '../i18n';
 import { formatDate } from '../lib/articles';
-import { allDaily, comicArchivePath } from '../lib/daily';
+import { allDaily, comicArchivePath, comicSrc } from '../lib/daily';
 
 interface Props {
   lang: Locale;
@@ -50,7 +50,7 @@ const equivalents = Object.fromEntries(LOCALES.map((l) => [l, comicArchivePath(l
             <div class="panels">
               {entry.data.comic[lang].map((src, i) => (
                 <img
-                  src={src}
+                  src={comicSrc(src)}
                   alt={lang === 'es' ? entry.data.comic.altEs : entry.data.comic.altEn}
                   width="1280"
                   height="1024"

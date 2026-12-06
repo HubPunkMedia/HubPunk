@@ -1,4 +1,6 @@
 import { getCollection, type CollectionEntry } from 'astro:content';
+import { createHash } from 'node:crypto';
+import { readFileSync } from 'node:fs';
 import type { Locale } from '../i18n';
 
 export type DailyEntry = CollectionEntry<'daily'>;
@@ -15,4 +17,16 @@ export async function allDaily(): Promise<DailyEntry[]> {
 
 export function comicArchivePath(lang: Locale): string {
   return `/${lang}/${lang === 'es' ? 'vinetas' : 'comics'}/`;
+}
+
+const comicVersions = new Map<string, string>();
+
+// Cache-bust: regenerated panels keep their filename and browsers cache them 4 h.
+export function comicSrc(src: string): string {
+  let v = comicVersions.get(src);
+  if (!v) {
+    v = createHash('md5').update(readFileSync(`public${src}`)).digest('hex').slice(0, 8);
+    comicVersions.set(src, v);
+  }
+  return `${src}?v=${v}`;
 }
