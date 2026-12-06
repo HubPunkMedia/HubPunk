@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-06",
+  "quote": {
+    "es": "El motor analítico no tiene ninguna pretensión de originar nada. Puede hacer cualquier cosa que sepamos ordenarle que haga.",
+    "en": "The Analytical Engine has no pretensions whatever to originate anything. It can do whatever we know how to order it to perform.",
+    "author": "Ada Lovelace",
+    "source": "https://mathshistory.st-andrews.ac.uk/Biographies/Lovelace/quotations/"
+  },
+  "events": [
+    {
+      "year": 1882,
+      "es": "Venus cruza el disco solar entre las 13:57 y las 20:15 UTC, en el último tránsito del siglo XIX. Potencias europeas y Estados Unidos enviaron decenas de expediciones para medirlo y calcular así la distancia al Sol.",
+      "en": "Venus crosses the face of the Sun between 13:57 and 20:15 UTC, in the last transit of the 19th century. European powers and the United States sent dozens of expeditions to measure it and calculate the distance to the Sun.",
+      "source": "https://en.wikipedia.org/wiki/1882_transit_of_Venus"
+    },
+    {
+      "year": 1957,
+      "es": "El cohete Vanguard TV-3, primer intento de EE. UU. de poner un satélite en órbita, explota en la rampa de lanzamiento de Cabo Cañaveral unos dos segundos después del despegue. El satélite salió despedido y aterrizó intacto, todavía emitiendo su señal.",
+      "en": "The Vanguard TV-3 rocket, the first US attempt to put a satellite into orbit, explodes on its Cape Canaveral launch pad about two seconds after liftoff. The satellite was thrown clear and landed intact, still transmitting its beacon.",
+      "source": "https://en.wikipedia.org/wiki/Vanguard_TV-3"
+    },
+    {
+      "year": 1998,
+      "es": "Los astronautas del transbordador Endeavour (STS-88) acoplan el módulo Unity al módulo Zarya, la primera conexión entre componentes de la Estación Espacial Internacional.",
+      "en": "Space Shuttle Endeavour's STS-88 astronauts berth the Unity module to the Zarya module, the first connection between International Space Station components.",
+      "source": "https://en.wikipedia.org/wiki/Unity_(ISS_module)"
+    }
+  ],
+  "comic": {
+    "es": [
+      "/images/comic/2026-12-06-es-1.png",
+      "/images/comic/2026-12-06-es-2.png",
+      "/images/comic/2026-12-06-es-3.png"
+    ],
+    "en": [
+      "/images/comic/2026-12-06-en-1.png",
+      "/images/comic/2026-12-06-en-2.png",
+      "/images/comic/2026-12-06-en-3.png"
+    ],
+    "altEs": "Viñeta de tres paneles: en una sala de servidores, un colega pregunta a Dr. Punkarra «¿Cuántos contenedores corren?» y él responde «Ninguno.»; el colega pregunta «¿Y la app?» y Punkarra contesta «Funciona perfecta.»; el colega insiste «¿Dónde está desplegada?» y Punkarra responde «En mi portátil.», señalando su ordenador.",
+    "altEn": "Three-panel strip: in a server room, a colleague asks Dr. Punkarra «How many containers running?» and he answers «None.»; the colleague asks «But the app?» and Punkarra replies «Works perfectly.»; the colleague presses «Where is it deployed?» and Punkarra answers «On my laptop.», pointing at his computer."
+  }
+}
