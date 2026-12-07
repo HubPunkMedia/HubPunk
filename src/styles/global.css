@@ -92,6 +92,22 @@ h3 {
   border-bottom: 1px dashed var(--line);
 }
 
+.masthead-right {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+}
+
+.sister-link {
+  color: var(--magenta);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.sister-link:hover {
+  text-decoration: underline;
+}
+
 .lang-switch {
   display: flex;
   gap: 0.5rem;

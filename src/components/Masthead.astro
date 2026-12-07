@@ -22,14 +22,19 @@ const today = new Intl.DateTimeFormat(lang === 'es' ? 'es-ES' : 'en-US', {
 <header class="masthead">
   <div class="wrap masthead-top">
     <span class="mono">{today}</span>
-    <div class="lang-switch" aria-label={ui.switchLang}>
-      {
-        LOCALES.map((l) => (
-          <a href={equivalents[l] ?? `/${l}/`} aria-current={l === lang ? 'true' : undefined} hreflang={l}>
-            {l.toUpperCase()}
-          </a>
-        ))
-      }
+    <div class="masthead-right">
+      <a class="sister-link mono" href="https://economiachanante.com/" rel="noopener">
+        {ui.sisterPaper} ↗
+      </a>
+      <div class="lang-switch" aria-label={ui.switchLang}>
+        {
+          LOCALES.map((l) => (
+            <a href={equivalents[l] ?? `/${l}/`} aria-current={l === lang ? 'true' : undefined} hreflang={l}>
+              {l.toUpperCase()}
+            </a>
+          ))
+        }
+      </div>
     </div>
   </div>
   <div class="wrap masthead-main">
