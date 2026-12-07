@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-07",
+  "quote": {
+    "es": "Los humanos somos alérgicos al cambio. Les encanta decir: «Siempre lo hemos hecho así». Yo intento luchar contra eso. Por eso tengo en la pared un reloj que gira al revés.",
+    "en": "Humans are allergic to change. They love to say, \"We've always done it this way.\" I try to fight that. That's why I have a clock on my wall that runs counter-clockwise.",
+    "author": "Grace Hopper",
+    "source": "https://en.wikiquote.org/wiki/Grace_Hopper"
+  },
+  "events": [
+    {
+      "year": 1963,
+      "es": "La cadena CBS usa por primera vez la repetición instantánea en una retransmisión deportiva, durante el partido Army-Navy, con un sistema ideado por Tony Verna. La jugada repetida no era en directo y el locutor tuvo que avisar a la audiencia.",
+      "en": "CBS uses instant replay in a sports broadcast for the first time, during the Army-Navy Game, with a system devised by Tony Verna. The replayed play was not live, and the announcer had to warn the audience.",
+      "source": "https://en.wikipedia.org/wiki/Instant_replay"
+    },
+    {
+      "year": 1972,
+      "es": "Despega el Apolo 17, la última misión tripulada a la Luna y el último lanzamiento tripulado de un Saturno V. Fue además el único lanzamiento nocturno del programa Apolo.",
+      "en": "Apollo 17 launches on the last crewed mission to the Moon and the last crewed Saturn V flight. It was also the only night launch of the Apollo program.",
+      "source": "https://en.wikipedia.org/wiki/Apollo_17"
+    },
+    {
+      "year": 1995,
+      "es": "La sonda atmosférica de la nave Galileo entra en la atmósfera de Júpiter a las 22:04 UTC, la primera vez que un artefacto humano lo consigue. Transmitió datos durante casi una hora antes de ser destruida por la presión.",
+      "en": "The atmospheric probe of the Galileo spacecraft enters Jupiter's atmosphere at 22:04 UTC, the first time a human-made object does so. It transmitted data for almost an hour before being crushed by pressure.",
+      "source": "https://en.wikipedia.org/wiki/Galileo_(spacecraft)"
+    }
+  ],
+  "comic": {
+    "es": [
+      "/images/comic/2026-12-07-es-1.png",
+      "/images/comic/2026-12-07-es-2.png",
+      "/images/comic/2026-12-07-es-3.png"
+    ],
+    "en": [
+      "/images/comic/2026-12-07-en-1.png",
+      "/images/comic/2026-12-07-en-2.png",
+      "/images/comic/2026-12-07-en-3.png"
+    ],
+    "altEs": "Viñeta de tres paneles en el AIT: El Director felicita «Gran demo, Dr. Punkarra.» y Dr. Punkarra responde «Funcionaba esta mañana.»; ya en la sala de servidores, Punkarra admite «Solo cambié un parámetro.» y el Director pregunta «¿Cuál?»; ante una pantalla con «ERROR 500», Punkarra sentencia «El importante.»",
+    "altEn": "Three-panel strip at the AIT: the Director says «Great demo, Dr. Punkarra.» and Dr. Punkarra replies «It worked this morning.»; in the server room, Punkarra admits «I changed one parameter.» and the Director asks «Which one?»; in front of a screen showing «ERROR 500», Punkarra answers «The important one.»"
+  }
+}
