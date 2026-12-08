@@ -1,0 +1,275 @@
+---
+import BaseHead from '../../../components/BaseHead.astro';
+import Masthead from '../../../components/Masthead.astro';
+import Footer from '../../../components/Footer.astro';
+import CoverArt from '../../../components/cultura/CoverArt.astro';
+import MangaKid from '../../../components/cultura/MangaKid.astro';
+import { LOCALES, type Locale } from '../../../i18n';
+import { formatDate } from '../../../lib/articles';
+import {
+  CULTURA_AGENDA,
+  CULTURA_CATEGORIES,
+  CULTURA_CATEGORY_META,
+  CULTURA_UI,
+  culturaArticlePath,
+  culturaPath,
+  culturaReadingMinutes,
+  sortedCulturaArticles,
+} from '../../../lib/cultura';
+import '../../../styles/cultura.css';
+
+export function getStaticPaths() {
+  return LOCALES.map((lang) => ({ params: { lang } }));
+}
+
+const lang = Astro.params.lang as Locale;
+const ui = CULTURA_UI[lang];
+const articles = sortedCulturaArticles();
+const equivalents = Object.fromEntries(LOCALES.map((l) => [l, culturaPath(l)]));
+const counts = Object.fromEntries(
+  CULTURA_CATEGORIES.map((c) => [c, articles.filter((a) => a.category === c).length]),
+);
+---
+
+<html lang={lang}>
+  <BaseHead
+    lang={lang}
+    title={`${ui.nav} · HubPunk`}
+    description={ui.heroTagline}
+    path={culturaPath(lang)}
+    alternates={LOCALES.map((l) => ({ lang: l, path: culturaPath(l) }))}
+  />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Zen+Kaku+Gothic+New:wght@500;700;900&display=swap"
+    rel="stylesheet"
+  />
+  <body class="cultura">
+    <Masthead lang={lang} equivalents={equivalents} currentSection="cultura" />
+
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track">
+        {[0, 1].map((dup) => (
+          <div class="ticker-group" aria-hidden={dup === 1 ? 'true' : undefined}>
+            {ui.ticker.map((t) => (
+              <span class="ticker-item">{t}<span class="ticker-star">★</span></span>
+            ))}
+          </div>
+        ))}
+      </div>
+    </div>
+
+    <main>
+      <section class="hero" id="portada">
+        <div class="hero-lines" data-depth="0.06"></div>
+        <div class="hero-sun" data-depth="0.14"></div>
+        <span class="float-kanji fk-1 jp" data-depth="0.22">映画</span>
+        <span class="float-kanji fk-2 jp" data-depth="0.16">岩</span>
+        <span class="float-kanji fk-3 jp" data-depth="0.28">祭</span>
+        <span class="hero-vertical jp" aria-hidden="true">{ui.heroVertical}</span>
+
+        <div class="hero-inner">
+          <p class="hero-kicker mono">{ui.heroKicker} · {ui.issue}</p>
+          <div class="hero-title-row">
+            <h1>{ui.heroTitle}</h1>
+            <span class="hero-jp jp" aria-hidden="true">{ui.heroJp}</span>
+          </div>
+          <p class="hero-tagline">{ui.heroTagline}</p>
+          <p class="hero-meta mono">{ui.price} · ES / EN · {articles.length} {ui.pieces}</p>
+          <div class="hero-ctas">
+            <a class="btn btn-red" href="#zine">{ui.heroCta} ↓</a>
+            <a class="btn btn-paper" href="#agenda">{ui.heroCta2} →</a>
+          </div>
+          <div class="hero-bubble">{ui.heroBubble}</div>
+          <div class="barcode" aria-hidden="true">
+            <svg viewBox="0 0 120 26" width="120" height="26">
+              {[2, 5, 7, 11, 14, 16, 20, 23, 27, 30, 33, 35, 39, 42, 46, 49, 51, 55, 58, 62, 65, 67, 71, 74, 78, 81, 83, 87, 90, 94, 97, 99, 103, 106, 110, 113].map((x, i) => (
+                <rect x={x} y="0" width={i % 3 === 0 ? 3 : 1.5} height="26" fill="#1c1712" />
+              ))}
+            </svg>
+            <span class="mono">HUBPUNK · {ui.issue}</span>
+          </div>
+        </div>
+
+        <div class="hero-kid" data-depth="0.1" aria-hidden="true">
+          <svg viewBox="0 0 240 260"><MangaKid uid="hero" burst /></svg>
+        </div>
+      </section>
+
+      <section class="zine" id="zine">
+        <div class="section-head reveal">
+          <h2>{ui.zineTitle}<span class="jp head-jp">雑誌</span></h2>
+          <p class="mono">{ui.zineNote}</p>
+        </div>
+
+        <div class="tabs reveal" role="group" aria-label={ui.zineTitle}>
+          <button class="tab" data-filter="all" aria-pressed="true">
+            {ui.tabAll} <span class="tab-count">{articles.length}</span>
+          </button>
+          {CULTURA_CATEGORIES.map((c) => (
+            <button
+              class="tab"
+              data-filter={c}
+              aria-pressed="false"
+              style={`--cat:${CULTURA_CATEGORY_META[c].color}; --cat-text:${CULTURA_CATEGORY_META[c].text}`}
+            >
+              <span class="jp">{CULTURA_CATEGORY_META[c].kanji}</span>
+              {lang === 'es' ? CULTURA_CATEGORY_META[c].es : CULTURA_CATEGORY_META[c].en}
+              <span class="tab-count">{counts[c]}</span>
+            </button>
+          ))}
+          <span class="mono count-live" aria-live="polite">
+            <span id="count-num">{articles.length}</span>
+            <span id="count-word">{ui.pieces}</span>
+          </span>
+        </div>
+
+        <div class="panel-grid" id="panel-grid" data-singular={ui.piece} data-plural={ui.pieces}>
+          {articles.map((a, i) => {
+            const copy = a[lang];
+            const meta = CULTURA_CATEGORY_META[a.category];
+            return (
+              <a
+                class={`panel${i === 0 ? ' featured' : ''}`}
+                data-cat={a.category}
+                href={culturaArticlePath(lang, a.slug)}
+                style={`--i:${i}; --cat:${meta.color}; --cat-text:${meta.text}`}
+              >
+                <div class="panel-cover">
+                  <CoverArt
+                    motif={a.motif}
+                    uid={`${lang}-${a.slug}`}
+                    label={lang === 'es' ? `Portada manga: ${copy.title}` : `Manga cover: ${copy.title}`}
+                  />
+                </div>
+                <div class="panel-body">
+                  <span class="chip">
+                    <span class="jp">{meta.kanji}</span>
+                    {lang === 'es' ? meta.es : meta.en}
+                  </span>
+                  <h3>{copy.title}</h3>
+                  <p class="deck">{copy.deck}</p>
+                  <span class="meta mono">
+                    {formatDate(lang, new Date(a.date))} · {culturaReadingMinutes(copy)} {ui.minRead}
+                    <span class="read">{ui.read} →</span>
+                  </span>
+                </div>
+              </a>
+            );
+          })}
+        </div>
+      </section>
+
+      <section class="agenda" id="agenda">
+        <div class="wrap">
+          <div class="section-head reveal">
+            <h2>{ui.agendaTitle}<span class="jp head-jp">予定</span></h2>
+            <p class="mono agenda-note">{ui.agendaNote}</p>
+          </div>
+          <ul class="agenda-list">
+            {CULTURA_AGENDA.map((e) => (
+              <li class="agenda-row reveal">
+                <span class="agenda-kanji jp" aria-hidden="true">{e.kanji}</span>
+                <div class="agenda-main">
+                  <strong>{e.name}</strong>
+                  <span class="mono">{e.place}</span>
+                </div>
+                <span class="window-chip mono">{e.window[lang]}</span>
+                <a href={e.url} target="_blank" rel="noopener noreferrer">{ui.agendaCta} ↗</a>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
+      <section class="manifesto" id="manifiesto">
+        <div class="manifesto-bubble reveal">{ui.manifestoBubble}</div>
+        <div class="manifesto-text reveal">
+          <h2>{ui.manifestoTitle}</h2>
+          {ui.manifesto.map((p) => <p>{p}</p>)}
+          <div class="manifesto-links">
+            <a class="link-chip" href={`/${lang}/comics/`}>{ui.manifestoLinks.comics} →</a>
+            <a class="link-chip" href={`/${lang}/about/`}>{ui.manifestoLinks.about} →</a>
+            <a class="link-chip" href="https://economiachanante.com/" rel="noopener">{ui.manifestoLinks.sister} ↗</a>
+          </div>
+        </div>
+      </section>
+
+      <p class="disclosure mono">{ui.disclosure}</p>
+    </main>
+
+    <Footer lang={lang} />
+
+    <script>
+      const $$ = (s: string, r: ParentNode = document) => Array.from(r.querySelectorAll(s));
+
+      const io = new IntersectionObserver(
+        (entries) => {
+          for (const e of entries) {
+            if (e.isIntersecting) {
+              e.target.classList.add('in');
+              io.unobserve(e.target);
+            }
+          }
+        },
+        { threshold: 0.12 },
+      );
+      $$('.reveal').forEach((el) => io.observe(el));
+
+      const tabs = $$('.tab') as HTMLButtonElement[];
+      const panels = $$('.panel') as HTMLElement[];
+      const countNum = document.getElementById('count-num');
+      const countWord = document.getElementById('count-word');
+      const grid = document.getElementById('panel-grid');
+      const singular = grid?.dataset.singular ?? '';
+      const plural = grid?.dataset.plural ?? '';
+
+      function applyFilter(cat: string, push = true) {
+        tabs.forEach((t) => t.setAttribute('aria-pressed', String(t.dataset.filter === cat)));
+        let visible = 0;
+        panels.forEach((p) => {
+          const show = cat === 'all' || p.dataset.cat === cat;
+          p.hidden = !show;
+          if (show) {
+            p.style.setProperty('--i', String(visible++));
+            p.classList.remove('pop');
+            void p.offsetWidth;
+            p.classList.add('pop');
+          }
+        });
+        if (countNum) countNum.textContent = String(visible);
+        if (countWord) countWord.textContent = visible === 1 ? singular : plural;
+        if (push) {
+          const url = cat === 'all' ? location.pathname : `${location.pathname}#${cat}`;
+          history.replaceState(null, '', url);
+        }
+      }
+
+      tabs.forEach((t) => t.addEventListener('click', () => applyFilter(t.dataset.filter ?? 'all')));
+      const hash = location.hash.slice(1);
+      applyFilter(['cine', 'rock', 'festivales', 'conciertos'].includes(hash) ? hash : 'all', false);
+
+      const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (!reduce) {
+        const layers = $$('[data-depth]') as HTMLElement[];
+        const hero = document.querySelector('.hero') as HTMLElement | null;
+        let raf = 0;
+        window.addEventListener(
+          'scroll',
+          () => {
+            if (raf) return;
+            raf = requestAnimationFrame(() => {
+              const y = window.scrollY;
+              if (hero && y < hero.offsetHeight + 200) {
+                layers.forEach((l) => {
+                  l.style.transform = `translateY(${y * Number(l.dataset.depth)}px)`;
+                });
+              }
+              raf = 0;
+            });
+          },
+          { passive: true },
+        );
+      }
+    </script>
+  </body>
+</html>

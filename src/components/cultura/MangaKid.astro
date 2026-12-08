@@ -1,0 +1,71 @@
+---
+interface Props {
+  uid: string;
+  burst?: boolean;
+}
+const { uid, burst = false } = Astro.props;
+const rays = Array.from({ length: 16 }, (_, i) => {
+  const a = (Math.PI * 2 * i) / 16 + 0.19;
+  return {
+    x1: 120 + Math.cos(a) * 96,
+    y1: 120 + Math.sin(a) * 96,
+    x2: 120 + Math.cos(a) * 150,
+    y2: 120 + Math.sin(a) * 150,
+  };
+});
+---
+
+<g>
+  <defs>
+    <pattern id={`kidht-${uid}`} width="6" height="6" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#1c1712" opacity="0.35" />
+    </pattern>
+  </defs>
+  {burst && (
+    <g stroke="#1c1712" stroke-width="3" opacity="0.5">
+      {rays.map((r) => <line x1={r.x1} y1={r.y1} x2={r.x2} y2={r.y2} />)}
+    </g>
+  )}
+  {/* shoulders / vermillion jacket */}
+  <path d="M28 258 C34 208 70 190 120 190 C170 190 206 208 212 258 Z" fill="#e8402a" stroke="#1c1712" stroke-width="6" />
+  <path d="M96 196 L120 224 L144 196" fill="none" stroke="#1c1712" stroke-width="5" />
+  {/* headphones around neck */}
+  <path d="M74 206 C86 232 154 232 166 206" fill="none" stroke="#ffb703" stroke-width="12" stroke-linecap="round" />
+  <rect x="60" y="198" width="24" height="30" rx="9" fill="#ffb703" stroke="#1c1712" stroke-width="5" />
+  <rect x="156" y="198" width="24" height="30" rx="9" fill="#ffb703" stroke="#1c1712" stroke-width="5" />
+  {/* neck */}
+  <rect x="104" y="164" width="32" height="34" fill="#fbf5e6" stroke="#1c1712" stroke-width="5" />
+  {/* back hair spikes */}
+  <path
+    d="M120 18 L138 44 L162 26 L166 56 L196 48 L186 78 L214 84 L192 104 L206 128 L178 128 L182 152 L156 140 L120 150 L84 140 L58 152 L62 128 L34 128 L48 104 L26 84 L54 78 L44 48 L74 56 L78 26 L102 44 Z"
+    fill="#2b44ff"
+    stroke="#1c1712"
+    stroke-width="6"
+    stroke-linejoin="round"
+  />
+  {/* face */}
+  <path d="M62 92 C62 60 178 60 178 92 C178 132 160 172 120 172 C80 172 62 132 62 92 Z" fill="#fbf5e6" stroke="#1c1712" stroke-width="6" />
+  {/* fringe */}
+  <path d="M60 92 L74 66 L86 88 L100 60 L114 86 L128 58 L142 86 L156 62 L168 88 L180 92 C180 66 160 52 120 52 C80 52 60 66 60 92 Z" fill="#2b44ff" stroke="#1c1712" stroke-width="5" stroke-linejoin="round" />
+  {/* ahoge */}
+  <path d="M118 50 C112 30 128 16 142 22 C132 26 128 36 130 48" fill="#2b44ff" stroke="#1c1712" stroke-width="4" />
+  {/* brows */}
+  <path d="M76 100 L104 94" stroke="#1c1712" stroke-width="6" stroke-linecap="round" />
+  <path d="M136 94 L164 100" stroke="#1c1712" stroke-width="6" stroke-linecap="round" />
+  {/* eyes */}
+  <ellipse cx="92" cy="116" rx="15" ry="18" fill="#fff" stroke="#1c1712" stroke-width="5" />
+  <ellipse cx="148" cy="116" rx="15" ry="18" fill="#fff" stroke="#1c1712" stroke-width="5" />
+  <circle cx="94" cy="118" r="8" fill="#2b44ff" />
+  <circle cx="146" cy="118" r="8" fill="#2b44ff" />
+  <circle cx="94" cy="118" r="3.6" fill="#1c1712" />
+  <circle cx="146" cy="118" r="3.6" fill="#1c1712" />
+  <circle cx="97" cy="112" r="2.6" fill="#fff" />
+  <circle cx="149" cy="112" r="2.6" fill="#fff" />
+  {/* cheek screentone */}
+  <ellipse cx="74" cy="140" rx="10" ry="6" fill={`url(#kidht-${uid})`} />
+  <ellipse cx="166" cy="140" rx="10" ry="6" fill={`url(#kidht-${uid})`} />
+  {/* nose + grin */}
+  <path d="M120 128 L116 138 L122 140" fill="none" stroke="#1c1712" stroke-width="4" stroke-linecap="round" />
+  <path d="M96 148 C104 162 136 162 144 148 C136 154 104 154 96 148 Z" fill="#1c1712" />
+  <path d="M100 150 C110 156 130 156 140 150 L138 154 C128 158 112 158 102 154 Z" fill="#fff" />
+</g>

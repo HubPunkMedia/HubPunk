@@ -1,0 +1,248 @@
+---
+import MangaKid from './MangaKid.astro';
+
+interface Props {
+  motif: string;
+  uid: string;
+  label: string;
+}
+const { motif, uid, label } = Astro.props;
+
+const flashes = [
+  { x: 40, y: 36 },
+  { x: 300, y: 30 },
+  { x: 356, y: 74 },
+];
+const dark = motif === 'bola' || motif === 'luces';
+const flags = [
+  { x: 60, c: '#ffb703' },
+  { x: 110, c: '#2b44ff' },
+  { x: 160, c: '#ff2e88' },
+  { x: 210, c: '#ffb703' },
+  { x: 260, c: '#2b44ff' },
+  { x: 310, c: '#ff2e88' },
+];
+const crowd = [62, 94, 126, 158, 190, 222, 254, 286, 318, 350];
+---
+
+<svg viewBox="0 0 400 250" preserveAspectRatio="xMidYMid slice" role="img" aria-label={label}>
+  <defs>
+    <pattern id={`ht-${uid}`} width="7" height="7" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.3" fill="#1c1712" opacity="0.28" />
+    </pattern>
+    <pattern id={`htw-${uid}`} width="7" height="7" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.3" fill="#fbf5e6" opacity="0.4" />
+    </pattern>
+  </defs>
+
+  <rect width="400" height="250" fill={dark ? '#1c1712' : '#fbf5e6'} />
+  <rect width="400" height="250" fill={`url(#${dark ? 'htw' : 'ht'}-${uid})`} opacity="0.5" />
+
+  {motif === 'micro' && (
+    <g>
+      {[0, 1, 2].map((i) => (
+        <path d={`M${210 + i * 22} 40 C${230 + i * 22} 60 ${230 + i * 22} 90 ${210 + i * 22} 110`} fill="none" stroke="#1c1712" stroke-width="4" opacity={0.8 - i * 0.22} />
+      ))}
+      <circle cx="150" cy="70" r="30" fill="#1c1712" stroke="#1c1712" stroke-width="5" />
+      <circle cx="150" cy="70" r="30" fill={`url(#htw-${uid})`} />
+      <path d="M126 62 L174 62 M124 74 L176 74 M128 86 L172 86" stroke="#fbf5e6" stroke-width="2" opacity="0.5" />
+      <path d="M138 98 L162 98 L156 152 L144 152 Z" fill="#e8402a" stroke="#1c1712" stroke-width="5" />
+      <path d="M150 152 L150 208" stroke="#1c1712" stroke-width="7" />
+      <ellipse cx="150" cy="214" rx="42" ry="9" fill="#1c1712" />
+      <path d="M150 212 C220 236 262 190 336 212" fill="none" stroke="#1c1712" stroke-width="4" />
+      {flashes.slice(0, 2).map((f) => (
+        <path
+          d={`M${f.x + 220} ${f.y + 60} l4 10 l10 4 l-10 4 l-4 10 l-4 -10 l-10 -4 l10 -4 Z`}
+          fill="#ffb703"
+          stroke="#1c1712"
+          stroke-width="3"
+        />
+      ))}
+      <text x="24" y="46" font-family="'Zen Kaku Gothic New', sans-serif" font-weight="900" font-size="26" fill="#1c1712">変</text>
+    </g>
+  )}
+
+  {motif === 'bola' && (
+    <g>
+      <circle cx="150" cy="125" r="78" fill="#1c1712" stroke="#fbf5e6" stroke-width="5" />
+      <circle cx="150" cy="125" r="78" fill={`url(#htw-${uid})`} />
+      <path d="M96 84 C110 66 138 60 158 66" fill="none" stroke="#fbf5e6" stroke-width="6" stroke-linecap="round" opacity="0.85" />
+      {['1932', '1937', '2017'].map((y, i) => (
+        <g>
+          <rect x="252" y={40 + i * 62} width="96" height="44" fill="#fbf5e6" stroke="#1c1712" stroke-width="4" transform={`rotate(${i === 1 ? -2 : 2} 300 ${62 + i * 62})`} />
+          <text x="300" y={69 + i * 62} text-anchor="middle" font-family="'Archivo Black', sans-serif" font-size="22" fill="#1c1712" transform={`rotate(${i === 1 ? -2 : 2} 300 ${62 + i * 62})`}>{y}</text>
+        </g>
+      ))}
+      <path d="M228 125 L252 102 M228 125 L252 164 M228 125 L252 62" stroke="#fbf5e6" stroke-width="3" opacity="0.6" />
+      <text x="24" y="232" font-family="'Zen Kaku Gothic New', sans-serif" font-weight="900" font-size="24" fill="#fbf5e6">黒球</text>
+    </g>
+  )}
+
+  {motif === 'ampli' && (
+    <g>
+      <rect x="70" y="150" width="180" height="72" fill="#1c1712" stroke="#1c1712" stroke-width="5" />
+      <rect x="82" y="162" width="156" height="48" fill={`url(#htw-${uid})`} stroke="#fbf5e6" stroke-width="3" />
+      <rect x="90" y="92" width="140" height="56" fill="#e8402a" stroke="#1c1712" stroke-width="5" />
+      <rect x="100" y="102" width="86" height="36" fill={`url(#htw-${uid})`} stroke="#1c1712" stroke-width="3" />
+      {[0, 1, 2].map((i) => <circle cx={200 + i * 12} cy={110} r="4" fill="#ffb703" stroke="#1c1712" stroke-width="2" />)}
+      <path d="M200 128 L224 128" stroke="#1c1712" stroke-width="4" />
+      <path d="M282 26 L252 92 L276 92 L240 164 L292 82 L266 82 L302 26 Z" fill="#ffb703" stroke="#1c1712" stroke-width="4" />
+      <path d="M250 190 C300 206 322 160 366 176" fill="none" stroke="#1c1712" stroke-width="4" />
+      {[0, 1, 2].map((i) => (
+        <path d={`M${244 + i * 16} 100 C${258 + i * 16} 112 ${258 + i * 16} 132 ${244 + i * 16} 144`} fill="none" stroke="#1c1712" stroke-width="3.5" opacity={0.75 - i * 0.2} />
+      ))}
+      <text x="24" y="46" font-family="'Zen Kaku Gothic New', sans-serif" font-weight="900" font-size="26" fill="#1c1712">燃</text>
+    </g>
+  )}
+
+  {motif === 'javis' && (
+    <g>
+      {[60, 210].map((x) => (
+        <g>
+          <path d={`M${x} 210 L${x + 14} 120 L${x + 76} 120 L${x + 90} 210`} fill="none" stroke="#1c1712" stroke-width="6" />
+          <path d={`M${x + 8} 168 L${x + 82} 168`} stroke="#1c1712" stroke-width="5" />
+          <rect x={x + 12} y={92} width="66" height="34" fill="#e8402a" stroke="#1c1712" stroke-width="5" />
+          <text x={x + 45} y={116} text-anchor="middle" font-family="'Archivo Black', sans-serif" font-size="17" fill="#fbf5e6">JAVI</text>
+          <path d={`M${x + 14} 120 L${x + 76} 150 M${x + 76} 120 L${x + 14} 150`} stroke="#1c1712" stroke-width="4" />
+        </g>
+      ))}
+      <rect x="140" y="34" width="120" height="34" fill="#1c1712" />
+      <rect x="140" y="66" width="120" height="26" fill="#fbf5e6" stroke="#1c1712" stroke-width="4" />
+      {[0, 1, 2, 3, 4].map((i) => (
+        <path d={`M${146 + i * 24} 34 L${158 + i * 24} 34 L${150 + i * 24} 68 L${138 + i * 24} 68 Z`} fill="#fbf5e6" opacity={i % 2 ? 1 : 0.15} />
+      ))}
+      <path d="M200 150 C192 138 176 140 176 152 C176 162 190 170 200 178 C210 170 224 162 224 152 C224 140 208 138 200 150 Z" fill="#ffb703" stroke="#1c1712" stroke-width="4" />
+      <text x="24" y="46" font-family="'Zen Kaku Gothic New', sans-serif" font-weight="900" font-size="26" fill="#1c1712">双</text>
+    </g>
+  )}
+
+  {motif === 'entradas' && (
+    <g>
+      <g transform="rotate(-6 150 110)">
+        <rect x="60" y="70" width="180" height="80" fill="#ffb703" stroke="#1c1712" stroke-width="5" />
+        <path d="M200 70 L200 150" stroke="#1c1712" stroke-width="3" stroke-dasharray="6 5" />
+        <text x="130" y="105" text-anchor="middle" font-family="'Archivo Black', sans-serif" font-size="19" fill="#1c1712">AULLIDOS</text>
+        <text x="130" y="128" text-anchor="middle" font-family="'Zen Kaku Gothic New', sans-serif" font-weight="700" font-size="13" fill="#1c1712">TOUR · 2026-27</text>
+        <circle cx="220" cy="110" r="12" fill="#e8402a" stroke="#1c1712" stroke-width="3" />
+      </g>
+      <g transform="rotate(4 240 170)">
+        <rect x="150" y="130" width="180" height="80" fill="#fbf5e6" stroke="#1c1712" stroke-width="5" />
+        <path d="M290 130 L290 210" stroke="#1c1712" stroke-width="3" stroke-dasharray="6 5" />
+        <text x="220" y="165" text-anchor="middle" font-family="'Archivo Black', sans-serif" font-size="19" fill="#1c1712">30 ENE</text>
+        <text x="220" y="188" text-anchor="middle" font-family="'Zen Kaku Gothic New', sans-serif" font-weight="700" font-size="13" fill="#1c1712">CIRCO PRICE</text>
+        {[0, 1, 2, 3, 4, 5, 6, 7].map((i) => (
+          <rect x={300 + i * 3.4} y="150" width={i % 3 === 0 ? 2.4 : 1.2} height="40" fill="#1c1712" />
+        ))}
+      </g>
+      <path d="M330 40 l5 12 l12 5 l-12 5 l-5 12 l-5 -12 l-12 -5 l12 -5 Z" fill="#ff2e88" stroke="#1c1712" stroke-width="3" />
+      <text x="24" y="46" font-family="'Zen Kaku Gothic New', sans-serif" font-weight="900" font-size="26" fill="#1c1712">狼</text>
+    </g>
+  )}
+
+  {motif === 'almodovar' && (
+    <g>
+      <rect x="300" y="0" width="52" height="250" fill="#e8402a" stroke="#1c1712" stroke-width="5" />
+      {[0, 1, 2, 3, 4, 5, 6].map((i) => (
+        <g>
+          <rect x="306" y={10 + i * 36} width="10" height="14" fill="#fbf5e6" />
+          <rect x="336" y={10 + i * 36} width="10" height="14" fill="#fbf5e6" />
+        </g>
+      ))}
+      <path d="M60 250 C60 190 90 176 130 176 C170 176 200 190 200 250 Z" fill="#e8402a" stroke="#1c1712" stroke-width="6" />
+      <path d="M92 176 C88 150 92 120 130 116 C168 120 172 150 168 176 C160 190 100 190 92 176 Z" fill="#fbf5e6" stroke="#1c1712" stroke-width="5" />
+      <path d="M84 128 C80 92 108 74 132 76 C164 78 180 96 176 124 C168 108 150 100 130 102 C108 104 92 112 84 128 Z" fill="#fbf5e6" stroke="#1c1712" stroke-width="5" />
+      <path d="M92 112 C104 100 150 98 168 112" fill="none" stroke="#1c1712" stroke-width="3" opacity="0.5" />
+      <circle cx="110" cy="140" r="15" fill="none" stroke="#1c1712" stroke-width="5" />
+      <circle cx="152" cy="140" r="15" fill="none" stroke="#1c1712" stroke-width="5" />
+      <path d="M125 140 L137 140" stroke="#1c1712" stroke-width="5" />
+      <circle cx="110" cy="140" r="4" fill="#1c1712" />
+      <circle cx="152" cy="140" r="4" fill="#1c1712" />
+      <path d="M118 164 C126 170 138 170 146 164" fill="none" stroke="#1c1712" stroke-width="4" stroke-linecap="round" />
+      <rect x="222" y="196" width="60" height="20" fill="#1c1712" />
+      <rect x="222" y="214" width="60" height="16" fill="#fbf5e6" stroke="#1c1712" stroke-width="4" />
+      <text x="24" y="46" font-family="'Zen Kaku Gothic New', sans-serif" font-weight="900" font-size="24" fill="#1c1712">監督</text>
+    </g>
+  )}
+
+  {motif === 'vinilo' && (
+    <g>
+      <circle cx="150" cy="125" r="80" fill="#1c1712" stroke="#1c1712" stroke-width="5" />
+      <circle cx="150" cy="125" r="80" fill={`url(#htw-${uid})`} opacity="0.5" />
+      {[62, 48, 36].map((r) => (
+        <circle cx="150" cy="125" r={r} fill="none" stroke="#fbf5e6" stroke-width="2" opacity="0.35" />
+      ))}
+      <circle cx="150" cy="125" r="26" fill="#ffb703" stroke="#1c1712" stroke-width="4" />
+      <circle cx="150" cy="125" r="4" fill="#1c1712" />
+      <path d="M96 76 C112 60 138 54 158 60" fill="none" stroke="#fbf5e6" stroke-width="5" stroke-linecap="round" opacity="0.8" />
+      <circle cx="308" cy="44" r="11" fill="#fbf5e6" stroke="#1c1712" stroke-width="5" />
+      <path d="M308 44 L308 92 L246 132" fill="none" stroke="#1c1712" stroke-width="6" />
+      <rect x="234" y="124" width="20" height="14" fill="#e8402a" stroke="#1c1712" stroke-width="3" transform="rotate(-32 244 131)" />
+      {flashes.map((f) => (
+        <path
+          d={`M${f.x + 20} ${f.y + 130} l4 10 l10 4 l-10 4 l-4 10 l-4 -10 l-10 -4 l10 -4 Z`}
+          fill="#ff2e88"
+          stroke="#1c1712"
+          stroke-width="3"
+        />
+      ))}
+      <text x="24" y="46" font-family="'Zen Kaku Gothic New', sans-serif" font-weight="900" font-size="26" fill="#1c1712">亀</text>
+    </g>
+  )}
+
+  {motif === 'luces' && (
+    <g>
+      <rect x="40" y="18" width="320" height="18" fill="#fbf5e6" stroke="#1c1712" stroke-width="4" />
+      {[0, 1, 2, 3, 4, 5, 6, 7].map((i) => (
+        <path d={`M${48 + i * 40} 18 L${68 + i * 40} 36 M${68 + i * 40} 18 L${48 + i * 40} 36`} stroke="#1c1712" stroke-width="2.5" />
+      ))}
+      {[90, 190, 290].map((x) => (
+        <rect x={x - 12} y={36} width="24" height="16" fill="#fbf5e6" stroke="#1c1712" stroke-width="4" />
+      ))}
+      <path d="M90 52 L34 212 L150 212 Z" fill="#ffb703" opacity="0.8" />
+      <path d="M190 52 L140 212 L252 212 Z" fill="#2b44ff" opacity="0.85" />
+      <path d="M290 52 L242 212 L356 212 Z" fill="#ff2e88" opacity="0.85" />
+      {crowd.map((x, i) => (
+        <g stroke="#fbf5e6" stroke-width="4" stroke-linecap="round" fill="none">
+          <path d={`M${x - 5} 236 L${x - 13} ${206 - (i % 3) * 5} M${x + 5} 236 L${x + 13} ${208 - (i % 2) * 6}`} />
+          <circle cx={x - 13} cy={206 - (i % 3) * 5} r="3.5" fill="#fbf5e6" stroke="none" />
+          <circle cx={x + 13} cy={208 - (i % 2) * 6} r="3.5" fill="#fbf5e6" stroke="none" />
+          <circle cx={x} cy={241} r="7" fill="#fbf5e6" stroke="none" />
+        </g>
+      ))}
+      <text x="24" y="232" font-family="'Zen Kaku Gothic New', sans-serif" font-weight="900" font-size="24" fill="#fbf5e6">蘇</text>
+    </g>
+  )}
+
+  {motif === 'carpa' && (
+    <g>
+      <path d="M20 58 C120 88 280 88 380 58" fill="none" stroke="#1c1712" stroke-width="3" />
+      {flags.map((f) => (
+        <path d={`M${f.x} ${74 + Math.sin(f.x / 60) * 6} l10 22 l10 -22 Z`} fill={f.c} stroke="#1c1712" stroke-width="3" />
+      ))}
+      <path d="M60 128 L200 44 L340 128 Z" fill="#e8402a" stroke="#1c1712" stroke-width="6" />
+      <path d="M130 86 L200 44 L270 86 L246 128 L154 128 Z" fill="#fbf5e6" stroke="#1c1712" stroke-width="4" />
+      <path d="M176 59 L200 44 L224 59 L214 128 L186 128 Z" fill="#e8402a" stroke="#1c1712" stroke-width="3" />
+      {[0, 1, 2, 3, 4, 5, 6].map((i) => (
+        <path d={`M${60 + i * 40} 128 C${70 + i * 40} 142 ${90 + i * 40} 142 ${100 + i * 40} 128`} fill="#ffb703" stroke="#1c1712" stroke-width="4" />
+      ))}
+      <path d="M70 140 L70 216 M330 140 L330 216" stroke="#1c1712" stroke-width="6" />
+      <rect x="168" y="164" width="64" height="52" fill="#1c1712" />
+      <path d="M168 164 L200 148 L232 164" fill="#ffb703" stroke="#1c1712" stroke-width="4" />
+      <path d="M20 216 L380 216" stroke="#1c1712" stroke-width="5" />
+      {flashes.slice(0, 2).map((f) => (
+        <path
+          d={`M${f.x + 250} ${f.y + 120} l4 10 l10 4 l-10 4 l-4 10 l-4 -10 l-10 -4 l10 -4 Z`}
+          fill="#fff"
+          stroke="#1c1712"
+          stroke-width="3"
+        />
+      ))}
+      <text x="24" y="46" font-family="'Zen Kaku Gothic New', sans-serif" font-weight="900" font-size="26" fill="#1c1712">春</text>
+    </g>
+  )}
+
+  <g transform="translate(324,166) scale(0.3)">
+    <MangaKid uid={`stamp-${uid}`} />
+  </g>
+  <rect x="3" y="3" width="394" height="244" fill="none" stroke="#1c1712" stroke-width="6" />
+</svg>

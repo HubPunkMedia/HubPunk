@@ -1,0 +1,193 @@
+---
+import BaseHead from '../../../components/BaseHead.astro';
+import Masthead from '../../../components/Masthead.astro';
+import Footer from '../../../components/Footer.astro';
+import CoverArt from '../../../components/cultura/CoverArt.astro';
+import MangaKid from '../../../components/cultura/MangaKid.astro';
+import { LOCALES, type Locale } from '../../../i18n';
+import { formatDate } from '../../../lib/articles';
+import {
+  CULTURA_CATEGORY_META,
+  CULTURA_UI,
+  culturaArticlePath,
+  culturaPath,
+  culturaReadingMinutes,
+  sortedCulturaArticles,
+  type CulturaArticle,
+} from '../../../lib/cultura';
+import '../../../styles/cultura.css';
+
+export function getStaticPaths() {
+  const ordered = sortedCulturaArticles();
+  return LOCALES.flatMap((lang) =>
+    ordered.map((article) => ({ params: { lang, slug: article.slug }, props: { article } })),
+  );
+}
+
+const { article } = Astro.props as { article: CulturaArticle };
+const locale = Astro.params.lang as Locale;
+const ui = CULTURA_UI[locale];
+const copy = article[locale];
+const meta = CULTURA_CATEGORY_META[article.category];
+const ordered = sortedCulturaArticles();
+const idx = ordered.findIndex((a) => a.slug === article.slug);
+const prev = ordered[(idx - 1 + ordered.length) % ordered.length];
+const next = ordered[(idx + 1) % ordered.length];
+const related = ordered.filter((a) => a.category === article.category && a.slug !== article.slug).slice(0, 2);
+const minutes = culturaReadingMinutes(copy);
+const equivalents = Object.fromEntries(LOCALES.map((l) => [l, culturaArticlePath(l, article.slug)]));
+---
+
+<html lang={locale}>
+  <BaseHead
+    lang={locale}
+    title={`${copy.title} · ${ui.nav} · HubPunk`}
+    description={copy.deck}
+    path={culturaArticlePath(locale, article.slug)}
+    alternates={LOCALES.map((l) => ({ lang: l, path: culturaArticlePath(l, article.slug) }))}
+  />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Zen+Kaku+Gothic+New:wght@500;700;900&display=swap"
+    rel="stylesheet"
+  />
+  <body class="cultura cultura-article">
+    <Masthead lang={locale} equivalents={equivalents} currentSection="cultura" />
+    <div class="progress" id="progress" aria-hidden="true"></div>
+
+    <main>
+      <nav class="crumbs mono" aria-label={ui.back}>
+        <a href={culturaPath(locale)}>← {ui.back}</a>
+        <span class="crumb-sep" aria-hidden="true">/</span>
+        <span class="chip" style={`--cat:${meta.color}; --cat-text:${meta.text}`}>
+          <span class="jp">{meta.kanji}</span>
+          {locale === 'es' ? meta.es : meta.en}
+        </span>
+      </nav>
+
+      <header class="article-head" style={`--cat:${meta.color}`}>
+        <div class="head-text reveal">
+          <h1>{copy.title}</h1>
+          <p class="dek">{copy.deck}</p>
+          <p class="head-meta mono">
+            {ui.published} {formatDate(locale, new Date(article.date))} · {minutes} {ui.minRead} · {ui.byline}
+          </p>
+        </div>
+        <figure class="head-cover reveal">
+          <CoverArt
+            motif={article.motif}
+            uid={`art-${locale}-${article.slug}`}
+            label={locale === 'es' ? `Portada manga: ${copy.title}` : `Manga cover: ${copy.title}`}
+          />
+        </figure>
+      </header>
+
+      <article class="article-body">
+        {copy.body.map((p, i) => (
+          <>
+            <p class="reveal">{p}</p>
+            {i === 1 && <blockquote class="pull-quote reveal">{copy.quote}</blockquote>}
+          </>
+        ))}
+      </article>
+
+      <section class="sources reveal">
+        <h2>{ui.sources}</h2>
+        <ol>
+          {article.sources.map((s) => (
+            <li>
+              <a href={s.url} target="_blank" rel="noopener noreferrer">{s.title} ↗</a>
+            </li>
+          ))}
+        </ol>
+      </section>
+
+      <p class="disclosure article-disclosure mono reveal">{ui.disclosure}</p>
+
+      <nav class="prevnext" aria-label={`${ui.prev} / ${ui.next}`}>
+        <a class="pn-panel reveal" href={culturaArticlePath(locale, prev.slug)}>
+          <span class="mono">← {ui.prev}</span>
+          <strong>{prev[locale].title}</strong>
+        </a>
+        <a class="pn-panel next reveal" href={culturaArticlePath(locale, next.slug)}>
+          <span class="mono">{ui.next} →</span>
+          <strong>{next[locale].title}</strong>
+        </a>
+      </nav>
+
+      <section class="related">
+        <div class="section-head reveal">
+          <h2>{ui.related}<span class="jp head-jp">関連</span></h2>
+        </div>
+        <div class="related-grid">
+          {related.map((a, i) => {
+            const rCopy = a[locale];
+            const rMeta = CULTURA_CATEGORY_META[a.category];
+            return (
+              <a
+                class="panel"
+                href={culturaArticlePath(locale, a.slug)}
+                style={`--i:${i}; --cat:${rMeta.color}; --cat-text:${rMeta.text}`}
+              >
+                <div class="panel-cover">
+                  <CoverArt
+                    motif={a.motif}
+                    uid={`rel-${locale}-${a.slug}`}
+                    label={locale === 'es' ? `Portada manga: ${rCopy.title}` : `Manga cover: ${rCopy.title}`}
+                  />
+                </div>
+                <div class="panel-body">
+                  <span class="chip">
+                    <span class="jp">{rMeta.kanji}</span>
+                    {locale === 'es' ? rMeta.es : rMeta.en}
+                  </span>
+                  <h3>{rCopy.title}</h3>
+                  <span class="meta mono">
+                    {formatDate(locale, new Date(a.date))} · {culturaReadingMinutes(rCopy)} {ui.minRead}
+                    <span class="read">{ui.read} →</span>
+                  </span>
+                </div>
+              </a>
+            );
+          })}
+        </div>
+      </section>
+
+      <div class="back-cta reveal">
+        <svg class="back-kid" viewBox="0 0 240 260" aria-hidden="true"><MangaKid uid={`back-${locale}`} /></svg>
+        <a class="btn btn-red" href={culturaPath(locale)}>{ui.back} ↑</a>
+      </div>
+    </main>
+
+    <Footer lang={locale} />
+
+    <script>
+      const $$ = (s: string, r: ParentNode = document) => Array.from(r.querySelectorAll(s));
+
+      const io = new IntersectionObserver(
+        (entries) => {
+          for (const e of entries) {
+            if (e.isIntersecting) {
+              e.target.classList.add('in');
+              io.unobserve(e.target);
+            }
+          }
+        },
+        { threshold: 0.1 },
+      );
+      $$('.reveal').forEach((el) => io.observe(el));
+
+      const bar = document.getElementById('progress');
+      if (bar) {
+        const update = () => {
+          const doc = document.documentElement;
+          const max = doc.scrollHeight - doc.clientHeight;
+          const p = max > 0 ? Math.min(1, Math.max(0, doc.scrollTop / max)) : 0;
+          bar.style.transform = `scaleX(${p})`;
+        };
+        window.addEventListener('scroll', update, { passive: true });
+        window.addEventListener('resize', update);
+        update();
+      }
+    </script>
+  </body>
+</html>

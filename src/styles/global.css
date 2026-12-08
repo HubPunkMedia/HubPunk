@@ -198,6 +198,29 @@ h3 {
   box-shadow: 0 0 12px rgba(0, 229, 255, 0.25);
 }
 
+.masthead nav a.nav-cultura {
+  color: #ffb703;
+  border-color: rgba(255, 183, 3, 0.45);
+}
+
+.masthead nav a.nav-cultura:hover,
+.masthead nav a.nav-cultura[aria-current='page'] {
+  color: #ffb703;
+  border-color: #ffb703;
+  box-shadow: 0 0 12px rgba(255, 183, 3, 0.3);
+}
+
+@media (min-width: 721px) and (max-width: 1360px) {
+  .masthead nav {
+    gap: 0.1rem;
+  }
+  .masthead nav a {
+    font-size: 0.85rem;
+    letter-spacing: 0.04em;
+    padding: 0.35rem 0.5rem;
+  }
+}
+
 /* Front page */
 .kicker {
   display: inline-flex;

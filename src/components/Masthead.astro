@@ -50,6 +50,9 @@ const today = new Intl.DateTimeFormat(lang === 'es' ? 'es-ES' : 'en-US', {
           </a>
         ))
       }
+      <a class="nav-cultura" href={`/${lang}/cultura/`} aria-current={currentSection === 'cultura' ? 'page' : undefined}>
+        {ui.culturaNav}
+      </a>
     </nav>
   </div>
 </header>

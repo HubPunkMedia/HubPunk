@@ -44,6 +44,7 @@ interface UIStrings {
   allNews: string;
   switchLang: string;
   sisterPaper: string;
+  culturaNav: string;
   minutesRead: string;
   dailyQuote: string;
   dailyComic: string;
@@ -101,6 +102,7 @@ export const UI: Record<Locale, UIStrings> = {
     allNews: 'Portada',
     switchLang: 'Idioma',
     sisterPaper: 'Economía Chanante',
+    culturaNav: 'Cultura',
     minutesRead: 'min de lectura',
     dailyQuote: 'La frase del día',
     dailyComic: 'La viñeta del día',
@@ -158,6 +160,7 @@ export const UI: Record<Locale, UIStrings> = {
     allNews: 'Front page',
     switchLang: 'Language',
     sisterPaper: 'Economía Chanante',
+    culturaNav: 'Culture',
     minutesRead: 'min read',
     dailyQuote: 'Quote of the day',
     dailyComic: "Today's strip",

@@ -1,0 +1,1046 @@
+/* Cultura — manga zine design system (scoped to body.cultura) */
+
+html:has(body.cultura) {
+  background: #f4ead2;
+  scrollbar-color: #1c1712 #f4ead2;
+}
+html:has(body.cultura)::-webkit-scrollbar {
+  width: 12px;
+}
+html:has(body.cultura)::-webkit-scrollbar-track {
+  background: #f4ead2;
+  border-left: 2px solid #1c1712;
+}
+html:has(body.cultura)::-webkit-scrollbar-thumb {
+  background: #1c1712;
+  border: 2px solid #f4ead2;
+}
+html:has(body.cultura)::-webkit-scrollbar-thumb:hover {
+  background: #e8402a;
+}
+
+body.cultura {
+  --paper: #f4ead2;
+  --paper-2: #fbf5e6;
+  --ink: #1c1712;
+  --ink-soft: #5a4f42;
+  --vermillion: #e8402a;
+  --vermillion-text: #c22c19;
+  --blue: #2b44ff;
+  --amber: #ffb703;
+  --pink: #ff5d8f;
+  --teal: #0fb5a5;
+  --font-zine: 'Archivo Black', 'Chakra Petch', sans-serif;
+  --font-jp: 'Zen Kaku Gothic New', sans-serif;
+  background:
+    radial-gradient(circle at 1px 1px, rgba(28, 23, 18, 0.07) 1px, transparent 1.6px) 0 0 / 14px 14px,
+    var(--paper);
+  color: var(--ink);
+  overflow-x: hidden;
+}
+body.cultura ::selection {
+  background: var(--vermillion);
+  color: var(--paper-2);
+}
+body.cultura a {
+  color: var(--blue);
+}
+body.cultura h1,
+body.cultura h2,
+body.cultura h3 {
+  font-family: var(--font-zine);
+  letter-spacing: 0.005em;
+  color: var(--ink);
+}
+body.cultura main .mono,
+body.cultura footer .mono {
+  color: var(--ink-soft);
+}
+body.cultura .jp {
+  font-family: var(--font-jp);
+}
+body.cultura :focus-visible {
+  outline: 3px solid var(--blue);
+  outline-offset: 2px;
+}
+body.cultura footer {
+  border-top: 3px solid var(--ink);
+}
+body.cultura footer a {
+  color: var(--blue);
+}
+
+/* Ticker */
+body.cultura .ticker {
+  background: var(--ink);
+  color: var(--paper);
+  overflow: hidden;
+  border-bottom: 3px solid var(--ink);
+  padding-block: 0.45rem;
+}
+body.cultura .ticker-track {
+  display: flex;
+  width: max-content;
+  animation: cult-marquee 32s linear infinite;
+}
+body.cultura .ticker:hover .ticker-track {
+  animation-play-state: paused;
+}
+body.cultura .ticker-group {
+  display: flex;
+  gap: 2.2rem;
+  padding-right: 2.2rem;
+}
+body.cultura .ticker-item {
+  font-family: var(--font-zine);
+  font-size: 0.82rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  display: inline-flex;
+  align-items: center;
+  gap: 2.2rem;
+}
+body.cultura .ticker-star {
+  color: var(--vermillion);
+}
+@keyframes cult-marquee {
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+/* Hero */
+body.cultura .hero {
+  position: relative;
+  min-height: clamp(560px, 84vh, 880px);
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  padding: 4.5rem 1rem 4rem;
+  border-bottom: 4px solid var(--ink);
+}
+body.cultura .hero-lines {
+  position: absolute;
+  inset: -30%;
+  background: repeating-conic-gradient(
+    from 0deg at 68% 30%,
+    rgba(28, 23, 18, 0.16) 0deg 0.5deg,
+    transparent 0.5deg 2.6deg
+  );
+  -webkit-mask-image: radial-gradient(circle at 68% 30%, transparent 18%, black 62%);
+  mask-image: radial-gradient(circle at 68% 30%, transparent 18%, black 62%);
+  animation: cult-spin 150s linear infinite;
+  pointer-events: none;
+}
+@keyframes cult-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+body.cultura .hero-sun {
+  position: absolute;
+  top: 6%;
+  right: 8%;
+  width: 44vmin;
+  height: 44vmin;
+  border-radius: 50%;
+  background: var(--vermillion);
+  border: 4px solid var(--ink);
+  pointer-events: none;
+}
+body.cultura .hero-sun::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background: radial-gradient(circle at 2px 2px, rgba(251, 245, 230, 0.5) 1.6px, transparent 2.2px) 0 0 / 10px 10px;
+  -webkit-mask-image: linear-gradient(200deg, black 10%, transparent 62%);
+  mask-image: linear-gradient(200deg, black 10%, transparent 62%);
+}
+body.cultura .hero-kid {
+  position: absolute;
+  right: 3%;
+  bottom: -6px;
+  width: min(360px, 30vw);
+  z-index: 1;
+  pointer-events: none;
+  animation: cult-rise 0.7s 0.45s cubic-bezier(0.2, 0.9, 0.3, 1.2) both;
+}
+body.cultura .hero-kid svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+body.cultura .float-kanji {
+  position: absolute;
+  font-weight: 900;
+  font-size: clamp(1.6rem, 3.4vw, 2.6rem);
+  color: var(--ink);
+  background: var(--paper-2);
+  border: 3px solid var(--ink);
+  box-shadow: 5px 5px 0 var(--ink);
+  padding: 0.5rem 0.7rem;
+  writing-mode: vertical-rl;
+  pointer-events: none;
+  animation: cult-float 7s ease-in-out infinite;
+}
+body.cultura .fk-1 {
+  top: 14%;
+  left: 5%;
+  rotate: -3deg;
+}
+body.cultura .fk-2 {
+  bottom: 16%;
+  left: 12%;
+  rotate: 2deg;
+  animation-delay: 1.4s;
+  border-color: var(--blue);
+  box-shadow: 5px 5px 0 var(--blue);
+}
+body.cultura .fk-3 {
+  top: 22%;
+  right: 4%;
+  rotate: 3deg;
+  animation-delay: 2.6s;
+  border-color: var(--vermillion);
+  box-shadow: 5px 5px 0 var(--vermillion);
+}
+@keyframes cult-float {
+  50% {
+    translate: 0 -12px;
+  }
+}
+body.cultura .hero-vertical {
+  position: absolute;
+  right: 1.1rem;
+  bottom: 2rem;
+  writing-mode: vertical-rl;
+  font-weight: 700;
+  font-size: 0.95rem;
+  letter-spacing: 0.35em;
+  color: var(--ink-soft);
+  pointer-events: none;
+}
+body.cultura .hero-inner {
+  position: relative;
+  z-index: 2;
+  width: min(880px, 100%);
+}
+@media (min-width: 1000px) {
+  body.cultura .hero-inner {
+    width: min(640px, 56%);
+    justify-self: start;
+    margin-left: 5%;
+  }
+  body.cultura .fk-1 {
+    top: 4%;
+    left: 56%;
+  }
+  body.cultura .fk-2 {
+    bottom: 3%;
+    left: 30%;
+  }
+}
+@media (max-width: 999px) {
+  body.cultura .hero-kid {
+    position: static;
+    width: 190px;
+    margin: 1.6rem auto 0;
+  }
+}
+body.cultura .hero-inner > * {
+  animation: cult-rise 0.6s cubic-bezier(0.2, 0.9, 0.3, 1.2) both;
+}
+body.cultura .hero-inner > *:nth-child(2) { animation-delay: 0.08s; }
+body.cultura .hero-inner > *:nth-child(3) { animation-delay: 0.16s; }
+body.cultura .hero-inner > *:nth-child(4) { animation-delay: 0.24s; }
+body.cultura .hero-inner > *:nth-child(5) { animation-delay: 0.32s; }
+body.cultura .hero-inner > *:nth-child(6) { animation-delay: 0.42s; }
+body.cultura .hero-inner > *:nth-child(7) { animation-delay: 0.5s; }
+@keyframes cult-rise {
+  from {
+    opacity: 0;
+    transform: translateY(26px);
+  }
+}
+body.cultura .hero-kicker {
+  display: inline-block;
+  background: var(--ink);
+  color: var(--paper);
+  padding: 0.3rem 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  rotate: -1deg;
+  margin: 0 0 1rem;
+}
+body.cultura .hero-title-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.1rem;
+}
+body.cultura .hero h1 {
+  margin: 0;
+  font-size: clamp(3.4rem, 12vw, 8rem);
+  line-height: 0.94;
+  text-shadow: 5px 5px 0 var(--vermillion);
+  transform: skewX(-2deg);
+}
+body.cultura .hero-jp {
+  writing-mode: vertical-rl;
+  font-weight: 900;
+  font-size: clamp(1.3rem, 3vw, 2.1rem);
+  letter-spacing: 0.2em;
+  color: var(--blue);
+  border-left: 3px solid var(--ink);
+  padding-left: 0.7rem;
+  margin-top: 0.4rem;
+}
+body.cultura .hero-tagline {
+  font-size: clamp(1.05rem, 2.2vw, 1.35rem);
+  font-weight: 600;
+  max-width: 46ch;
+  margin: 1.1rem 0 0.4rem;
+}
+body.cultura .hero-meta {
+  margin: 0 0 1.6rem;
+  font-weight: 600;
+}
+body.cultura .hero-ctas {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+body.cultura .btn {
+  font-family: var(--font-zine);
+  font-size: 0.95rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  padding: 0.85rem 1.5rem;
+  border: 3px solid var(--ink);
+  box-shadow: 5px 5px 0 var(--ink);
+  transition: translate 0.15s, box-shadow 0.15s;
+  text-decoration: none;
+  display: inline-block;
+}
+body.cultura .btn:hover {
+  translate: -2px -2px;
+  box-shadow: 8px 8px 0 var(--ink);
+  text-decoration: none;
+}
+body.cultura .btn:active {
+  translate: 2px 2px;
+  box-shadow: 2px 2px 0 var(--ink);
+}
+body.cultura .btn-red {
+  background: var(--vermillion);
+  color: var(--paper-2);
+}
+body.cultura .btn-paper {
+  background: var(--paper-2);
+  color: var(--ink);
+}
+body.cultura .hero-bubble {
+  position: relative;
+  display: inline-block;
+  margin-top: 2.2rem;
+  background: var(--paper-2);
+  border: 3px solid var(--ink);
+  border-radius: 18px;
+  padding: 0.8rem 1.3rem;
+  font-family: var(--font-zine);
+  font-size: 1rem;
+  rotate: -2deg;
+  box-shadow: 4px 4px 0 var(--ink);
+  animation: cult-pop 0.5s 0.6s cubic-bezier(0.2, 0.9, 0.3, 1.4) both;
+}
+body.cultura .hero-bubble::after {
+  content: '';
+  position: absolute;
+  left: 26px;
+  bottom: -12px;
+  width: 18px;
+  height: 18px;
+  background: var(--paper-2);
+  border-right: 3px solid var(--ink);
+  border-bottom: 3px solid var(--ink);
+  rotate: 45deg;
+  transform: skew(12deg, 12deg);
+}
+@keyframes cult-pop {
+  from {
+    opacity: 0;
+    scale: 0.6;
+  }
+}
+body.cultura .barcode {
+  margin-top: 2.4rem;
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  opacity: 0.85;
+}
+body.cultura .barcode .mono {
+  font-size: 0.62rem;
+}
+
+/* Sections */
+body.cultura .zine {
+  padding-block: 3.2rem 3.6rem;
+}
+body.cultura .section-head {
+  display: flex;
+  align-items: baseline;
+  gap: 1.2rem;
+  flex-wrap: wrap;
+  margin-bottom: 1.4rem;
+}
+body.cultura .section-head h2 {
+  margin: 0;
+  font-size: clamp(1.7rem, 4vw, 2.5rem);
+  text-shadow: 3px 3px 0 var(--amber);
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.8rem;
+}
+body.cultura .head-jp {
+  font-size: 0.55em;
+  color: var(--vermillion-text);
+  text-shadow: none;
+}
+body.cultura .reveal {
+  opacity: 0;
+  transform: translateY(22px);
+  transition: opacity 0.55s ease, transform 0.55s cubic-bezier(0.2, 0.8, 0.3, 1);
+}
+body.cultura .reveal.in {
+  opacity: 1;
+  transform: none;
+}
+
+/* Tabs */
+body.cultura .tabs {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  flex-wrap: wrap;
+  margin-bottom: 1.8rem;
+}
+body.cultura .tab {
+  font-family: var(--font-zine);
+  font-size: 0.82rem;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.55rem 0.95rem;
+  background: var(--paper-2);
+  color: var(--ink);
+  border: 2.5px solid var(--ink);
+  box-shadow: 3px 3px 0 var(--ink);
+  cursor: pointer;
+  transition: translate 0.12s, box-shadow 0.12s, background 0.12s, color 0.12s;
+}
+body.cultura .tab:hover {
+  translate: -1px -1px;
+  box-shadow: 5px 5px 0 var(--ink);
+}
+body.cultura .tab[aria-pressed='true'] {
+  background: var(--ink);
+  color: var(--paper);
+  box-shadow: 3px 3px 0 var(--cat, var(--vermillion));
+}
+body.cultura .tab .jp {
+  font-weight: 900;
+  color: var(--ink);
+}
+body.cultura .tab[aria-pressed='true'] .jp {
+  color: var(--paper);
+}
+body.cultura .tab-count {
+  font-family: 'IBM Plex Mono', ui-monospace, monospace;
+  font-size: 0.68rem;
+  background: var(--cat, var(--vermillion));
+  color: var(--cat-text, var(--paper-2));
+  border: 1.5px solid var(--ink);
+  padding: 0 0.35rem;
+  border-radius: 999px;
+  font-weight: 600;
+}
+body.cultura .count-live {
+  margin-left: auto;
+  font-weight: 600;
+}
+
+/* Panel grid */
+body.cultura .panel-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(285px, 1fr));
+  gap: 1.6rem;
+}
+body.cultura .panel {
+  display: flex;
+  flex-direction: column;
+  background: var(--paper-2);
+  border: 3px solid var(--ink);
+  box-shadow: 6px 6px 0 var(--ink);
+  color: var(--ink);
+  text-decoration: none;
+  transition: translate 0.16s, box-shadow 0.16s, rotate 0.16s;
+}
+body.cultura .panel:nth-child(3n + 1) { rotate: -0.4deg; }
+body.cultura .panel:nth-child(3n + 2) { rotate: 0.35deg; }
+body.cultura .panel:hover {
+  rotate: 0deg;
+  translate: -3px -3px;
+  box-shadow: 10px 10px 0 var(--ink);
+  text-decoration: none;
+}
+body.cultura .panel.pop {
+  animation: cult-panel-pop 0.4s cubic-bezier(0.2, 0.9, 0.3, 1.15) both;
+  animation-delay: calc(var(--i) * 45ms);
+}
+@keyframes cult-panel-pop {
+  from {
+    opacity: 0;
+    transform: translateY(18px) scale(0.97);
+  }
+}
+body.cultura .panel-cover {
+  border-bottom: 3px solid var(--ink);
+  overflow: hidden;
+  line-height: 0;
+}
+body.cultura .panel-cover svg {
+  width: 100%;
+  height: auto;
+  display: block;
+  transition: transform 0.3s ease;
+}
+body.cultura .panel:hover .panel-cover svg {
+  transform: scale(1.045);
+}
+body.cultura .panel-body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  padding: 1rem 1.1rem 1.15rem;
+  flex: 1;
+}
+body.cultura .chip {
+  align-self: flex-start;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  background: var(--cat);
+  color: var(--cat-text, var(--paper-2));
+  border: 2px solid var(--ink);
+  font-family: 'IBM Plex Mono', ui-monospace, monospace;
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: 0.18rem 0.55rem;
+}
+body.cultura .chip .jp {
+  font-weight: 900;
+  font-size: 0.85rem;
+  letter-spacing: 0;
+}
+body.cultura .panel h3 {
+  margin: 0;
+  font-size: 1.12rem;
+  line-height: 1.28;
+}
+body.cultura .panel.featured h3 {
+  font-size: clamp(1.3rem, 2.6vw, 1.75rem);
+}
+body.cultura .panel .deck {
+  margin: 0;
+  font-size: 0.92rem;
+  line-height: 1.55;
+  color: var(--ink-soft);
+  flex: 1;
+}
+body.cultura .panel .meta {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  font-size: 0.68rem;
+  font-weight: 600;
+}
+body.cultura .panel .read {
+  margin-left: auto;
+  color: var(--vermillion-text);
+  font-weight: 600;
+}
+@media (min-width: 920px) {
+  body.cultura .panel.featured {
+    grid-column: span 2;
+  }
+  body.cultura .panel.featured .panel-cover svg {
+    aspect-ratio: 2.05 / 1;
+  }
+}
+
+/* Agenda — ink spread */
+body.cultura .agenda {
+  position: relative;
+  width: 100vw;
+  margin-left: calc(50% - 50vw);
+  background: var(--ink);
+  color: var(--paper);
+  padding-block: 3.2rem 3.4rem;
+  border-block: 4px solid var(--ink);
+}
+body.cultura .agenda::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 1px 1px, rgba(244, 234, 210, 0.09) 1px, transparent 1.6px) 0 0 / 12px 12px;
+  pointer-events: none;
+}
+body.cultura .agenda .wrap {
+  position: relative;
+}
+body.cultura .agenda h2 {
+  color: var(--paper);
+  text-shadow: 3px 3px 0 var(--vermillion);
+}
+body.cultura .agenda .head-jp {
+  color: var(--amber);
+}
+body.cultura .agenda .mono {
+  color: rgba(244, 234, 210, 0.72);
+}
+body.cultura .agenda-note {
+  max-width: 62ch;
+}
+body.cultura .agenda-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+body.cultura .agenda-row {
+  display: grid;
+  grid-template-columns: 3.2rem 1fr auto auto;
+  align-items: center;
+  gap: 1.2rem;
+  padding: 1.05rem 0.6rem;
+  border-bottom: 1px dashed rgba(244, 234, 210, 0.3);
+  transition: background 0.15s, padding-left 0.15s;
+}
+body.cultura .agenda-row:hover {
+  background: rgba(232, 64, 42, 0.16);
+  padding-left: 1.1rem;
+}
+body.cultura .agenda-kanji {
+  font-weight: 900;
+  font-size: 1.7rem;
+  color: var(--amber);
+  text-align: center;
+}
+body.cultura .agenda-main {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+body.cultura .agenda-main strong {
+  font-family: var(--font-zine);
+  font-size: 1.05rem;
+  letter-spacing: 0.02em;
+}
+body.cultura .window-chip {
+  background: var(--amber);
+  color: var(--ink);
+  border: 2px solid var(--paper);
+  font-size: 0.68rem;
+  font-weight: 600;
+  padding: 0.28rem 0.6rem;
+  white-space: nowrap;
+}
+body.cultura .agenda-row a {
+  color: var(--paper);
+  font-family: 'IBM Plex Mono', ui-monospace, monospace;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  text-decoration: underline;
+  text-decoration-color: var(--amber);
+  text-underline-offset: 4px;
+  white-space: nowrap;
+}
+body.cultura .agenda-row a:hover {
+  color: var(--amber);
+}
+
+/* Manifesto */
+body.cultura .manifesto {
+  display: grid;
+  grid-template-columns: minmax(220px, 0.8fr) 1.4fr;
+  gap: 2.6rem;
+  align-items: center;
+  padding-block: 3.6rem 2.4rem;
+}
+body.cultura .manifesto-bubble {
+  position: relative;
+  background: var(--amber);
+  border: 3.5px solid var(--ink);
+  border-radius: 22px;
+  box-shadow: 8px 8px 0 var(--ink);
+  padding: 2.2rem 1.6rem;
+  font-family: var(--font-zine);
+  font-size: clamp(1.3rem, 2.6vw, 1.8rem);
+  line-height: 1.2;
+  text-align: center;
+  rotate: -1.5deg;
+}
+body.cultura .manifesto-bubble::after {
+  content: '';
+  position: absolute;
+  right: 34px;
+  bottom: -14px;
+  width: 22px;
+  height: 22px;
+  background: var(--amber);
+  border-right: 3.5px solid var(--ink);
+  border-bottom: 3.5px solid var(--ink);
+  rotate: 45deg;
+}
+body.cultura .manifesto-text h2 {
+  margin: 0 0 1rem;
+  font-size: clamp(1.35rem, 3vw, 1.9rem);
+  line-height: 1.25;
+  text-shadow: 3px 3px 0 var(--blue);
+  color: var(--ink);
+}
+body.cultura .manifesto-text p {
+  margin: 0 0 0.9rem;
+  line-height: 1.7;
+  max-width: 64ch;
+}
+body.cultura .manifesto-links {
+  display: flex;
+  gap: 0.8rem;
+  flex-wrap: wrap;
+  margin-top: 1.3rem;
+}
+body.cultura .link-chip {
+  font-family: 'IBM Plex Mono', ui-monospace, monospace;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink);
+  background: var(--paper-2);
+  border: 2px solid var(--ink);
+  box-shadow: 3px 3px 0 var(--ink);
+  padding: 0.45rem 0.8rem;
+  transition: translate 0.12s, box-shadow 0.12s;
+}
+body.cultura .link-chip:hover {
+  translate: -2px -2px;
+  box-shadow: 5px 5px 0 var(--vermillion);
+  text-decoration: none;
+}
+body.cultura .disclosure {
+  text-align: center;
+  font-size: 0.68rem;
+  max-width: 70ch;
+  margin: 0 auto 2.6rem;
+  padding-inline: 1rem;
+}
+
+/* ===== Article reader ===== */
+body.cultura-article .progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 5px;
+  background: var(--vermillion);
+  transform: scaleX(0);
+  transform-origin: 0 50%;
+  z-index: 60;
+  pointer-events: none;
+}
+body.cultura-article .crumbs {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  flex-wrap: wrap;
+  margin: 1.8rem 0 1.4rem;
+  font-weight: 600;
+}
+body.cultura-article .crumbs a {
+  color: var(--ink);
+  text-decoration: underline;
+  text-decoration-color: var(--vermillion);
+  text-underline-offset: 4px;
+}
+body.cultura-article .crumbs a:hover {
+  color: var(--vermillion-text);
+}
+body.cultura-article .crumb-sep {
+  opacity: 0.5;
+}
+body.cultura-article .article-head {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 2.4rem;
+  align-items: center;
+  margin-bottom: 2.6rem;
+}
+body.cultura-article .article-head h1 {
+  margin: 0 0 0.9rem;
+  font-size: clamp(1.9rem, 4.6vw, 3.1rem);
+  line-height: 1.12;
+  text-shadow: 4px 4px 0 var(--cat, var(--vermillion));
+}
+body.cultura-article .dek {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  color: var(--ink-soft);
+  font-weight: 500;
+  margin: 0 0 1rem;
+  max-width: 56ch;
+}
+body.cultura-article .head-meta {
+  font-weight: 600;
+  margin: 0;
+}
+body.cultura-article .head-cover {
+  margin: 0;
+  border: 3px solid var(--ink);
+  box-shadow: 8px 8px 0 var(--ink);
+  rotate: 1deg;
+  line-height: 0;
+  background: var(--paper-2);
+}
+body.cultura-article .head-cover svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+body.cultura-article .article-body {
+  max-width: 70ch;
+  margin-inline: auto;
+}
+body.cultura-article .article-body p {
+  font-size: 1.06rem;
+  line-height: 1.78;
+  margin: 0 0 1.35rem;
+}
+body.cultura-article .article-body > p:first-of-type::first-letter {
+  font-family: var(--font-zine);
+  font-size: 3.4rem;
+  line-height: 0.82;
+  float: left;
+  padding: 0.06em 0.14em 0 0;
+  color: var(--vermillion);
+}
+body.cultura-article .pull-quote {
+  position: relative;
+  margin: 2.2rem 0;
+  padding: 1.6rem 1.8rem;
+  background: var(--amber);
+  border: 3px solid var(--ink);
+  box-shadow: 6px 6px 0 var(--ink);
+  rotate: -1deg;
+  font-family: var(--font-zine);
+  font-size: clamp(1.05rem, 2.2vw, 1.3rem);
+  line-height: 1.42;
+  color: var(--ink);
+}
+body.cultura-article .pull-quote::after {
+  content: '';
+  position: absolute;
+  left: 30px;
+  bottom: -13px;
+  width: 20px;
+  height: 20px;
+  background: var(--amber);
+  border-right: 3px solid var(--ink);
+  border-bottom: 3px solid var(--ink);
+  rotate: 45deg;
+}
+body.cultura-article .sources {
+  max-width: 70ch;
+  margin: 2.2rem auto 0;
+  background: var(--paper-2);
+  border: 3px solid var(--ink);
+  box-shadow: 5px 5px 0 var(--ink);
+  padding: 1.2rem 1.4rem;
+}
+body.cultura-article .sources h2 {
+  margin: 0 0 0.6rem;
+  font-size: 0.95rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+body.cultura-article .sources ol {
+  margin: 0;
+  padding-left: 1.3rem;
+}
+body.cultura-article .sources li {
+  margin-bottom: 0.4rem;
+  font-size: 0.92rem;
+}
+body.cultura-article .article-disclosure {
+  max-width: 70ch;
+  margin: 1.4rem auto 0;
+  border: 2px dashed var(--ink-soft);
+  padding: 0.8rem 1rem;
+  font-size: 0.72rem;
+  text-align: left;
+}
+body.cultura-article .prevnext {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.4rem;
+  margin: 2.8rem 0;
+}
+body.cultura-article .pn-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  background: var(--paper-2);
+  border: 3px solid var(--ink);
+  box-shadow: 5px 5px 0 var(--ink);
+  padding: 1rem 1.2rem;
+  color: var(--ink);
+  transition: translate 0.15s, box-shadow 0.15s;
+}
+body.cultura-article .pn-panel:hover {
+  translate: -2px -2px;
+  box-shadow: 8px 8px 0 var(--ink);
+  text-decoration: none;
+}
+body.cultura-article .pn-panel strong {
+  font-family: var(--font-zine);
+  font-size: 0.95rem;
+  line-height: 1.32;
+}
+body.cultura-article .pn-panel.next {
+  text-align: right;
+}
+body.cultura-article .related {
+  margin-bottom: 2.6rem;
+}
+body.cultura-article .related .section-head h2 {
+  font-size: clamp(1.3rem, 3vw, 1.8rem);
+}
+body.cultura-article .related-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.4rem;
+}
+body.cultura-article .back-cta {
+  text-align: center;
+  margin: 0 0 3rem;
+}
+body.cultura-article .back-kid {
+  display: block;
+  width: 120px;
+  height: auto;
+  margin: 0 auto 0.9rem;
+}
+
+/* Mobile */
+@media (max-width: 900px) {
+  body.cultura .manifesto {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+  body.cultura .manifesto-bubble {
+    max-width: 340px;
+  }
+  body.cultura-article .article-head {
+    grid-template-columns: 1fr;
+    gap: 1.6rem;
+  }
+  body.cultura-article .head-cover {
+    rotate: 0deg;
+    max-width: 520px;
+  }
+}
+@media (max-width: 700px) {
+  body.cultura .panel-grid {
+    grid-template-columns: 1fr;
+  }
+  body.cultura .panel.featured {
+    grid-column: span 1;
+  }
+  body.cultura .hero {
+    min-height: auto;
+    padding: 3.2rem 0.4rem 3rem;
+  }
+  body.cultura .hero-sun {
+    width: 52vmin;
+    height: 52vmin;
+    top: 2%;
+    right: -12%;
+    opacity: 0.9;
+  }
+  body.cultura .float-kanji {
+    font-size: 1.3rem;
+    padding: 0.35rem 0.5rem;
+  }
+  body.cultura .fk-2 {
+    display: none;
+  }
+  body.cultura .hero-vertical {
+    display: none;
+  }
+  body.cultura .hero h1 {
+    text-shadow: 3px 3px 0 var(--vermillion);
+  }
+  body.cultura .agenda-row {
+    grid-template-columns: 2.6rem 1fr;
+    row-gap: 0.5rem;
+  }
+  body.cultura .window-chip {
+    grid-column: 2;
+    justify-self: start;
+  }
+  body.cultura .agenda-row a {
+    grid-column: 2;
+    justify-self: start;
+  }
+  body.cultura .count-live {
+    margin-left: 0;
+    width: 100%;
+  }
+  body.cultura-article .prevnext {
+    grid-template-columns: 1fr;
+  }
+  body.cultura-article .pn-panel.next {
+    text-align: left;
+  }
+  body.cultura-article .related-grid {
+    grid-template-columns: 1fr;
+  }
+  body.cultura-article .article-head h1 {
+    text-shadow: 3px 3px 0 var(--cat, var(--vermillion));
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body.cultura *,
+  body.cultura *::before,
+  body.cultura *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+  body.cultura .reveal {
+    opacity: 1;
+    transform: none;
+  }
+  body.cultura .ticker-track {
+    animation: none;
+  }
+}

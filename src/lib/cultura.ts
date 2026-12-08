@@ -1,0 +1,512 @@
+import type { Locale } from '../i18n';
+
+export type CulturaCategory = 'cine' | 'rock' | 'festivales' | 'conciertos';
+
+export interface CulturaCopy {
+  title: string;
+  deck: string;
+  body: string[];
+  quote: string;
+}
+
+export interface CulturaArticle {
+  slug: string;
+  category: CulturaCategory;
+  motif: string;
+  kanji: string;
+  date: string;
+  sources: { title: string; url: string }[];
+  es: CulturaCopy;
+  en: CulturaCopy;
+}
+
+export const CULTURA_CATEGORIES: CulturaCategory[] = ['cine', 'rock', 'festivales', 'conciertos'];
+
+export const CULTURA_CATEGORY_META: Record<
+  CulturaCategory,
+  { kanji: string; color: string; text: string; es: string; en: string }
+> = {
+  cine: { kanji: '映画', color: '#e8402a', text: '#fbf5e6', es: 'Cine', en: 'Film' },
+  rock: { kanji: '岩', color: '#2b44ff', text: '#fbf5e6', es: 'Rock', en: 'Rock' },
+  festivales: { kanji: '祭', color: '#ffb703', text: '#1c1712', es: 'Festivales', en: 'Festivals' },
+  conciertos: { kanji: '響', color: '#ff2e88', text: '#1c1712', es: 'Conciertos', en: 'Gigs' },
+};
+
+export const CULTURA_ARTICLES: CulturaArticle[] = [
+  {
+    slug: 'bunbury-nuevas-mutaciones-tour',
+    category: 'conciertos',
+    motif: 'micro',
+    kanji: '変',
+    date: '2026-12-07',
+    sources: [
+      { title: 'Giras — Bunbury (web oficial)', url: 'https://www.enriquebunbury.com/giras' },
+      { title: 'Nuevas Mutaciones Tour 2026 — Roig Arena', url: 'https://www.roigarena.com/es/event/nuevas-mutaciones-tour-2026-20261207/' },
+    ],
+    es: {
+      title: 'Bunbury: Nuevas Mutaciones Tour pasa esta noche por el Roig Arena',
+      deck: 'La gira con banda de diez músicos cruza España en diciembre: Madrid, Valencia, A Coruña y Zaragoza. Hoy Valencia, puertas 19:00 y escenario 20:30.',
+      body: [
+        'El Nuevas Mutaciones Tour 2026 es la gira con la que Enrique Bunbury vuelve a España tras su paso por América, y lo hace con una banda de diez músicos y un espectáculo completamente nuevo, según el anuncio oficial del tour. Diciembre concentra cuatro paradas: el 4 en el Movistar Arena de Madrid, el 7 en el Roig Arena de Valencia, el 10 en el Coliseum de A Coruña y el 12 en el Pabellón Príncipe Felipe de Zaragoza.',
+        'Esta noche, Valencia: puertas a las 19:00 y concierto a las 20:30, según el horario publicado por el propio Roig Arena. La cifra de músicos no es un adorno: diez personas en escena significan arreglos que pueden permitirse metales, cuerdas y percusión a la vez, y un repertorio que reordena cuarenta años de canciones —de Héroes del Silencio al último disco— sin pedir permiso a la nostalgia.',
+        'Bunbury lleva décadas siendo la prueba de que el rock en español puede mutar sin perder el acento: del rock de estadio de Héroes a la canción de autor con mariachi, del cabaret al electrónico. El título del tour lo declara: nuevas mutaciones. No una retrospectiva sino un organismo que sigue cambiando de piel delante del público.',
+        'Para el calendario de este zine, diciembre es el mes del directo: Bunbury hoy, Fito & Fitipaldis en teatros desde enero, Arde Bogotá en clubs hasta fin de año. La escena no se premia: se suda. Y esta noche, en Valencia, el termómetro es una pista llena.',
+      ],
+      quote: 'Diez músicos en escena y un repertorio que muta: esta noche, Roig Arena.',
+    },
+    en: {
+      title: 'Bunbury: Nuevas Mutaciones Tour lands tonight at Roig Arena',
+      deck: 'The ten-piece band tour crosses Spain in December: Madrid, Valencia, A Coruña and Zaragoza. Tonight Valencia, doors 19:00, stage 20:30.',
+      body: [
+        'The Nuevas Mutaciones Tour 2026 is the tour with which Enrique Bunbury returns to Spain after his American leg, and he does it with a ten-piece band and a completely new show, according to the tour\u2019s official announcement. December concentrates four stops: the 4th at Madrid\u2019s Movistar Arena, the 7th at Valencia\u2019s Roig Arena, the 10th at A Coruña\u2019s Coliseum and the 12th at Zaragoza\u2019s Pabellón Príncipe Felipe.',
+        'Tonight, Valencia: doors at 19:00 and show at 20:30, per the schedule published by the Roig Arena itself. The headcount is not decoration: ten people on stage means arrangements that can afford horns, strings and percussion at once, and a setlist rearranging forty years of songs \u2014 from Héroes del Silencio to the latest record \u2014 without asking nostalgia for permission.',
+        'Bunbury has spent decades proving that rock in Spanish can mutate without losing its accent: from Héroes\u2019 stadium rock to mariachi-tinged songwriter fare, from cabaret to electronics. The tour\u2019s title declares it: new mutations. Not a retrospective but an organism still shedding skin in front of an audience.',
+        'For this zine\u2019s calendar, December is the live month: Bunbury tonight, Fito & Fitipaldis in theatres from January, Arde Bogotá in clubs until year\u2019s end. The scene is not awarded: it is sweated. And tonight, in Valencia, the thermometer is a full floor.',
+      ],
+      quote: 'Ten musicians on stage and a mutating setlist: tonight, Roig Arena.',
+    },
+  },
+  {
+    slug: 'la-bola-negra-lorca-tres-epocas',
+    category: 'cine',
+    motif: 'bola',
+    kanji: 'クロダマ',
+    date: '2026-12-03',
+    sources: [
+      { title: 'La bola negra (película) — Wikipedia', url: 'https://es.wikipedia.org/wiki/La_bola_negra_(pel%C3%ADcula)' },
+      { title: 'Los Javis desvelan qué dijo Almodóvar al leer el guion — Elle España', url: 'https://www.elle.com/es/living/ocio-cultura/a73880888/javis-pedro-almodovar-la-bola-negra/' },
+    ],
+    es: {
+      title: 'La bola negra: Lorca inacabado, tres épocas y un siglo de deseo',
+      deck: 'La película de Los Javis parte de una obra que Lorca nunca terminó y la convierte en tres historias: 1932, 1937 y 2017. Un siglo de homosexualidad en España.',
+      body: [
+        'Federico García Lorca dejó inacabada La bola negra, un proyecto teatral que nunca llegó a estrenarse. Ochenta y tantos años después, Javier Ambrossi y Javier Calvo lo han terminado por él: su segundo largometraje como directores toma ese título y esa deuda y los convierte en una película de tres historias ambientadas en 1932, 1937 y 2017, tres hombres y un mismo país aprendiendo, a golpes, cuánto cuesta ser uno mismo.',
+        'La estructura es la tesis: cortar un siglo en tres tajadas y dejar que el eco entre ellas haga el trabajo. La España que ensayaba la libertad, la España que la fusiló y la España que la volvió a nombrar no se explican con voz en off; se riman. Por eso la película funciona como memoria histórica sin ponerse el uniforme de la memoria histórica: es deseo, es miedo y es una canción.',
+        'El reparto musical es parte del guion: Guitarricadelafuente actúa y firma La nieve junto a Lucas Durán y Raül Refree, que también compone la banda sonora. Esa doble presencia —cuerpo y canción— le ha dado a la película dos de sus siete nominaciones a los Globos de Oro, algo que casi nunca ocurre: que el mismo título compita por interpretar y por sonar.',
+        'En mayo, Cannes le dio el premio de dirección, compartido con Pawel Pawlikowski; en septiembre, la Academia española la eligió para el Oscar internacional; en diciembre, los Globos la colocaron en drama y en habla no inglesa a la vez. Lorca escribió sobre una bola negra que nadie sabía qué era. La película responde: era todo lo que este país no se atrevió a decir durante un siglo.',
+      ],
+      quote: 'Tres épocas —1932, 1937 y 2017— y una misma pregunta: cuánto cuesta ser uno mismo.',
+    },
+    en: {
+      title: 'La bola negra: unfinished Lorca, three eras and a century of desire',
+      deck: 'Los Javis\u2019 film starts from a play Lorca never finished and turns it into three stories: 1932, 1937 and 2017. A century of homosexuality in Spain.',
+      body: [
+        'Federico García Lorca left La bola negra unfinished, a theatre project that never reached a stage. Eighty-odd years later, Javier Ambrossi and Javier Calvo have finished it for him: their second feature as directors takes that title and that debt and turns them into a film of three stories set in 1932, 1937 and 2017 \u2014 three men and one country learning, the hard way, what it costs to be yourself.',
+        'The structure is the thesis: cut a century into three slices and let the echo between them do the work. The Spain rehearsing freedom, the Spain that shot it and the Spain that named it again are not explained by voice-over; they rhyme. That is why the film works as historical memory without putting on historical memory\u2019s uniform: it is desire, it is fear and it is a song.',
+        'The musical cast is part of the screenplay: Guitarricadelafuente acts and signs La nieve with Lucas Durán and Raül Refree, who also composes the score. That double presence \u2014 body and song \u2014 has earned the film two of its seven Golden Globe nominations, something that almost never happens: the same title competing for performing and for sounding.',
+        'In May, Cannes gave it the directing prize, shared with Pawel Pawlikowski; in September, the Spanish Academy chose it for the international Oscar; in December, the Globes placed it in drama and non-English language at once. Lorca wrote about a black ball nobody knew what it was. The film answers: it was everything this country did not dare to say for a century.',
+      ],
+      quote: 'Three eras \u2014 1932, 1937 and 2017 \u2014 and one same question: what does it cost to be yourself.',
+    },
+  },
+  {
+    slug: 'arde-bogota-oro-y-recuerdo',
+    category: 'rock',
+    motif: 'ampli',
+    kanji: '燃',
+    date: '2026-12-02',
+    sources: [
+      { title: 'Arde Bogotá: «Que el público acepte el riesgo experimental…» — Levante-EMV', url: 'https://www.levante-emv.com/cultura/2026/12/02/arde-bogota-publico-acepte-riesgo-137061925.html' },
+      { title: 'Arde Bogotá consigue el Disco de Oro con MCGS — Europa FM', url: 'https://www.europafm.com/noticias/musica/arde-bogota-consigue-disco-oro-manufacturas-club-gente-sola-mcgs_202611186afdc38d18c34d33accdef9f.html' },
+      { title: 'Arde Bogotá anuncian la gira «Cómo construir un recuerdo» — MondoSonoro', url: 'https://www.mondosonoro.com/noticias-actualidad-musical/arde-bogota-gira-como-construir-un-recuerdo/' },
+      { title: 'Arde Bogotá cierra su gira americana ABT002 — Cadena SER', url: 'https://cadenaser.com/murcia/2026/11/24/arde-bogota-cierra-su-gira-americana-tras-pasar-por-estados-unidos-y-mexico-radio-cartagena/' },
+    ],
+    es: {
+      title: 'Arde Bogotá: Disco de Oro y quince noches para construir un recuerdo',
+      deck: 'Manufacturas del Club de la Gente Sola certifica oro en noviembre; la gira Cómo construir un recuerdo llenará grandes recintos de mayo a septiembre de 2027.',
+      body: [
+        'El tercer álbum de Arde Bogotá, Manufacturas del Club de la Gente Sola (MCGS), consiguió el Disco de Oro en poquito más de un mes, según certificó la industria y celebró la banda en noviembre. El grupo cartagenero suma así un hito comercial a un disco que nació como un riesgo: producción densa, letras de club y una estructura que se niega a sonar a single de radio.',
+        'Antes de dar el salto a los grandes recintos, la banda termina el año en la distancia corta: Hervideros, dentro de la Gira Vibra Mahou, es un formato íntimo pensado para recuperar la proximidad, el sudor y la intensidad de los clubs, con fechas hasta diciembre. En entrevista con Levante-EMV el 2 de diciembre, el grupo lo resumía: que el público acepte el riesgo experimental de un creador es el mayor privilegio que puede tener una banda.',
+        'El salto ya tiene fecha y mapa: la gira Cómo construir un recuerdo son quince conciertos en grandes recintos de once poblaciones, arrancando entre el 7 y el 15 de mayo con cuatro conciertos en Cartagena y concluyendo el 11 de septiembre en Sevilla. De la sala al pabellón sin escalas intermedias: la banda que llenaba clubs llenará recintos de miles.',
+        'Noviembre también cerró su gira americana ABT002, cuatro conciertos entre Estados Unidos y México. El dibujo de este número lo cuenta con un amplificador y un rayo de ámbar: porque el oro certifica ventas, pero el recuerdo se construye noche a noche, con el público delante.',
+      ],
+      quote: 'Que el público acepte el riesgo experimental de un creador es el mayor privilegio que puede tener una banda.',
+    },
+    en: {
+      title: 'Arde Bogotá: Gold record and fifteen nights to build a memory',
+      deck: 'Manufacturas del Club de la Gente Sola certifies gold in November; the Cómo construir un recuerdo tour fills big venues from May to September 2027.',
+      body: [
+        'Arde Bogotá\u2019s third album, Manufacturas del Club de la Gente Sola (MCGS), earned its Gold record in a little over a month, as the industry certified and the band celebrated in November. The Cartagena group thus adds a commercial milestone to a record born as a risk: dense production, club-born lyrics and a structure that refuses to sound like a radio single.',
+        'Before jumping to the big venues, the band ends the year at short distance: Hervideros, within the Gira Vibra Mahou, is an intimate format designed to recover the closeness, sweat and intensity of clubs, with dates through December. In a December 2 interview with Levante-EMV, the group summed it up: that an audience accepts a creator\u2019s experimental risk is the greatest privilege a band can have.',
+        'The jump already has dates and a map: the Cómo construir un recuerdo tour is fifteen concerts in big venues across eleven towns, starting between May 7 and 15 with four concerts in Cartagena and closing on September 11 in Seville. From club to arena with no intermediate stops: the band that filled clubs will fill venues of thousands.',
+        'November also closed their American tour ABT002, four concerts across the United States and Mexico. This issue\u2019s drawing tells it with an amplifier and an amber lightning bolt: because gold certifies sales, but memory is built night by night, with the audience in front.',
+      ],
+      quote: 'That an audience accepts a creator\u2019s experimental risk is the greatest privilege a band can have.',
+    },
+  },
+  {
+    slug: 'los-javis-de-la-llamada-a-cannes',
+    category: 'cine',
+    motif: 'javis',
+    kanji: 'ハビス',
+    date: '2026-11-30',
+    sources: [
+      { title: 'Cannes encumbra a los Javis con el Premio de Dirección — Diario Libre', url: 'https://www.diariolibre.com/revista/cine/2026/05/24/festival-de-cine-de-cannes-encumbra-a-los-javis/3543923' },
+      { title: 'Los Javis desvelan qué dijo Almodóvar al leer el guion — Elle España', url: 'https://www.elle.com/es/living/ocio-cultura/a73880888/javis-pedro-almodovar-la-bola-negra/' },
+    ],
+    es: {
+      title: 'Los Javis: de la tele de madrugada al premio de dirección en Cannes',
+      deck: 'Javier Calvo y Javier Ambrossi entraron por primera vez en la competición de Cannes y salieron con el premio de dirección. El salto más raro y más lógico del cine español.',
+      body: [
+        'Durante una década, Los Javis fueron la pareja que demostró que la televisión española podía ser rara, libre y enorme a la vez: La llamada en el cine, Veneno y Cardo en la tele, Mariliendre ya en la era de las plataformas. Su firma era reconocible: melodrama sin vergüenza, canción como columna vertebral y una mirada que nunca pide permiso para existir.',
+        'En mayo de 2026 entraron por primera vez en la competición oficial de Cannes con La bola negra, y la 79ª edición les dio el premio de dirección, compartido con Pawel Pawlikowski por Fatherland. La Palma de Oro fue para Fjord, de Cristian Mungiu, su segunda Palma; pero la foto de la noche fue la de dos directores españoles que habían empezado montando musicales en un colegio de Madrid sosteniendo un galardón que Cannes no regala.',
+        'El camino tuvo padrino: Pedro Almodóvar leyó el guion de La bola negra y les dio consejos de rodaje que ellos mismos han contado en entrevistas de septiembre. No es un detalle anecdótico: es el relevo contando cómo se hace. El cine español de los últimos cuarenta años cabe en esa conversación entre el maestro y los dos alumnos que ya no lo son.',
+        'Lo que viene ahora es la parte difícil: convertir el prestigio de festival en carrera de premios y la carrera de premios en público. Siete Globos de Oro y la candidatura española al Oscar dicen que la industria ya lo ha decidido. Falta que las salas de febrero lo confirmen. Mientras tanto, en este zine, dos sillas de director con el mismo nombre siguen siendo nuestra viñeta favorita del año.',
+      ],
+      quote: 'De la tele de madrugada al premio de dirección en Cannes: el salto más raro y más lógico del cine español.',
+    },
+    en: {
+      title: 'Los Javis: from late-night TV to Cannes\u2019 directing prize',
+      deck: 'Javier Calvo and Javier Ambrossi entered Cannes competition for the first time and left with the directing award. The strangest and most logical leap in Spanish cinema.',
+      body: [
+        'For a decade, Los Javis were the couple who proved Spanish television could be strange, free and enormous at once: La llamada in film, Veneno and Cardo on TV, Mariliendre already in the platform era. Their signature was recognisable: shameless melodrama, song as backbone, and a gaze that never asks permission to exist.',
+        'In May 2026 they entered Cannes\u2019 official competition for the first time with La bola negra, and the 79th edition gave them the directing prize, shared with Pawel Pawlikowski for Fatherland. The Palme d\u2019Or went to Fjord, by Cristian Mungiu, his second Palme; but the photo of the night was two Spanish directors who started out staging musicals in a Madrid school holding an award Cannes does not give away.',
+        'The road had a godfather: Pedro Almodóvar read La bola negra\u2019s screenplay and gave them shooting advice they themselves have recounted in September interviews. It is not an anecdotal detail: it is the relay explaining how it is done. Forty years of Spanish cinema fit inside that conversation between the master and the two pupils who no longer are.',
+        'What comes now is the hard part: turning festival prestige into an awards race and the awards race into an audience. Seven Golden Globes and Spain\u2019s Oscar candidacy say the industry has already decided. February\u2019s theatres still have to confirm it. Meanwhile, in this zine, two director\u2019s chairs with the same name remain our favourite panel of the year.',
+      ],
+      quote: 'From late-night TV to Cannes\u2019 directing prize: the strangest and most logical leap in Spanish cinema.',
+    },
+  },
+  {
+    slug: 'fito-fitipaldis-aullidos-teatros',
+    category: 'conciertos',
+    motif: 'entradas',
+    kanji: '狼',
+    date: '2026-11-27',
+    sources: [
+      { title: 'Guía de conciertos de Fito & Fitipaldis 2026-2027 — Europa FM', url: 'https://www.europafm.com/noticias/musica/guia-conciertos-fito-fitipaldis-2026-2027-fechas-ciudades-donde-comprar-entradas-precios_202606296a423c7bdcb2092ca8bf037e.html' },
+      { title: 'Fito & Fitipaldis · 30.01.2027 · Teatro Circo Price — Inverfest', url: 'https://inverfest.com/conciertos/fito-fitipaldis-2027-01-30/' },
+      { title: 'Entradas Fito & Fitipaldis 2027 · Aullidos Tour — Rebel Tickets', url: 'https://www.rebeltickets.es/c/entradas-fito-fitipaldis-2027' },
+    ],
+    es: {
+      title: 'Fito & Fitipaldis: el Aullidos Tour se muda a teatros y auditorios',
+      deck: '32 conciertos en 15 ciudades del 27 de noviembre de 2026 al 1 de mayo de 2027. Tras las plazas, el rock de Fito se sienta: butaca, silencio y aullido.',
+      body: [
+        'El Aullidos Tour de Fito & Fitipaldis encara su segunda vida: tras una de las giras más multitudinarias de su carrera, la banda anunció 42 nuevos conciertos en teatros y auditorios para 2026-2027, y el tramo que ahora corre suma 32 conciertos en 15 ciudades del 27 de noviembre de 2026 al 1 de mayo de 2027.',
+        'El cambio de recinto no es un paso atrás sino un experimento de escucha: el mismo repertorio que llenaba plazas suena distinto con butaca y techo. Fito lleva veinte años escribiendo canciones de bar y de carretera que funcionan igual de bien susurradas; el teatro les pone el marco de cámara que nunca tuvieron.',
+        'Una parada con nombre propio: el 30 de enero de 2027, Teatro Circo Price de Madrid, dentro de Inverfest, a las 19:30. El ciclo invernal madrileño lleva años programando rock de autor en salas donde el eco es corto y la letra se entiende entera: ahí cabe el aullido sin perder los dientes.',
+        'Mientras Bunbury llena pabellones y Arde Bogotá anuncia recintos grandes, Fito hace el camino inverso: de la multitud al patio de butacas. Tres direcciones distintas para una misma escena que este invierno se niega a hibernar. En este zine lo dibujamos con dos entradas troqueladas: porque al final todo concierto empieza por un papelito.',
+      ],
+      quote: 'De la plaza al teatro: 32 conciertos en 15 ciudades hasta mayo de 2027.',
+    },
+    en: {
+      title: 'Fito & Fitipaldis: the Aullidos Tour moves into theatres and auditoriums',
+      deck: '32 concerts in 15 cities from November 27, 2026 to May 1, 2027. After the squares, Fito\u2019s rock sits down: seat, silence and howl.',
+      body: [
+        'Fito & Fitipaldis\u2019 Aullidos Tour faces its second life: after one of the most massive tours of their career, the band announced 42 new concerts in theatres and auditoriums for 2026-2027, and the leg now running adds 32 concerts in 15 cities from November 27, 2026 to May 1, 2027.',
+        'The venue change is not a step back but a listening experiment: the same setlist that filled squares sounds different with a seat and a roof. Fito has spent twenty years writing bar and road songs that work just as well whispered; the theatre gives them the chamber frame they never had.',
+        'One stop with a name of its own: January 30, 2027, Teatro Circo Price in Madrid, within Inverfest, at 19:30. Madrid\u2019s winter cycle has spent years programming songwriter rock in rooms where the echo is short and every lyric lands whole: the howl fits there without losing its teeth.',
+        'While Bunbury fills arenas and Arde Bogotá announces big venues, Fito walks the opposite way: from the crowd to the stalls. Three different directions for one same scene that refuses to hibernate this winter. In this zine we draw it with two perforated tickets: because in the end every gig starts with a little paper.',
+      ],
+      quote: 'From the square to the theatre: 32 concerts in 15 cities until May 2027.',
+    },
+  },
+  {
+    slug: 'almodovar-amarga-navidad-y-padrinazgo',
+    category: 'cine',
+    motif: 'almodovar',
+    kanji: 'アルモドバル',
+    date: '2026-11-24',
+    sources: [
+      { title: 'Primeras imágenes de Amarga Navidad — HuffPost España', url: 'https://www.huffingtonpost.es/life/cultura/primeras-imagenes-amarga-navidad-proxima-pelicula-almodovar.html' },
+      { title: 'Los Javis, sobre el consejo de Almodóvar para La bola negra — Fotogramas', url: 'https://www.fotogramas.es/noticias-cine/a73921628/la-bola-negra-pelicula-javis-pedro-almodovar-consejo-deseo/' },
+    ],
+    es: {
+      title: 'Almodóvar en 2026: Amarga Navidad en cartel y un consejo que vale un premio',
+      deck: 'Su película llegó a los cines el 20 de marzo, rodada entre Madrid y Lanzarote. Y su otra obra del año fue leer un guion ajeno y decir cómo se rueda.',
+      body: [
+        'Amarga Navidad llegó a los cines españoles el 20 de marzo de 2026 con un reparto que mezcla generaciones: Bárbara Lennie, Leonardo Sbaraglia, Aitana Sánchez-Gijón y Victoria Luengo. Rodada entre Madrid y Lanzarote, la película volvió a territorio reconocible —el melodrama de habitaciones y volcanes— con la diferencia de que ahora el maestro rueda sabiendo que cada plano suyo se compara con cuarenta años de planos suyos.',
+        'Pero la noticia almodovariana del año no fue solo su estreno. En septiembre, Los Javis contaron que Pedro Almodóvar había leído el guion de La bola negra y les había dado consejos de rodaje: qué sostener, qué soltar, dónde dejar que la escena respire. El director que definió el deseo en pantalla durante cuatro décadas dedicó su 2026, en parte, a explicar el oficio a los dos directores que lo heredaron.',
+        'Hay una lectura fácil —el padrino bendice a los ahijados— y una lectura mejor: el cine español funciona como un taller donde el maestro sigue entrando a mirar el torno. Almodóvar no produjo La bola negra ni aparece en sus créditos; hizo algo más raro y más valioso: prestar su ojo sin cobrar peaje. En una industria de despachos, eso es artesanía.',
+        'Mientras la temporada de premios coloca a Los Javis en el centro, conviene recordar de dónde viene el centro: de un pueblo de Calzada de Calatrava, de una filmoteca, de una movida y de un hombre que decidió que el melodrama era un género político. Amarga Navidad en cartel y un consejo en una entrevista: dos obras del mismo autor en el mismo año.',
+      ],
+      quote: 'Rodada entre Madrid y Lanzarote, Amarga Navidad llegó a los cines el 20 de marzo de 2026.',
+    },
+    en: {
+      title: 'Almodóvar in 2026: Amarga Navidad in theatres and advice worth a prize',
+      deck: 'His film reached cinemas on March 20, shot between Madrid and Lanzarote. And his other work of the year was reading someone else\u2019s screenplay and saying how to shoot it.',
+      body: [
+        'Amarga Navidad reached Spanish cinemas on March 20, 2026 with a cast mixing generations: Bárbara Lennie, Leonardo Sbaraglia, Aitana Sánchez-Gijón and Victoria Luengo. Shot between Madrid and Lanzarote, the film returned to recognisable territory \u2014 melodrama of rooms and volcanoes \u2014 with the difference that the master now shoots knowing every frame of his is compared against forty years of frames of his.',
+        'But the Almodóvar news of the year was not only his release. In September, Los Javis recounted that Pedro Almodóvar had read La bola negra\u2019s screenplay and given them shooting advice: what to hold, what to let go, where to let the scene breathe. The director who defined desire on screen for four decades spent part of his 2026 explaining the craft to the two directors who inherited it.',
+        'There is an easy reading \u2014 the godfather blesses the godsons \u2014 and a better one: Spanish cinema works like a workshop where the master still walks in to check the lathe. Almodóvar did not produce La bola negra nor appear in its credits; he did something rarer and more valuable: lend his eye without charging toll. In an industry of offices, that is craftsmanship.',
+        'While awards season places Los Javis at the centre, it is worth remembering where the centre comes from: a village called Calzada de Calatrava, a film library, a movida and a man who decided melodrama was a political genre. Amarga Navidad in theatres and a piece of advice in an interview: two works by the same author in the same year.',
+      ],
+      quote: 'Shot between Madrid and Lanzarote, Amarga Navidad reached cinemas on March 20, 2026.',
+    },
+  },
+  {
+    slug: 'vetusta-morla-lo-importante-2027',
+    category: 'rock',
+    motif: 'vinilo',
+    kanji: '亀',
+    date: '2026-11-23',
+    sources: [
+      { title: 'Vetusta Morla — web oficial (nuevo álbum y gira)', url: 'https://www.vetustamorla.com/' },
+      { title: 'Vetusta Morla anuncia su gira de festivales para 2027 — Marca', url: 'https://www.marca.com/tiramillas/musica/2026/11/24/vetusta-morla-anuncia-gira-festivales-2027-todas-fechas-ciudades-escuchar-directo-importante.html' },
+      { title: 'Conciertos de Vetusta Morla 2026-2027 — Flyventis', url: 'https://www.flyventis.com/es/blog/vetusta-morla-conciertos' },
+    ],
+    es: {
+      title: 'Vetusta Morla: «Lo importante» llega en 2027 y la gira ya tiene mapa',
+      deck: 'Nuevo álbum a comienzos de 2027 y una gira de festivales anunciada en noviembre: SanSan, Vive Linares y una parada especial de verano en Calahorra.',
+      body: [
+        'Vetusta Morla publicará su nuevo álbum, Lo importante, a comienzos de 2027, según anuncia la propia banda en su web. Dos décadas después de Mapas, el grupo sigue afinando su fórmula: canción de autor con estructura de banda de rock, letra que mira lo pequeño y un directo que funciona como ceremonia colectiva.',
+        'La gira de 2027 ya tiene mapa: el 23 de noviembre la banda anunció sus festivales, con SanSan de Benicàssim los días 25-27 de marzo, Vive Linares los días 7-8 de mayo y una parada especial de verano en Calahorra (La Rioja) los días 25 y 26 de junio. De la costa al interior: el mapa de la gira dibuja una España que se recorre en furgoneta y se canta en coro.',
+        'Antes del disco, el rodaje: noviembre de 2026 llevó al grupo por A Coruña, Sevilla y el Movistar Arena de Madrid, la antesala de un año con álbum nuevo. La banda madrileña lleva años haciendo algo raro en el rock español: llenar recintos grandes sin dejar de sonar a grupo de ensayo, con los músicos mirándose de frente.',
+        'En este zine lo dibujamos con un vinilo de tinta y etiqueta de ámbar: porque Lo importante se publicará en todos los formatos, pero se va a entender, como todo lo de Vetusta, en un escenario con el público cantando la parte que la radio no pincha.',
+      ],
+      quote: 'Nuestro nuevo álbum, «Lo importante», se publicará a comienzos de 2027.',
+    },
+    en: {
+      title: 'Vetusta Morla: «Lo importante» arrives in 2027 and the tour already has a map',
+      deck: 'New album in early 2027 and a festival tour announced in November: SanSan, Vive Linares and a special summer stop in Calahorra.',
+      body: [
+        'Vetusta Morla will release their new album, Lo importante, in early 2027, as the band itself announces on its website. Two decades after Mapas, the group keeps refining its formula: songwriter craft with a rock band\u2019s structure, lyrics that look at the small things and a live show that works as collective ceremony.',
+        'The 2027 tour already has a map: on November 23 the band announced its festivals, with Benicàssim\u2019s SanSan on March 25-27, Vive Linares on May 7-8 and a special summer stop in Calahorra (La Rioja) on June 25-26. From the coast to the interior: the tour\u2019s map draws a Spain crossed by van and sung in chorus.',
+        'Before the record, the road: November 2026 took the group through A Coruña, Seville and Madrid\u2019s Movistar Arena, the anteroom of a year with a new album. The Madrid band has spent years doing something rare in Spanish rock: filling big venues without ceasing to sound like a rehearsal room, musicians facing each other.',
+        'In this zine we draw it with an ink vinyl and an amber label: because Lo importante will arrive in every format, but it will be understood, like everything Vetusta do, on a stage with the audience singing the part radio never plays.',
+      ],
+      quote: 'Our new album, «Lo importante», will be released in early 2027.',
+    },
+  },
+  {
+    slug: 'resurrection-fest-2027-72-bandas',
+    category: 'festivales',
+    motif: 'luces',
+    kanji: '蘇',
+    date: '2026-11-05',
+    sources: [
+      { title: 'Resurrection Fest 2027 in Viveiro: line-up, dates and passes — Modo Festival', url: 'https://modofestival.es/en/festival/resurrection-fest/' },
+      { title: 'Resurrection Fest 2027 — 30 June-3 July in Viveiro — Vibes Carpool', url: 'https://www.vibescarpool.com/en/festivals/resurrection-fest-viveiro-2027' },
+    ],
+    es: {
+      title: 'Resurrection Fest 2027: 72 bandas de golpe y Evanescence al frente',
+      deck: 'El primer anuncio del 5 de noviembre llega con cuatro cabezas de cartel —Evanescence, Mötley Crüe, Parkway Drive y Lorna Shore— y Helloween de invitado especial.',
+      body: [
+        'El Resurrection Fest de Viveiro no anuncia cartel: lo desembarca. El 5 de noviembre de 2026 el festival soltó su primer golpe con 72 bandas y cuatro cabezas de cartel: Evanescence, que debuta en el festival, Mötley Crüe, Parkway Drive y Lorna Shore. La edición de 2027 se celebrará del 30 de junio al 3 de julio.',
+        'El detalle fino es Helloween como invitado especial con su show de 40º aniversario: los alemanes que definieron el power metal europeo celebran cuatro décadas en el festival que mejor entiende el metal como comunidad. El resto del primer anuncio mezcla metalcore, death y heavy clásico: varias escenas que solo coinciden en un mismo monte de la Mariña lucense.',
+        'Viveiro en julio es una anomalía logística que funciona: un pueblo de la Mariña lucense multiplicando su población durante cuatro días, con camping, playa y un recinto que lleva veinte años aprendiendo a mover decenas de miles de personas sin perder el trato de romería. El Resurrection es, junto a Viña Rock y Azkena, la prueba de que el rock español se organiza mejor fuera de las capitales.',
+        'Para quien planifica el verano: el festival ya vende abonos y la lista completa llegará por tandas hasta la primavera. En este zine lo dibujamos con un truss de focos y tres haces de luz sobre manos alzadas: porque un cartel de 72 bandas no se lee, se ilumina.',
+      ],
+      quote: '72 bandas de golpe: Evanescence, Mötley Crüe, Parkway Drive y Lorna Shore encabezan Viveiro.',
+    },
+    en: {
+      title: 'Resurrection Fest 2027: 72 bands at once and Evanescence up front',
+      deck: 'The November 5 first announcement lands with four headliners \u2014 Evanescence, Mötley Crüe, Parkway Drive and Lorna Shore \u2014 and Helloween as special guest.',
+      body: [
+        'Viveiro\u2019s Resurrection Fest does not announce a lineup: it lands one. On November 5, 2026 the festival dropped its first strike with 72 bands and four headliners: Evanescence, debuting at the festival, Mötley Crüe, Parkway Drive and Lorna Shore. The 2027 edition runs from June 30 to July 3.',
+        'The fine detail is Helloween as special guest with their 40th-anniversary show: the Germans who defined European power metal celebrate four decades at the festival that best understands metal as community. The rest of the first announcement mixes metalcore, death and classic heavy: several scenes that only coincide on the same hillside of the Mariña lucense.',
+        'Viveiro in July is a logistical anomaly that works: a town on the Galician coast multiplying its population for four days, with camping, beach and a site that has spent twenty years learning to move tens of thousands of people without losing its village-fair manners. Resurrection is, alongside Viña Rock and Azkena, proof that Spanish rock organises itself better outside the capitals.',
+        'For anyone planning the summer: the festival already sells passes and the full list will arrive in waves until spring. In this zine we draw it with a lighting truss and three beams over raised hands: because a 72-band lineup is not read, it is lit.',
+      ],
+      quote: '72 bands at once: Evanescence, Mötley Crüe, Parkway Drive and Lorna Shore headline Viveiro.',
+    },
+  },
+  {
+    slug: 'primavera-sound-2027-25-aniversario',
+    category: 'festivales',
+    motif: 'carpa',
+    kanji: '春',
+    date: '2026-10-05',
+    sources: [
+      { title: 'El Primavera Sound desvela su cartel para 2027 — RockZone', url: 'https://www.rockzonemag.com/el-primavera-sound-desvela-su-cartel-para-2027-con-turnstile-hayley-williams-phoebe-bridgers/' },
+      { title: 'Primavera Sound 2027: 25º aniversario, del 2 al 6 de junio — Metal Magazine', url: 'https://metalmagazine.eu/es/post/primavera-sound-2027-ya-esta-el-cartel' },
+      { title: 'Primavera Sound — web oficial (cartel por días de Porto)', url: 'https://www.primaverasound.com/es/home' },
+    ],
+    es: {
+      title: 'Primavera Sound 2027: 25 aniversario con Turnstile, Massive Attack y Doechii',
+      deck: 'Del 2 al 6 de junio en el Parc del Fòrum: el festival celebra su cuarto de siglo con un cartel que cruza rock, electrónica y pop de autor.',
+      body: [
+        'Primavera Sound celebra su 25º aniversario del 2 al 6 de junio de 2027 en el Parc del Fòrum de Barcelona, y el cartel anunciado en octubre lo celebra cruzando fronteras: Turnstile, Hayley Williams y Phoebe Bridgers por el lado del rock y el indie; Doechii, Massive Attack, Arca y Robyn por el de la electrónica y el pop de autor; FKA twigs y The Chemical Brothers completando un mapa que ya no cabe en una sola escena.',
+        'La presencia de Turnstile importa para esta sección: la banda de Baltimore que convirtió el hardcore en un género de estadio abre la puerta del Primavera a un público que viene del rock duro y se queda por lo demás. Junto a Hayley Williams —voz de Paramore y ya autora de pleno derecho— el cartel declara que el rock de guitarras sigue siendo columna vertebral del festival, no pieza de museo.',
+        'El modelo Primavera sigue siendo el que copia media Europa: cartel por días, ciudad como recinto y una edición en Porto que ya publicó su propio reparto por días con Fontaines D.C., FKA twigs, The Chemical Brothers, Lola Young y beabadoobee. Dos ciudades, un mismo criterio: la escena no se programa por géneros sino por conversación.',
+        'Las entradas pasan por el Fan Sale y por los canales habituales del festival; el cartel completo, como siempre, llegará por tandas. En este zine lo dibujamos con una carpa de rayas y banderines: porque un cuarto de siglo se celebra como se celebran las ferias: con todo el mundo dentro.',
+      ],
+      quote: '25 aniversario: del 2 al 6 de junio de 2027, el Parc del Fòrum vuelve a ser el centro.',
+    },
+    en: {
+      title: 'Primavera Sound 2027: 25th anniversary with Turnstile, Massive Attack and Doechii',
+      deck: 'June 2-6 at the Parc del Fòrum: the festival celebrates its quarter century with a lineup crossing rock, electronics and auteur pop.',
+      body: [
+        'Primavera Sound celebrates its 25th anniversary from June 2 to 6, 2027 at Barcelona\u2019s Parc del Fòrum, and the lineup announced in October celebrates it by crossing borders: Turnstile, Hayley Williams and Phoebe Bridgers on the rock and indie side; Doechii, Massive Attack, Arca and Robyn on the electronics and auteur pop side; FKA twigs and The Chemical Brothers completing a map that no longer fits in a single scene.',
+        'Turnstile\u2019s presence matters for this section: the Baltimore band that turned hardcore into a stadium genre opens Primavera\u2019s door to an audience coming from hard rock and staying for everything else. Alongside Hayley Williams \u2014 Paramore\u2019s voice and now a full-rights author \u2014 the lineup declares that guitar rock remains the festival\u2019s backbone, not a museum piece.',
+        'The Primavera model remains the one half of Europe copies: day-by-day lineup, city as venue, and a Porto edition that already published its own per-day bill with Fontaines D.C., FKA twigs, The Chemical Brothers, Lola Young and beabadoobee. Two cities, one same criterion: the scene is programmed by conversation, not by genre.',
+        'Tickets go through the Fan Sale and the festival\u2019s usual channels; the full lineup, as always, will arrive in waves. In this zine we draw it with a striped tent and bunting: because a quarter century is celebrated the way fairs are: with everyone inside.',
+      ],
+      quote: '25th anniversary: from June 2 to 6, 2027, the Parc del Fòrum is the centre again.',
+    },
+  },
+];
+
+export interface AgendaEvent {
+  name: string;
+  kanji: string;
+  place: string;
+  window: { es: string; en: string };
+  url: string;
+}
+
+export const CULTURA_AGENDA: AgendaEvent[] = [
+  {
+    name: 'Bunbury · Nuevas Mutaciones Tour',
+    kanji: '変',
+    place: 'Valencia · Roig Arena',
+    window: { es: '7 DIC 2026 · esta noche', en: 'DEC 7, 2026 · tonight' },
+    url: 'https://www.enriquebunbury.com/giras',
+  },
+  {
+    name: 'Fito & Fitipaldis · Inverfest',
+    kanji: '狼',
+    place: 'Madrid · Teatro Circo Price',
+    window: { es: '30 ENE 2027 · confirmado', en: 'JAN 30, 2027 · confirmed' },
+    url: 'https://inverfest.com/conciertos/fito-fitipaldis-2027-01-30/',
+  },
+  {
+    name: 'Vetusta Morla · SanSan Festival',
+    kanji: '亀',
+    place: 'Benicàssim · SanSan',
+    window: { es: '25–27 MAR 2027 · confirmado', en: 'MAR 25–27, 2027 · confirmed' },
+    url: 'https://www.vetustamorla.com/gira/',
+  },
+  {
+    name: 'Arde Bogotá · Cómo construir un recuerdo',
+    kanji: '燃',
+    place: 'Cartagena → Sevilla · 11 ciudades',
+    window: { es: '7 MAY–11 SEP 2027 · confirmado', en: 'MAY 7–SEP 11, 2027 · confirmed' },
+    url: 'https://www.mondosonoro.com/noticias-actualidad-musical/arde-bogota-gira-como-construir-un-recuerdo/',
+  },
+  {
+    name: 'Primavera Sound 2027',
+    kanji: '春',
+    place: 'Barcelona · Parc del Fòrum',
+    window: { es: '2–6 JUN 2027 · 25º aniversario', en: 'JUN 2–6, 2027 · 25th anniversary' },
+    url: 'https://www.primaverasound.com/',
+  },
+  {
+    name: 'Resurrection Fest 2027',
+    kanji: '蘇',
+    place: 'Viveiro · A Mariña lucense',
+    window: { es: '30 JUN–3 JUL 2027 · confirmado', en: 'JUN 30–JUL 3, 2027 · confirmed' },
+    url: 'https://www.resurrectionfest.es/',
+  },
+];
+
+export const CULTURA_UI = {
+  es: {
+    nav: 'Cultura',
+    issue: 'Nº 01 · Diciembre 2026',
+    price: 'Gratis · open source',
+    heroKicker: 'HubPunk presenta',
+    heroTitle: 'CULTURA',
+    heroJp: 'ブンカ',
+    heroTagline: 'Cine español · Rock · Festivales · Conciertos — la escena de aquí, dibujada en manga.',
+    heroBubble: '¡El rock está vivo!',
+    heroCta: 'Leer el zine',
+    heroCta2: 'La temporada',
+    heroVertical: 'シネマ・ロック・ライブ',
+    ticker: [
+      'Bunbury · hoy Roig Arena',
+      'Arde Bogotá · Disco de Oro',
+      'Fito & Fitipaldis · Aullidos Tour',
+      'Vetusta Morla · Lo importante 2027',
+      'Primavera Sound · 25 aniversario',
+      'Resurrection Fest · 72 bandas',
+      'La bola negra · 7 nominaciones',
+      'Los Javis · dirección en Cannes',
+      'Almodóvar · Amarga Navidad',
+    ],
+    zineTitle: 'El zine',
+    zineNote: 'Toca una viñeta para leer la pieza completa.',
+    tabAll: 'Todo',
+    pieces: 'piezas',
+    piece: 'pieza',
+    read: 'Leer',
+    minRead: 'min de lectura',
+    agendaTitle: 'La temporada',
+    agendaNote: 'Fechas confirmadas donde las hay · el resto, ventanas habituales pendientes de anuncio oficial.',
+    agendaCta: 'Web oficial',
+    manifestoTitle: 'Por qué un chaval de pelo azul cubre el rock y el cine de aquí',
+    manifesto: [
+      'HubPunk cubre las máquinas. Cultura cubre lo que suena y se rueda aquí: cine español que gana en Cannes y llena salas, rock que va del club al pabellón, festivales que ordenan el verano y conciertos que se agotan en una mañana. De Lorca a Bunbury: la escena es el argumento.',
+      'El manga es el lenguaje: tinta negra, papel crema, tramas de puntos y un chaval de pelo azul que corre de concierto en concierto. Arte barato de reproducir, caro de olvidar. Este zine se dibuja con la misma filosofía que el resto del ecosistema: open source, fuentes citadas y cero respeto por las fronteras entre géneros.',
+    ],
+    manifestoBubble: '¡ESTO ES CULTURA!',
+    manifestoLinks: { comics: 'Las viñetas de Dr. Punkarra', about: 'Qué es HubPunk', sister: 'Economía Chanante' },
+    disclosure: 'Contenido generado por IA y verificado contra las fuentes citadas. HubPunk declara su uso de IA en cada pieza.',
+    back: 'Volver a la portada',
+    sources: 'Fuentes',
+    prev: 'Anterior',
+    next: 'Siguiente',
+    related: 'En la misma sección',
+    published: 'Publicado',
+    byline: 'Redacción Cultura · IA',
+    articleKicker: 'Cultura',
+  },
+  en: {
+    nav: 'Culture',
+    issue: 'No. 01 · December 2026',
+    price: 'Free · open source',
+    heroKicker: 'HubPunk presents',
+    heroTitle: 'CULTURE',
+    heroJp: 'ブンカ',
+    heroTagline: 'Spanish film · Rock · Festivals · Gigs — the scene from here, drawn in manga.',
+    heroBubble: 'Rock is alive!',
+    heroCta: 'Read the zine',
+    heroCta2: 'The season',
+    heroVertical: 'シネマ・ロック・ライブ',
+    ticker: [
+      'Bunbury · tonight Roig Arena',
+      'Arde Bogotá · Gold record',
+      'Fito & Fitipaldis · Aullidos Tour',
+      'Vetusta Morla · Lo importante 2027',
+      'Primavera Sound · 25th anniversary',
+      'Resurrection Fest · 72 bands',
+      'La bola negra · 7 nominations',
+      'Los Javis · directing at Cannes',
+      'Almodóvar · Amarga Navidad',
+    ],
+    zineTitle: 'The zine',
+    zineNote: 'Tap a panel to read the full piece.',
+    tabAll: 'All',
+    pieces: 'pieces',
+    piece: 'piece',
+    read: 'Read',
+    minRead: 'min read',
+    agendaTitle: 'The season',
+    agendaNote: 'Confirmed dates where they exist · the rest, usual windows awaiting official announcement.',
+    agendaCta: 'Official site',
+    manifestoTitle: 'Why a blue-haired kid covers our rock and film',
+    manifesto: [
+      'HubPunk covers the machines. Culture covers what sounds and shoots here: Spanish film that wins at Cannes and fills theatres, rock that goes from club to arena, festivals that order the summer and gigs that sell out in a morning. From Lorca to Bunbury: the scene is the plot.',
+      'Manga is the language: black ink, cream paper, screentone dots and a blue-haired kid running from gig to gig. Art cheap to reproduce, expensive to forget. This zine is drawn with the same philosophy as the rest of the ecosystem: open source, cited sources, and zero respect for the borders between genres.',
+    ],
+    manifestoBubble: 'THIS IS CULTURE!',
+    manifestoLinks: { comics: 'Dr. Punkarra\u2019s comics', about: 'What is HubPunk', sister: 'Economía Chanante' },
+    disclosure: 'AI-generated content verified against the cited sources. HubPunk declares its use of AI on every piece.',
+    back: 'Back to the cover',
+    sources: 'Sources',
+    prev: 'Previous',
+    next: 'Next',
+    related: 'In the same section',
+    published: 'Published',
+    byline: 'Culture desk · AI',
+    articleKicker: 'Culture',
+  },
+} as const;
+
+export type CulturaUIStrings = (typeof CULTURA_UI)[Locale];
+
+export function culturaPath(lang: Locale): string {
+  return `/${lang}/cultura/`;
+}
+
+export function culturaArticlePath(lang: Locale, slug: string): string {
+  return `/${lang}/cultura/${slug}/`;
+}
+
+export function sortedCulturaArticles(): CulturaArticle[] {
+  return [...CULTURA_ARTICLES].sort((a, b) => b.date.localeCompare(a.date));
+}
+
+export function culturaReadingMinutes(copy: CulturaCopy): number {
+  return Math.max(1, Math.round(copy.body.join(' ').split(/\s+/).length / 200));
+}
