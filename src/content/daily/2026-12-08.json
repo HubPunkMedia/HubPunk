@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-08",
+  "quote": {
+    "es": "Solo podemos ver un poco de lo que tenemos por delante, pero vemos bastante de lo que queda por hacer.",
+    "en": "We can only see a short distance ahead, but we can see plenty there that needs to be done.",
+    "author": "Alan Turing",
+    "source": "https://en.wikiquote.org/wiki/Alan_Turing"
+  },
+  "events": [
+    {
+      "year": 1953,
+      "es": "Dwight D. Eisenhower pronuncia ante la Asamblea General de la ONU el discurso «Átomos para la paz», en el que propone compartir tecnología nuclear con fines civiles. El discurso impulsó programas internacionales de cooperación nuclear y, años después, la creación del OIEA.",
+      "en": "Dwight D. Eisenhower delivers the \"Atoms for Peace\" speech to the UN General Assembly, proposing to share nuclear technology for civilian uses. The speech drove international nuclear cooperation programs and, years later, the creation of the IAEA.",
+      "source": "https://en.wikipedia.org/wiki/Atoms_for_Peace"
+    },
+    {
+      "year": 1990,
+      "es": "La sonda Galileo pasa a unos 960 kilómetros de la Tierra en su primera asistencia gravitatoria, con la que ganó velocidad rumbo a Júpiter. Durante el sobrevuelo también estudió el campo magnético terrestre y fotografió la Luna.",
+      "en": "The Galileo spacecraft flies within about 960 kilometers of Earth in its first gravity assist, gaining speed for its journey to Jupiter. During the flyby it also studied Earth's magnetic field and photographed the Moon.",
+      "source": "https://www.jpl.nasa.gov/news/galileo-earth-flyby/"
+    },
+    {
+      "year": 1993,
+      "es": "El piloto del transbordador Endeavour, Kenneth Bowersox, ejecuta dos maniobras que elevan la órbita del telescopio Hubble durante la misión de servicio STS-61. Esa misma jornada la tripulación instaló COSTAR, la óptica correctora que compensó el defecto del espejo principal.",
+      "en": "Space shuttle Endeavour pilot Kenneth Bowersox performs two maneuvers that raise the Hubble Space Telescope's orbit during servicing mission STS-61. That same day the crew installed COSTAR, the corrective optics that compensated for the flawed primary mirror.",
+      "source": "https://en.wikipedia.org/wiki/STS-61"
+    },
+    {
+      "year": 2010,
+      "es": "SpaceX lanza el Falcon 9 en su segundo vuelo y pone en órbita la cápsula Dragon, que después regresa a la Tierra. Es la primera vez que una empresa privada lanza, orbita y recupera una nave espacial.",
+      "en": "SpaceX launches Falcon 9 on its second flight and places the Dragon capsule in orbit, which later returns to Earth. It is the first time a private company has launched, orbited and recovered a spacecraft.",
+      "source": "https://www.planetary.org/articles/2812"
+    }
+  ],
+  "comic": {
+    "es": [
+      "/images/comic/2026-12-08-es-1.png",
+      "/images/comic/2026-12-08-es-2.png",
+      "/images/comic/2026-12-08-es-3.png"
+    ],
+    "en": [
+      "/images/comic/2026-12-08-en-1.png",
+      "/images/comic/2026-12-08-en-2.png",
+      "/images/comic/2026-12-08-en-3.png"
+    ],
+    "altEs": "Viñeta de tres paneles en el AIT: El Director presenta el nuevo computador cuántico y dice «El AIT ya es cuántico.», mientras Dr. Punkarra pregunta «¿Cuántos qubits?»; el Director responde «Dos.» y Punkarra «¿Funciona?»; con una solicitud de financiación en la mano, el Director sentencia «Atrae subvenciones.» y Punkarra zanja «Suficientemente cuántico.»",
+    "altEn": "Three-panel strip at the AIT: the Director presents the new quantum computer and says \"AIT is now quantum.\" while Dr. Punkarra asks \"How many qubits?\"; the Director answers \"Two.\" and Punkarra asks \"Does it work?\"; holding a funding approval, the Director says \"It attracts grants.\" and Punkarra replies \"Quantum enough.\""
+  }
+}
