@@ -1,6 +1,6 @@
 import type { Locale } from '../i18n';
 
-export type CulturaCategory = 'cine' | 'rock' | 'festivales' | 'conciertos';
+export type CulturaCategory = 'cine' | 'series' | 'rock' | 'festivales' | 'conciertos';
 
 export interface CulturaCopy {
   title: string;
@@ -20,19 +20,168 @@ export interface CulturaArticle {
   en: CulturaCopy;
 }
 
-export const CULTURA_CATEGORIES: CulturaCategory[] = ['cine', 'rock', 'festivales', 'conciertos'];
+export const CULTURA_CATEGORIES: CulturaCategory[] = ['cine', 'series', 'rock', 'festivales', 'conciertos'];
 
 export const CULTURA_CATEGORY_META: Record<
   CulturaCategory,
   { kanji: string; color: string; text: string; es: string; en: string }
 > = {
   cine: { kanji: '映画', color: '#e8402a', text: '#fbf5e6', es: 'Cine', en: 'Film' },
+  series: { kanji: '劇', color: '#7a2bff', text: '#fbf5e6', es: 'Series', en: 'Series' },
   rock: { kanji: '岩', color: '#2b44ff', text: '#fbf5e6', es: 'Rock', en: 'Rock' },
   festivales: { kanji: '祭', color: '#ffb703', text: '#1c1712', es: 'Festivales', en: 'Festivals' },
   conciertos: { kanji: '響', color: '#ff2e88', text: '#1c1712', es: 'Conciertos', en: 'Gigs' },
 };
 
 export const CULTURA_ARTICLES: CulturaArticle[] = [
+  {
+    slug: 'goya-2027-232-peliculas-pamplona',
+    category: 'cine',
+    motif: 'goya',
+    kanji: '賞',
+    date: '2026-12-06',
+    sources: [
+      {
+        title: 'Academia de Cine — 232 largometrajes españoles aspiran a los Goya 2027',
+        url: 'https://www.academiadecine.com/2026/11/24/232-largometrajes-espanoles-aspiran-a-los-premios-goya-2027/',
+      },
+      {
+        title: 'Box Office ES — Los nominados se anunciarán el 15 de diciembre',
+        url: 'https://box-office.es/news/los-nominados-a-los-premios-goya-2027-se-anunciaran-el-proximo-15-de-diciembre/',
+      },
+      {
+        title: 'Premios Goya — 41 edición',
+        url: 'https://www.premiosgoya.com/41-edicion/',
+      },
+    ],
+    es: {
+      title: 'Goya 2027: 232 películas, Pamplona y una cuenta atrás que empieza el 15 de diciembre',
+      deck: 'La 41ª edición bate su récord de aspirantes —75 óperas primas incluidas— y anunciará nominados con Irene Escolar y Ricardo Gómez antes de la gala del 6 de febrero en Navarra Arena.',
+      body: [
+        'La Academia de Cine ha confirmado que 232 largometrajes españoles aspiran a los Goya 2027: 139 de ficción, 85 documentales y 8 de animación. Son catorce más que el año pasado, y entre ellos hay 75 óperas primas: casi un tercio de la carrera lo firman cineastas que van a por su primer cabezón.',
+        'El desglose completo da la medida del año: 145 guiones originales y 44 adaptados, 19 películas europeas y 19 iberoamericanas compitiendo en sus categorías, y 45 cortometrajes repartidos a partes iguales entre ficción, documental y animación. En la lista larga conviven los nombres esperados —La bola negra, Amarga Navidad, Karateka— con debuts que nadie tenía apuntados.',
+        'Las nominaciones se anunciarán el martes 15 de diciembre a las 11:00, leídas por Irene Escolar y Ricardo Gómez y retransmitidas en directo por el canal de YouTube de los Goya. Es la primera gran cita del calendario: a partir de esa mañana, cada tertulia de cine del país tendrá la misma lista en la mano.',
+        'La gala de la 41ª edición será el sábado 6 de febrero de 2027 en el Navarra Arena de Pamplona, que repite como casa de los Goya. Con Bardem, Carmen Maura, Almodóvar y Sorogoyen sonando en todas las quinielas, diciembre y enero van a ser un serial en sí mismos: nominaciones, Feroz, campaña y alfombra roja.',
+      ],
+      quote: '«75 óperas primas en la carrera: el cine español no está en transición, está en eclosión.»',
+    },
+    en: {
+      title: 'Goya 2027: 232 films, Pamplona, and a countdown that starts on December 15',
+      deck: 'The 41st edition sets an entrant record —75 first features among them— and will name nominees with Irene Escolar and Ricardo Gómez before the February 6 gala at Navarra Arena.',
+      body: [
+        'Spain\'s Film Academy has confirmed 232 Spanish features in the race for the 2027 Goya Awards: 139 fiction films, 85 documentaries and 8 animated works. That is fourteen more than last year, and 75 of them are first features: nearly a third of the field is chasing a first-ever bust of Goya.',
+        'The full breakdown measures the year: 145 original screenplays and 44 adapted, 19 European and 19 Ibero-American films competing in their categories, and 45 shorts split evenly between fiction, documentary and animation. The longlist mixes the expected names —La bola negra, Amarga Navidad, Karateka— with debuts nobody had pencilled in.',
+        'Nominations will be announced on Tuesday, December 15 at 11:00, read by Irene Escolar and Ricardo Gómez and streamed live on the Goya YouTube channel. It is the season\'s first big date: from that morning on, every film conversation in the country will hold the same list.',
+        'The 41st gala takes place on Saturday, February 6, 2027 at Navarra Arena in Pamplona, again the home of the Goyas. With Bardem, Carmen Maura, Almodóvar and Sorogoyen in every prediction pool, December and January will be a serial in themselves: nominations, Feroz awards, campaign trail and red carpet.',
+      ],
+      quote: '"75 first features in the race: Spanish cinema isn\'t in transition — it\'s in bloom."',
+    },
+  },
+  {
+    slug: 'matar-a-un-oso-cachou-valle-aran',
+    category: 'series',
+    motif: 'oso',
+    kanji: '熊',
+    date: '2026-12-05',
+    sources: [
+      {
+        title: 'elDiario.es Vertele — Las 10 grandes series de diciembre: calendario de estrenos',
+        url: 'https://www.eldiario.es/vertele/noticias/10-grandes-series-diciembre-calendario-estrenos-nuevo-harry-potter-final-emily-in-paris_1_13697774.html',
+      },
+    ],
+    es: {
+      title: 'Matar a un oso: el caso Cachou convierte el Valle de Arán en el thriller del 10 de diciembre',
+      deck: 'Movistar Plus+ estrena la serie de los hermanos Sánchez-Cabezudo con Eduard Fernández: seis episodios, seis puntos de vista sobre la muerte de un oso que se investigó como un homicidio.',
+      body: [
+        'El 10 de diciembre Movistar Plus+ estrena Matar a un oso, la nueva serie de Jorge y Alberto Sánchez-Cabezudo, los creadores de Nos vemos en otra vida. Parte de un caso real que parecía imposible de ficcionalizar: la muerte del oso Cachou en el Valle de Arán durante el confinamiento de la pandemia, investigada por la justicia como si se tratara de un asesinato.',
+        'La estructura es la firma de la casa: seis episodios y cada uno contado desde una perspectiva distinta —la jueza, el jefe policial, el político y ganadero sospechoso, los agentes rurales, la técnica de medio ambiente—. Nadie tiene la historia completa; el espectador la monta como un puzle donde cada pieza esconde algo.',
+        'Eduard Fernández encabeza un reparto con Nora Navas, en otra incursión del actor en el thriller de autor después de una década de papeles que ya son historia del cine español. Los Cabezudo vuelven al formato que mejor dominan: el crimen real contado sin morbo, con el paisaje —aquí, un Pirineo nevado y cerrado sobre sí mismo— como un personaje más.',
+        'Que la muerte de un animal protegido llegara a instruirse como homicidio dice mucho del caso y de la serie: el oso no es la excusa, es el espejo. Ganaderos, conservacionistas, política local y Guardia Civil compartían un valle pequeño donde todos se conocían. Diciembre estrena muchas series; pocas tienen un sumario real detrás.',
+      ],
+      quote: '«Un oso muerto, un valle cerrado y seis versiones: el true crime español ya no necesita mirar fuera.»',
+    },
+    en: {
+      title: 'Matar a un oso: the Cachou case turns the Aran Valley into December 10\'s thriller',
+      deck: 'Movistar Plus+ premieres the Sánchez-Cabezudo brothers\' series with Eduard Fernández: six episodes, six points of view on a bear\'s death investigated like a homicide.',
+      body: [
+        'On December 10, Movistar Plus+ premieres Matar a un oso (To Kill a Bear), the new series from Jorge and Alberto Sánchez-Cabezudo, the creators of Nos vemos en otra vida. It starts from a true case that seemed impossible to fictionalize: the death of the bear Cachou in the Aran Valley during the pandemic lockdown, investigated by the courts as if it were a murder.',
+        'The structure is the house signature: six episodes, each told from a different perspective —the judge, the police chief, the politician-rancher suspect, the rural agents, the environmental technician. Nobody holds the whole story; the viewer assembles it like a puzzle where every piece hides something.',
+        'Eduard Fernández heads a cast that includes Nora Navas, another turn into auteur thriller for an actor whose last decade of roles is already Spanish film history. The Cabezudos return to the format they master best: real crime told without morbidness, with the landscape —here, a snowed-in Pyrenees closed in on itself— as one more character.',
+        'That the death of a protected animal was ever prosecuted like a homicide says a lot about the case and the series: the bear is not the excuse, it is the mirror. Ranchers, conservationists, local politics and the Guardia Civil shared one small valley where everyone knew everyone. December premieres many series; few have a real case file behind them.',
+      ],
+      quote: '"One dead bear, one closed valley, six versions: Spanish true crime no longer needs to look abroad."',
+    },
+  },
+  {
+    slug: 'caldas-el-ultimo-barco-vigo',
+    category: 'series',
+    motif: 'barco',
+    kanji: '船',
+    date: '2026-12-04',
+    sources: [
+      {
+        title: 'elDiario.es Vertele — Las 10 grandes series de diciembre: calendario de estrenos',
+        url: 'https://www.eldiario.es/vertele/noticias/10-grandes-series-diciembre-calendario-estrenos-nuevo-harry-potter-final-emily-in-paris_1_13697774.html',
+      },
+    ],
+    es: {
+      title: 'Caldas: El último barco — Vigo amanece en Disney+ con su noir más querido',
+      deck: 'Javier Gutiérrez es el inspector Leo Caldas y Hovik Keuchkerian su ayudante Estévez en la adaptación de la novela de Domingo Villar, estrenada el 2 de diciembre.',
+      body: [
+        'Desde el 2 de diciembre, Disney+ tiene ría: Caldas: El último barco adapta la tercera novela del inspector Leo Caldas, escrita por el vigués Domingo Villar, fallecido en 2022. El autor participó en el desarrollo temprano de la serie, y eso se nota en el respeto al material: esto es adaptación, no reinterpretación.',
+        'Javier Gutiérrez (Campeones, La línea invisible) da vida a Caldas, el inspector melancólico que cocina para uno y escucha jazz en la radio; Hovik Keuchkerian es Estévez, su ayudante de Ourense, todo impulso donde Caldas es pausa. La desaparición de Mónica Andrade, hija de un prestigioso cirujano vigués, los mete en una Vigo de mareas, bateas y silencios de familia.',
+        'Seis capítulos para un caso que en la novela se resuelve con paciencia de pescador. El noir gallego tiene una gramática propia —la lluvia no es decorado, es horario; el mar no es postal, es industria— y la serie la filma en localización real, con el acento y el tempo de la ría intactos.',
+        'Villar vendió más de un millón de libros con Caldas y convirtió Vigo en parada obligatoria del género. Que su último barco zarpe ahora en una plataforma global es la clase de justicia poética que el cine español suele reservar para sus guiones: el escritor que puso una ciudad en el mapa del noir la ve, póstumamente, en pantalla.',
+      ],
+      quote: '«Caldas no corre: espera. El noir gallego consiste en saber que la marea siempre devuelve algo.»',
+    },
+    en: {
+      title: 'Caldas: El último barco — Vigo wakes up on Disney+ with its most beloved noir',
+      deck: 'Javier Gutiérrez is inspector Leo Caldas and Hovik Keuchkerian his aide Estévez in the adaptation of Domingo Villar\'s novel, premiered December 2.',
+      body: [
+        'Since December 2, Disney+ has an estuary: Caldas: El último barco (The Last Boat) adapts the third Leo Caldas novel by Vigo-born writer Domingo Villar, who died in 2022. The author joined the series\' early development, and the respect for the material shows: this is adaptation, not reinvention.',
+        'Javier Gutiérrez (Champions, The Invisible Line) plays Caldas, the melancholy inspector who cooks for one and listens to jazz on the radio; Hovik Keuchkerian is Estévez, his aide from Ourense, all impulse where Caldas is pause. The disappearance of Mónica Andrade, daughter of a prestigious Vigo surgeon, pulls them into a Vigo of tides, mussel rafts and family silences.',
+        'Six chapters for a case the novel solves with a fisherman\'s patience. Galician noir has its own grammar —rain is not set dressing, it is a timetable; the sea is not a postcard, it is an industry— and the series shoots on real locations with the estuary\'s accent and tempo intact.',
+        'Villar sold over a million Caldas books and made Vigo a mandatory stop for the genre. That his last boat now sails on a global platform is the kind of poetic justice Spanish cinema usually reserves for its scripts: the writer who put a city on the noir map sees it, posthumously, on screen.',
+      ],
+      quote: '"Caldas doesn\'t run: he waits. Galician noir is knowing the tide always returns something."',
+    },
+  },
+  {
+    slug: 'marusia-escuela-naval-marin',
+    category: 'series',
+    motif: 'ancla',
+    kanji: '海',
+    date: '2026-12-02',
+    sources: [
+      {
+        title: 'elDiario.es Vertele — Las 10 grandes series de diciembre: calendario de estrenos',
+        url: 'https://www.eldiario.es/vertele/noticias/10-grandes-series-diciembre-calendario-estrenos-nuevo-harry-potter-final-emily-in-paris_1_13697774.html',
+      },
+    ],
+    es: {
+      title: 'Marusía. Viento de honor: Telecinco entra en la Escuela Naval donde se formaron Felipe VI y Leonor',
+      deck: 'Lucía Jiménez y Alfonso Bassave mandan en la primera ficción nacional rodada dentro de la Armada: un suicidio oficial con demasiadas preguntas abiertas.',
+      body: [
+        'Telecinco estrenó el 2 de diciembre Marusía. Viento de honor, la primera ficción española rodada íntegramente dentro de la Escuela Naval Militar de Marín (Pontevedra), con asesoramiento directo de la Armada. Es el mismo patio de armas donde se formaron Felipe VI y la princesa Leonor: el decorado no se construyó, se heredó.',
+        'La trama arranca donde duelen las instituciones: la muerte de un alumno, archivada oficialmente como suicidio, deja preguntas que nadie quiere responder. La comandante directora Teresa Ibarra (Lucía Jiménez) y el teniente coronel Jorge Carvajal (Alfonso Bassave) tiran de hilos opuestos —el honor del cuerpo y la verdad del caso— con Miquel Fernández completando el triángulo.',
+        'El título no es casual: marusía es el viento súbito y traicionero que entra por la ría de Pontevedra y voltea embarcaciones en minutos. La serie lo usa como tesis: dentro de una institución centenaria, la calma es superficie y el golpe viene de donde menos se espera.',
+        'Es la apuesta más arriesgada de la ficción generalista en años: un thriller militar en horario de máxima audiencia, con la Armada como coprotagonista y sin red de género previo en España. Si funciona, abre una puerta —la de las instituciones como escenario— que las plataformas llevaban tiempo tocando desde fuera.',
+      ],
+      quote: '«Marusía: el viento que voltea barcos en minutos. También instituciones.»',
+    },
+    en: {
+      title: 'Marusía. Viento de honor: Telecinco enters the Naval School where Felipe VI and Leonor trained',
+      deck: 'Lucía Jiménez and Alfonso Bassave command the first Spanish fiction shot inside the Navy: an official suicide with too many open questions.',
+      body: [
+        'On December 2, Telecinco premiered Marusía. Viento de honor (Wind of Honor), the first Spanish fiction filmed entirely inside the Naval Military School of Marín (Pontevedra), with direct advisory from the Navy. It is the same parade ground where Felipe VI and Princess Leonor trained: the set was not built, it was inherited.',
+        'The plot starts where institutions hurt: a cadet\'s death, officially filed as suicide, leaves questions nobody wants answered. Commanding director Teresa Ibarra (Lucía Jiménez) and lieutenant colonel Jorge Carvajal (Alfonso Bassave) pull opposite threads —the corps\' honor and the case\'s truth— with Miquel Fernández completing the triangle.',
+        'The title is no accident: a marusía is the sudden, treacherous wind that sweeps into the Pontevedra estuary and capsizes boats in minutes. The series uses it as thesis: inside a centuries-old institution, calm is surface and the blow comes from where you least expect.',
+        'It is the riskiest bet in Spanish broadcast fiction in years: a military thriller in prime time, with the Navy as co-star and no prior genre safety net in Spain. If it works, it opens a door —institutions as a stage— that streaming platforms have been knocking on from outside.',
+      ],
+      quote: '"Marusía: the wind that capsizes boats in minutes. Institutions too."',
+    },
+  },
   {
     slug: 'bunbury-nuevas-mutaciones-tour',
     category: 'conciertos',
@@ -71,10 +220,11 @@ export const CULTURA_ARTICLES: CulturaArticle[] = [
     category: 'cine',
     motif: 'bola',
     kanji: 'クロダマ',
-    date: '2026-12-03',
+    date: '2026-12-08',
     sources: [
       { title: 'La bola negra (película) — Wikipedia', url: 'https://es.wikipedia.org/wiki/La_bola_negra_(pel%C3%ADcula)' },
       { title: 'Los Javis desvelan qué dijo Almodóvar al leer el guion — Elle España', url: 'https://www.elle.com/es/living/ocio-cultura/a73880888/javis-pedro-almodovar-la-bola-negra/' },
+      { title: 'Movistar Plus+ anuncia fecha de estreno de La bola negra — elDiario.es Vertele', url: 'https://www.eldiario.es/vertele/noticias/movistar-plus-anuncia-fecha-estreno-la-bola-negra-javis-historia-cines_1_13721162.html' },
     ],
     es: {
       title: 'La bola negra: Lorca inacabado, tres épocas y un siglo de deseo',
@@ -83,7 +233,7 @@ export const CULTURA_ARTICLES: CulturaArticle[] = [
         'Federico García Lorca dejó inacabada La bola negra, un proyecto teatral que nunca llegó a estrenarse. Ochenta y tantos años después, Javier Ambrossi y Javier Calvo lo han terminado por él: su segundo largometraje como directores toma ese título y esa deuda y los convierte en una película de tres historias ambientadas en 1932, 1937 y 2017, tres hombres y un mismo país aprendiendo, a golpes, cuánto cuesta ser uno mismo.',
         'La estructura es la tesis: cortar un siglo en tres tajadas y dejar que el eco entre ellas haga el trabajo. La España que ensayaba la libertad, la España que la fusiló y la España que la volvió a nombrar no se explican con voz en off; se riman. Por eso la película funciona como memoria histórica sin ponerse el uniforme de la memoria histórica: es deseo, es miedo y es una canción.',
         'El reparto musical es parte del guion: Guitarricadelafuente actúa y firma La nieve junto a Lucas Durán y Raül Refree, que también compone la banda sonora. Esa doble presencia —cuerpo y canción— le ha dado a la película dos de sus siete nominaciones a los Globos de Oro, algo que casi nunca ocurre: que el mismo título compita por interpretar y por sonar.',
-        'En mayo, Cannes le dio el premio de dirección, compartido con Pawel Pawlikowski; en septiembre, la Academia española la eligió para el Oscar internacional; en diciembre, los Globos la colocaron en drama y en habla no inglesa a la vez. Lorca escribió sobre una bola negra que nadie sabía qué era. La película responde: era todo lo que este país no se atrevió a decir durante un siglo.',
+        'En mayo, Cannes le dio el premio de dirección, compartido con Pawel Pawlikowski; en septiembre, la Academia española la eligió para el Oscar internacional; en diciembre, los Globos la colocaron en drama y en habla no inglesa a la vez. El 4 de diciembre sumó 11 nominaciones a los Critics Choice Awards 2027, segunda película más nominada de la 32ª edición y la primera española que lidera las categorías grandes. Movistar Plus+ la estrenará en España el 1 de enero de 2027 y Netflix se ha quedado los derechos internacionales. Lorca escribió sobre una bola negra que nadie sabía qué era. La película responde: era todo lo que este país no se atrevió a decir durante un siglo.',
       ],
       quote: 'Tres épocas —1932, 1937 y 2017— y una misma pregunta: cuánto cuesta ser uno mismo.',
     },
@@ -94,7 +244,7 @@ export const CULTURA_ARTICLES: CulturaArticle[] = [
         'Federico García Lorca left La bola negra unfinished, a theatre project that never reached a stage. Eighty-odd years later, Javier Ambrossi and Javier Calvo have finished it for him: their second feature as directors takes that title and that debt and turns them into a film of three stories set in 1932, 1937 and 2017 \u2014 three men and one country learning, the hard way, what it costs to be yourself.',
         'The structure is the thesis: cut a century into three slices and let the echo between them do the work. The Spain rehearsing freedom, the Spain that shot it and the Spain that named it again are not explained by voice-over; they rhyme. That is why the film works as historical memory without putting on historical memory\u2019s uniform: it is desire, it is fear and it is a song.',
         'The musical cast is part of the screenplay: Guitarricadelafuente acts and signs La nieve with Lucas Durán and Raül Refree, who also composes the score. That double presence \u2014 body and song \u2014 has earned the film two of its seven Golden Globe nominations, something that almost never happens: the same title competing for performing and for sounding.',
-        'In May, Cannes gave it the directing prize, shared with Pawel Pawlikowski; in September, the Spanish Academy chose it for the international Oscar; in December, the Globes placed it in drama and non-English language at once. Lorca wrote about a black ball nobody knew what it was. The film answers: it was everything this country did not dare to say for a century.',
+        'In May, Cannes gave it the directing prize, shared with Pawel Pawlikowski; in September, the Spanish Academy chose it for the international Oscar; in December, the Globes placed it in drama and non-English language at once. On December 4 it added 11 Critics Choice Awards 2027 nominations, the second most-nominated film of the 32nd edition and the first Spanish film to lead the major categories. Movistar Plus+ will release it in Spain on January 1, 2027, and Netflix has taken the international rights. Lorca wrote about a black ball nobody knew what it was. The film answers: it was everything this country did not dare to say for a century.',
       ],
       quote: 'Three eras \u2014 1932, 1937 and 2017 \u2014 and one same question: what does it cost to be yourself.',
     },
@@ -347,11 +497,18 @@ export interface AgendaEvent {
 
 export const CULTURA_AGENDA: AgendaEvent[] = [
   {
-    name: 'Bunbury · Nuevas Mutaciones Tour',
-    kanji: '変',
-    place: 'Valencia · Roig Arena',
-    window: { es: '7 DIC 2026 · esta noche', en: 'DEC 7, 2026 · tonight' },
-    url: 'https://www.enriquebunbury.com/giras',
+    name: 'Goya 2027 · Anuncio de nominados',
+    kanji: '賞',
+    place: 'YouTube Goya · Escolar + Gómez',
+    window: { es: '15 DIC 2026 · 11:00', en: 'DEC 15, 2026 · 11:00' },
+    url: 'https://www.premiosgoya.com/41-edicion/',
+  },
+  {
+    name: 'La bola negra · Movistar Plus+',
+    kanji: '黒',
+    place: 'España · Netflix internacional',
+    window: { es: '1 ENE 2027 · anunciado', en: 'JAN 1, 2027 · announced' },
+    url: 'https://www.eldiario.es/vertele/noticias/movistar-plus-anuncia-fecha-estreno-la-bola-negra-javis-historia-cines_1_13721162.html',
   },
   {
     name: 'Fito & Fitipaldis · Inverfest',
@@ -359,6 +516,13 @@ export const CULTURA_AGENDA: AgendaEvent[] = [
     place: 'Madrid · Teatro Circo Price',
     window: { es: '30 ENE 2027 · confirmado', en: 'JAN 30, 2027 · confirmed' },
     url: 'https://inverfest.com/conciertos/fito-fitipaldis-2027-01-30/',
+  },
+  {
+    name: 'Goya 2027 · Gala 41ª edición',
+    kanji: '輝',
+    place: 'Pamplona · Navarra Arena',
+    window: { es: '6 FEB 2027 · confirmado', en: 'FEB 6, 2027 · confirmed' },
+    url: 'https://www.premiosgoya.com/41-edicion/',
   },
   {
     name: 'Vetusta Morla · SanSan Festival',
@@ -393,26 +557,29 @@ export const CULTURA_AGENDA: AgendaEvent[] = [
 export const CULTURA_UI = {
   es: {
     nav: 'Cultura',
-    issue: 'Nº 01 · Diciembre 2026',
+    issue: 'Nº 02 · Diciembre 2026',
     price: 'Gratis · open source',
     heroKicker: 'HubPunk presenta',
     heroTitle: 'CULTURA',
     heroJp: 'ブンカ',
-    heroTagline: 'Cine español · Rock · Festivales · Conciertos — la escena de aquí, dibujada en manga.',
+    heroTagline: 'Cine español · Series · Rock · Festivales · Conciertos — la escena de aquí, dibujada en manga.',
     heroBubble: '¡El rock está vivo!',
     heroCta: 'Leer el zine',
     heroCta2: 'La temporada',
-    heroVertical: 'シネマ・ロック・ライブ',
+    heroVertical: 'シネマ・ドラマ・ロック',
     ticker: [
-      'Bunbury · hoy Roig Arena',
+      'Goya 2027 · 232 películas',
+      'La bola negra · 11 Critics Choice',
+      'Matar a un oso · 10 dic Movistar+',
+      'Caldas · noir vigués en Disney+',
+      'Marusía · la Armada en Telecinco',
+      'Bunbury · gira Nuevas Mutaciones',
       'Arde Bogotá · Disco de Oro',
       'Fito & Fitipaldis · Aullidos Tour',
       'Vetusta Morla · Lo importante 2027',
       'Primavera Sound · 25 aniversario',
       'Resurrection Fest · 72 bandas',
-      'La bola negra · 7 nominaciones',
       'Los Javis · dirección en Cannes',
-      'Almodóvar · Amarga Navidad',
     ],
     zineTitle: 'El zine',
     zineNote: 'Toca una viñeta para leer la pieza completa.',
@@ -424,9 +591,9 @@ export const CULTURA_UI = {
     agendaTitle: 'La temporada',
     agendaNote: 'Fechas confirmadas donde las hay · el resto, ventanas habituales pendientes de anuncio oficial.',
     agendaCta: 'Web oficial',
-    manifestoTitle: 'Por qué un chaval de pelo azul cubre el rock y el cine de aquí',
+    manifestoTitle: 'Por qué un chaval de pelo azul cubre el cine, las series y el rock de aquí',
     manifesto: [
-      'HubPunk cubre las máquinas. Cultura cubre lo que suena y se rueda aquí: cine español que gana en Cannes y llena salas, rock que va del club al pabellón, festivales que ordenan el verano y conciertos que se agotan en una mañana. De Lorca a Bunbury: la escena es el argumento.',
+      'HubPunk cubre las máquinas. Cultura cubre lo que se rueda y suena aquí: cine español que gana en Cannes y llena salas, series que convierten un caso real o una novela en la cita de la semana, rock que va del club al pabellón, festivales que ordenan el verano y conciertos que se agotan en una mañana. De Lorca a Bunbury, del Valle de Arán a Vigo: la escena es el argumento.',
       'El manga es el lenguaje: tinta negra, papel crema, tramas de puntos y un chaval de pelo azul que corre de concierto en concierto. Arte barato de reproducir, caro de olvidar. Este zine se dibuja con la misma filosofía que el resto del ecosistema: open source, fuentes citadas y cero respeto por las fronteras entre géneros.',
     ],
     manifestoBubble: '¡ESTO ES CULTURA!',
@@ -443,26 +610,29 @@ export const CULTURA_UI = {
   },
   en: {
     nav: 'Culture',
-    issue: 'No. 01 · December 2026',
+    issue: 'No. 02 · December 2026',
     price: 'Free · open source',
     heroKicker: 'HubPunk presents',
     heroTitle: 'CULTURE',
     heroJp: 'ブンカ',
-    heroTagline: 'Spanish film · Rock · Festivals · Gigs — the scene from here, drawn in manga.',
+    heroTagline: 'Spanish film · Series · Rock · Festivals · Gigs — the scene from here, drawn in manga.',
     heroBubble: 'Rock is alive!',
     heroCta: 'Read the zine',
     heroCta2: 'The season',
-    heroVertical: 'シネマ・ロック・ライブ',
+    heroVertical: 'シネマ・ドラマ・ロック',
     ticker: [
-      'Bunbury · tonight Roig Arena',
+      'Goya 2027 · 232 films',
+      'La bola negra · 11 Critics Choice',
+      'Matar a un oso · Dec 10 Movistar+',
+      'Caldas · Vigo noir on Disney+',
+      'Marusía · the Navy on Telecinco',
+      'Bunbury · Nuevas Mutaciones tour',
       'Arde Bogotá · Gold record',
       'Fito & Fitipaldis · Aullidos Tour',
       'Vetusta Morla · Lo importante 2027',
       'Primavera Sound · 25th anniversary',
       'Resurrection Fest · 72 bands',
-      'La bola negra · 7 nominations',
       'Los Javis · directing at Cannes',
-      'Almodóvar · Amarga Navidad',
     ],
     zineTitle: 'The zine',
     zineNote: 'Tap a panel to read the full piece.',
@@ -474,9 +644,9 @@ export const CULTURA_UI = {
     agendaTitle: 'The season',
     agendaNote: 'Confirmed dates where they exist · the rest, usual windows awaiting official announcement.',
     agendaCta: 'Official site',
-    manifestoTitle: 'Why a blue-haired kid covers our rock and film',
+    manifestoTitle: 'Why a blue-haired kid covers our film, series and rock',
     manifesto: [
-      'HubPunk covers the machines. Culture covers what sounds and shoots here: Spanish film that wins at Cannes and fills theatres, rock that goes from club to arena, festivals that order the summer and gigs that sell out in a morning. From Lorca to Bunbury: the scene is the plot.',
+      'HubPunk covers the machines. Culture covers what shoots and sounds here: Spanish film that wins at Cannes and fills theatres, series that turn a true case or a novel into the week\'s appointment, rock that goes from club to arena, festivals that order the summer and gigs that sell out in a morning. From Lorca to Bunbury, from the Aran Valley to Vigo: the scene is the plot.',
       'Manga is the language: black ink, cream paper, screentone dots and a blue-haired kid running from gig to gig. Art cheap to reproduce, expensive to forget. This zine is drawn with the same philosophy as the rest of the ecosystem: open source, cited sources, and zero respect for the borders between genres.',
     ],
     manifestoBubble: 'THIS IS CULTURE!',

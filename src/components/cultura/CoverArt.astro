@@ -241,6 +241,102 @@ const crowd = [62, 94, 126, 158, 190, 222, 254, 286, 318, 350];
     </g>
   )}
 
+  {motif === 'goya' && (
+    <g>
+      {[0, 45, 90, 135, 180, 225, 270, 315].map((a) => (
+        <path d="M150 118 L139 26 L161 26 Z" fill="#e8402a" opacity="0.9" transform={`rotate(${a} 150 118)`} />
+      ))}
+      <circle cx="150" cy="118" r="52" fill="#ffb703" stroke="#1c1712" stroke-width="5" />
+      <circle cx="150" cy="118" r="52" fill={`url(#ht-${uid})`} opacity="0.5" />
+      <path d="M112 208 C112 172 128 160 150 160 C172 160 188 172 188 208 Z" fill="#1c1712" />
+      <path d="M130 162 C124 132 130 108 150 106 C170 108 176 132 170 162 C162 172 138 172 130 162 Z" fill="#1c1712" />
+      <path d="M132 128 C136 112 146 106 150 106 C160 106 168 116 169 130 C160 120 142 120 132 128 Z" fill="#fbf5e6" opacity="0.25" />
+      <rect x="102" y="208" width="96" height="16" fill="#ffb703" stroke="#1c1712" stroke-width="4" />
+      <rect x="92" y="224" width="116" height="14" fill="#1c1712" />
+      <g transform="rotate(2 310 52)">
+        <rect x="250" y="32" width="122" height="40" fill="#fbf5e6" stroke="#1c1712" stroke-width="4" />
+        <text x="311" y="59" text-anchor="middle" font-family="'Archivo Black', sans-serif" font-size="18" fill="#1c1712">GOYA 2027</text>
+      </g>
+      {[{ x: 52, y: 150, c: '#ffb703' }, { x: 250, y: 130, c: '#ff2e88' }, { x: 78, y: 60, c: '#ffb703' }].map((s) => (
+        <path d={`M${s.x} ${s.y - 12} l4 8 l8 4 l-8 4 l-4 8 l-4 -8 l-8 -4 l8 -4 Z`} fill={s.c} stroke="#1c1712" stroke-width="3" />
+      ))}
+      <text x="24" y="46" font-family="'Zen Kaku Gothic New', sans-serif" font-weight="900" font-size="26" fill="#1c1712">賞</text>
+    </g>
+  )}
+
+  {motif === 'oso' && (
+    <g>
+      <circle cx="300" cy="72" r="44" fill="#ffb703" stroke="#1c1712" stroke-width="5" />
+      <circle cx="300" cy="72" r="44" fill={`url(#ht-${uid})`} opacity="0.5" />
+      {[{ x: 36, h: 64 }, { x: 66, h: 44 }, { x: 352, h: 56 }].map((p) => (
+        <g>
+          <path d={`M${p.x} 214 L${p.x + 15} ${214 - p.h} L${p.x + 30} 214 Z`} fill="#1c1712" />
+          <rect x={p.x + 12} y="214" width="6" height="12" fill="#1c1712" />
+        </g>
+      ))}
+      <ellipse cx="150" cy="162" rx="72" ry="42" fill="#1c1712" />
+      <circle cx="226" cy="130" r="30" fill="#1c1712" />
+      <circle cx="208" cy="104" r="9" fill="#1c1712" />
+      <circle cx="244" cy="104" r="9" fill="#1c1712" />
+      <circle cx="236" cy="126" r="3.5" fill="#fbf5e6" />
+      <ellipse cx="248" cy="140" rx="10" ry="7" fill="#fbf5e6" opacity="0.3" />
+      {[92, 122, 164, 194].map((x) => (
+        <rect x={x} y="188" width="17" height="30" rx="6" fill="#1c1712" />
+      ))}
+      <path d="M84 148 C96 128 122 118 148 120" fill="none" stroke="#fbf5e6" stroke-width="5" stroke-linecap="round" opacity="0.5" />
+      <g transform="rotate(-5 268 196)">
+        <rect x="216" y="178" width="104" height="36" fill="#fbf5e6" stroke="#1c1712" stroke-width="4" />
+        <text x="268" y="203" text-anchor="middle" font-family="'Archivo Black', sans-serif" font-size="17" fill="#1c1712">CACHOU</text>
+      </g>
+      <circle cx="330" cy="140" r="15" fill="#e8402a" stroke="#1c1712" stroke-width="3" />
+      <text x="330" y="147" text-anchor="middle" font-family="'Zen Kaku Gothic New', sans-serif" font-weight="900" font-size="15" fill="#fbf5e6">熊</text>
+      <text x="24" y="46" font-family="'Zen Kaku Gothic New', sans-serif" font-weight="900" font-size="26" fill="#1c1712">熊</text>
+    </g>
+  )}
+
+  {motif === 'barco' && (
+    <g>
+      {[0, 1, 2, 3, 4, 5, 6, 7, 8, 9].map((i) => (
+        <path d={`M${30 + i * 36} ${28 + (i % 3) * 14} l-7 16`} stroke="#2b44ff" stroke-width="3.5" stroke-linecap="round" opacity="0.7" />
+      ))}
+      <path d="M318 84 L196 60 L196 108 Z" fill="#ffb703" opacity="0.85" />
+      <path d="M304 200 L312 84 L336 84 L344 200 Z" fill="#fbf5e6" stroke="#1c1712" stroke-width="5" />
+      <path d="M308 128 L340 128 M306 164 L342 164" stroke="#e8402a" stroke-width="12" />
+      <rect x="308" y="64" width="32" height="22" fill="#1c1712" />
+      <circle cx="324" cy="75" r="6" fill="#ffb703" />
+      <path d="M60 176 L240 176 L214 214 L86 214 Z" fill="#1c1712" />
+      <rect x="112" y="140" width="76" height="36" fill="#e8402a" stroke="#1c1712" stroke-width="5" />
+      <rect x="124" y="150" width="18" height="14" fill="#fbf5e6" stroke="#1c1712" stroke-width="3" />
+      <rect x="152" y="150" width="18" height="14" fill="#fbf5e6" stroke="#1c1712" stroke-width="3" />
+      <path d="M150 140 L150 96" stroke="#1c1712" stroke-width="6" />
+      <path d="M150 96 L186 108 L150 120 Z" fill="#ffb703" stroke="#1c1712" stroke-width="3" />
+      <path d="M14 224 C50 210 90 238 130 224 C170 210 210 238 250 224 C290 210 330 238 386 224" fill="none" stroke="#2b44ff" stroke-width="5" />
+      <path d="M14 240 C50 226 90 254 130 240 C170 226 210 254 250 240 C290 226 330 254 386 240" fill="none" stroke="#1c1712" stroke-width="4" opacity="0.6" />
+      <text x="24" y="46" font-family="'Zen Kaku Gothic New', sans-serif" font-weight="900" font-size="26" fill="#1c1712">船</text>
+    </g>
+  )}
+
+  {motif === 'ancla' && (
+    <g>
+      <circle cx="150" cy="58" r="17" fill="none" stroke="#1c1712" stroke-width="9" />
+      <path d="M150 75 L150 196" stroke="#1c1712" stroke-width="11" />
+      <path d="M104 104 L196 104" stroke="#1c1712" stroke-width="9" stroke-linecap="round" />
+      <path d="M78 132 C82 172 112 198 150 198 C188 198 218 172 222 132" fill="none" stroke="#1c1712" stroke-width="11" />
+      <path d="M78 132 L52 146 L90 160 Z" fill="#1c1712" />
+      <path d="M222 132 L248 146 L210 160 Z" fill="#1c1712" />
+      <path d="M150 75 C210 60 250 90 268 130 C280 156 276 180 262 196" fill="none" stroke="#e8402a" stroke-width="5" stroke-dasharray="10 7" />
+      <path d="M14 216 C50 202 90 230 130 216 C170 202 210 230 250 216 C290 202 330 230 386 216" fill="none" stroke="#2b44ff" stroke-width="5" />
+      <path d="M14 234 C50 220 90 248 130 234 C170 220 210 248 250 234 C290 220 330 248 386 234" fill="none" stroke="#2b44ff" stroke-width="4" opacity="0.5" />
+      <path d="M310 44 l5 12 l12 5 l-12 5 l-5 12 l-5 -12 l-12 -5 l12 -5 Z" fill="#ffb703" stroke="#1c1712" stroke-width="3" />
+      <path d="M356 96 l4 9 l9 4 l-9 4 l-4 9 l-4 -9 l-9 -4 l9 -4 Z" fill="#ff2e88" stroke="#1c1712" stroke-width="3" />
+      <g transform="rotate(3 300 176)">
+        <rect x="252" y="158" width="96" height="36" fill="#fbf5e6" stroke="#1c1712" stroke-width="4" />
+        <text x="300" y="183" text-anchor="middle" font-family="'Archivo Black', sans-serif" font-size="17" fill="#1c1712">MARÍN</text>
+      </g>
+      <text x="24" y="46" font-family="'Zen Kaku Gothic New', sans-serif" font-weight="900" font-size="26" fill="#1c1712">海</text>
+    </g>
+  )}
+
   <g transform="translate(324,166) scale(0.3)">
     <MangaKid uid={`stamp-${uid}`} />
   </g>

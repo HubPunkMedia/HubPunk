@@ -63,7 +63,7 @@ const counts = Object.fromEntries(
         <div class="hero-lines" data-depth="0.06"></div>
         <div class="hero-sun" data-depth="0.14"></div>
         <span class="float-kanji fk-1 jp" data-depth="0.22">映画</span>
-        <span class="float-kanji fk-2 jp" data-depth="0.16">岩</span>
+        <span class="float-kanji fk-2 jp" data-depth="0.16">劇</span>
         <span class="float-kanji fk-3 jp" data-depth="0.28">祭</span>
         <span class="hero-vertical jp" aria-hidden="true">{ui.heroVertical}</span>
 
@@ -246,7 +246,7 @@ const counts = Object.fromEntries(
 
       tabs.forEach((t) => t.addEventListener('click', () => applyFilter(t.dataset.filter ?? 'all')));
       const hash = location.hash.slice(1);
-      applyFilter(['cine', 'rock', 'festivales', 'conciertos'].includes(hash) ? hash : 'all', false);
+      applyFilter(['cine', 'series', 'rock', 'festivales', 'conciertos'].includes(hash) ? hash : 'all', false);
 
       const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
       if (!reduce) {
