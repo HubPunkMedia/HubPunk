@@ -3,7 +3,7 @@
 Blog **temporal** sobre el eclipse solar total del 2 de agosto de 2027 (totalidad en Cádiz ~10:45 CEST, 2 min 56 s). Cada ejecución produce **un par de artículos (ES + EN)** con imagen héroe IA, publicado solo en la colección `eclipse`. **Nunca** en el blog principal ni en su RSS.
 
 ## 0. Cadencia y fin de cobertura (comprobar ANTES de escribir)
-- Mira el `pubDate` más reciente en `src/content/eclipse/es/`. Si han pasado **menos de 72 horas** desde ese momento, **no publiques nada**: termina reportando "aún no toca (última pieza: <fecha>)". Esto corrige el desfase del cron en los cambios de mes.
+- La cadencia la fija el cron de la automatización: cada ejecución programada publica un par de artículos. No compruebes horas transcurridas desde la última pieza.
 - Si la fecha actual es **posterior al 9 de agosto de 2027**, no publiques: reporta "fin de cobertura del eclipse" y termina. El blog queda como archivo.
 
 ## 1. Tema y fuentes
