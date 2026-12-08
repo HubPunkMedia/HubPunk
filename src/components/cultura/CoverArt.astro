@@ -13,7 +13,7 @@ const flashes = [
   { x: 300, y: 30 },
   { x: 356, y: 74 },
 ];
-const dark = motif === 'bola' || motif === 'luces';
+const dark = motif === 'bola' || motif === 'luces' || motif === 'late';
 const flags = [
   { x: 60, c: '#ffb703' },
   { x: 110, c: '#2b44ff' },
@@ -334,6 +334,87 @@ const crowd = [62, 94, 126, 158, 190, 222, 254, 286, 318, 350];
         <text x="300" y="183" text-anchor="middle" font-family="'Archivo Black', sans-serif" font-size="17" fill="#1c1712">MARÍN</text>
       </g>
       <text x="24" y="46" font-family="'Zen Kaku Gothic New', sans-serif" font-weight="900" font-size="26" fill="#1c1712">海</text>
+    </g>
+  )}
+
+  {motif === 'late' && (
+    <g>
+      <circle cx="344" cy="40" r="20" fill="#fbf5e6" />
+      <circle cx="338" cy="34" r="4" fill="#1c1712" opacity="0.35" />
+      <circle cx="350" cy="46" r="3" fill="#1c1712" opacity="0.35" />
+      <path d="M76 84 L60 56 M116 84 L132 56" stroke="#fbf5e6" stroke-width="4" />
+      <circle cx="60" cy="54" r="4" fill="#ffb703" />
+      <circle cx="132" cy="54" r="4" fill="#ffb703" />
+      <rect x="36" y="84" width="120" height="92" rx="10" fill="#e8402a" stroke="#fbf5e6" stroke-width="5" />
+      <rect x="50" y="96" width="92" height="62" fill="#1c1712" stroke="#fbf5e6" stroke-width="3" />
+      <circle cx="96" cy="118" r="11" fill="#fbf5e6" />
+      <path d="M96 129 L96 148 M86 148 L106 148" stroke="#fbf5e6" stroke-width="4" />
+      <path d="M60 176 L52 196 M132 176 L140 196" stroke="#fbf5e6" stroke-width="5" />
+      <path d="M284 84 L268 56 M324 84 L340 56" stroke="#fbf5e6" stroke-width="4" />
+      <circle cx="268" cy="54" r="4" fill="#ff2e88" />
+      <circle cx="340" cy="54" r="4" fill="#ff2e88" />
+      <rect x="244" y="84" width="120" height="92" rx="10" fill="#2b44ff" stroke="#fbf5e6" stroke-width="5" />
+      <rect x="258" y="96" width="92" height="62" fill="#1c1712" stroke="#fbf5e6" stroke-width="3" />
+      <path d="M304 106 l6 14 l14 6 l-14 6 l-6 14 l-6 -14 l-14 -6 l14 -6 Z" fill="#ffb703" />
+      <path d="M286 176 L278 196 M344 176 L352 196" stroke="#fbf5e6" stroke-width="5" />
+      <path d="M200 96 l7 16 l16 7 l-16 7 l-7 16 l-7 -16 l-16 -7 l16 -7 Z" fill="#ffb703" stroke="#1c1712" stroke-width="3" />
+      <text x="200" y="126" text-anchor="middle" font-family="'Archivo Black', sans-serif" font-size="15" fill="#1c1712">VS</text>
+      <rect x="62" y="200" width="66" height="13" fill="#e8402a" stroke="#fbf5e6" stroke-width="3" />
+      <rect x="272" y="200" width="48" height="13" fill="#2b44ff" stroke="#fbf5e6" stroke-width="3" />
+      <text x="95" y="236" text-anchor="middle" font-family="'Archivo Black', sans-serif" font-size="16" fill="#fbf5e6">16,5%</text>
+      <text x="296" y="236" text-anchor="middle" font-family="'Archivo Black', sans-serif" font-size="16" fill="#fbf5e6">12,1%</text>
+      <g transform="rotate(-2 200 48)">
+        <rect x="156" y="32" width="88" height="30" fill="#fbf5e6" stroke="#1c1712" stroke-width="4" />
+        <text x="200" y="54" text-anchor="middle" font-family="'Archivo Black', sans-serif" font-size="15" fill="#1c1712">ACCESS</text>
+      </g>
+      <text x="24" y="46" font-family="'Zen Kaku Gothic New', sans-serif" font-weight="900" font-size="26" fill="#fbf5e6">夜</text>
+    </g>
+  )}
+
+  {motif === 'casa' && (
+    <g>
+      <path d="M150 36 L52 112 L248 112 Z" fill="#e8402a" stroke="#1c1712" stroke-width="6" />
+      <rect x="64" y="112" width="172" height="98" fill="#fbf5e6" stroke="#1c1712" stroke-width="6" />
+      <path d="M96 150 C118 120 162 120 184 150 C162 180 118 180 96 150 Z" fill="#fbf5e6" stroke="#1c1712" stroke-width="6" />
+      <circle cx="140" cy="150" r="19" fill="#2b44ff" stroke="#1c1712" stroke-width="4" />
+      <circle cx="140" cy="150" r="8" fill="#1c1712" />
+      <circle cx="146" cy="144" r="3" fill="#fbf5e6" />
+      <rect x="198" y="158" width="30" height="52" fill="#ff2e88" stroke="#1c1712" stroke-width="5" />
+      <circle cx="222" cy="186" r="3" fill="#1c1712" />
+      <rect x="138" y="14" width="24" height="16" fill="#1c1712" />
+      <circle cx="162" cy="22" r="6" fill="#0fb5a5" stroke="#1c1712" stroke-width="3" />
+      <path d="M40 212 L262 212" stroke="#1c1712" stroke-width="6" />
+      <path d="M310 150 l5 12 l12 5 l-12 5 l-5 12 l-5 -12 l-12 -5 l12 -5 Z" fill="#ffb703" stroke="#1c1712" stroke-width="3" />
+      <path d="M352 196 l4 9 l9 4 l-9 4 l-4 9 l-4 -9 l-9 -4 l9 -4 Z" fill="#0fb5a5" stroke="#1c1712" stroke-width="3" />
+      <g transform="rotate(4 300 118)">
+        <rect x="254" y="100" width="92" height="36" fill="#fbf5e6" stroke="#1c1712" stroke-width="4" />
+        <text x="300" y="125" text-anchor="middle" font-family="'Archivo Black', sans-serif" font-size="18" fill="#1c1712">55,1%</text>
+      </g>
+      <text x="24" y="46" font-family="'Zen Kaku Gothic New', sans-serif" font-weight="900" font-size="26" fill="#1c1712">目</text>
+    </g>
+  )}
+
+  {motif === 'beni' && (
+    <g>
+      <path d="M40 16 L150 170 L196 170 Z" fill="#ffb703" opacity="0.85" stroke="#1c1712" stroke-width="3" />
+      <path d="M360 16 L250 170 L204 170 Z" fill="#ffb703" opacity="0.85" stroke="#1c1712" stroke-width="3" />
+      <path d="M200 44 l8 20 l20 8 l-20 8 l-8 20 l-8 -20 l-20 -8 l20 -8 Z" fill="#ffb703" stroke="#1c1712" stroke-width="4" />
+      <path d="M200 170 L200 122" stroke="#1c1712" stroke-width="6" />
+      <circle cx="200" cy="112" r="13" fill="#e8402a" stroke="#1c1712" stroke-width="4" />
+      <path d="M190 108 L210 108 M190 116 L210 116" stroke="#1c1712" stroke-width="2" opacity="0.6" />
+      <rect x="110" y="170" width="180" height="26" fill="#ff2e88" stroke="#1c1712" stroke-width="5" />
+      <path d="M126 183 L274 183" stroke="#1c1712" stroke-width="3" opacity="0.5" />
+      <path d="M52 210 C56 176 58 148 62 120" fill="none" stroke="#1c1712" stroke-width="8" />
+      <path d="M62 120 C40 104 24 104 12 116 M62 120 C48 96 36 88 20 88 M62 120 C64 94 72 82 88 76 M62 120 C80 104 96 102 108 112" fill="none" stroke="#0fb5a5" stroke-width="6" />
+      <path d="M348 210 C344 176 342 148 338 120" fill="none" stroke="#1c1712" stroke-width="8" />
+      <path d="M338 120 C360 104 376 104 388 116 M338 120 C352 96 364 88 380 88 M338 120 C336 94 328 82 312 76 M338 120 C320 104 304 102 292 112" fill="none" stroke="#0fb5a5" stroke-width="6" />
+      <path d="M14 216 C50 202 90 230 130 216 C170 202 210 230 250 216 C290 202 330 230 386 216" fill="none" stroke="#2b44ff" stroke-width="5" />
+      <path d="M14 234 C50 220 90 248 130 234 C170 220 210 248 250 234 C290 220 330 248 386 234" fill="none" stroke="#2b44ff" stroke-width="4" opacity="0.5" />
+      <g transform="rotate(3 298 44)">
+        <rect x="244" y="28" width="108" height="32" fill="#fbf5e6" stroke="#1c1712" stroke-width="4" />
+        <text x="298" y="51" text-anchor="middle" font-family="'Archivo Black', sans-serif" font-size="15" fill="#1c1712">BENIDORM</text>
+      </g>
+      <text x="24" y="46" font-family="'Zen Kaku Gothic New', sans-serif" font-weight="900" font-size="26" fill="#1c1712">星</text>
     </g>
   )}
 

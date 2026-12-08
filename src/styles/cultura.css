@@ -489,6 +489,9 @@ body.cultura .panel {
   text-decoration: none;
   transition: translate 0.16s, box-shadow 0.16s, rotate 0.16s;
 }
+body.cultura .panel[hidden] {
+  display: none;
+}
 body.cultura .panel:nth-child(3n + 1) { rotate: -0.4deg; }
 body.cultura .panel:nth-child(3n + 2) { rotate: 0.35deg; }
 body.cultura .panel:hover {

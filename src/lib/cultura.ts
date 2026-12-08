@@ -1,6 +1,6 @@
 import type { Locale } from '../i18n';
 
-export type CulturaCategory = 'cine' | 'series' | 'rock' | 'festivales' | 'conciertos';
+export type CulturaCategory = 'cine' | 'series' | 'tv' | 'rock' | 'festivales' | 'conciertos';
 
 export interface CulturaCopy {
   title: string;
@@ -20,7 +20,7 @@ export interface CulturaArticle {
   en: CulturaCopy;
 }
 
-export const CULTURA_CATEGORIES: CulturaCategory[] = ['cine', 'series', 'rock', 'festivales', 'conciertos'];
+export const CULTURA_CATEGORIES: CulturaCategory[] = ['cine', 'series', 'tv', 'rock', 'festivales', 'conciertos'];
 
 export const CULTURA_CATEGORY_META: Record<
   CulturaCategory,
@@ -28,6 +28,7 @@ export const CULTURA_CATEGORY_META: Record<
 > = {
   cine: { kanji: '映画', color: '#e8402a', text: '#fbf5e6', es: 'Cine', en: 'Film' },
   series: { kanji: '劇', color: '#7a2bff', text: '#fbf5e6', es: 'Series', en: 'Series' },
+  tv: { kanji: '電', color: '#0fb5a5', text: '#1c1712', es: 'TV', en: 'TV' },
   rock: { kanji: '岩', color: '#2b44ff', text: '#fbf5e6', es: 'Rock', en: 'Rock' },
   festivales: { kanji: '祭', color: '#ffb703', text: '#1c1712', es: 'Festivales', en: 'Festivals' },
   conciertos: { kanji: '響', color: '#ff2e88', text: '#1c1712', es: 'Conciertos', en: 'Gigs' },
@@ -180,6 +181,135 @@ export const CULTURA_ARTICLES: CulturaArticle[] = [
         'It is the riskiest bet in Spanish broadcast fiction in years: a military thriller in prime time, with the Navy as co-star and no prior genre safety net in Spain. If it works, it opens a door —institutions as a stage— that streaming platforms have been knocking on from outside.',
       ],
       quote: '"Marusía: the wind that capsizes boats in minutes. Institutions too."',
+    },
+  },
+  {
+    slug: 'hormiguero-revuelta-guerra-access-diciembre',
+    category: 'tv',
+    motif: 'late',
+    kanji: '夜',
+    date: '2026-12-04',
+    sources: [
+      {
+        title: 'elDiario.es Vertele — Audiencias del jueves 3 de diciembre: El Hormiguero cierra su mejor semana del curso',
+        url: 'https://www.eldiario.es/vertele/audiencias-tv/jueves-3-diciembre-2026-hormiguero-cierra-triunfo-mejor-semana-curso-tierras-no-aprovecha-despues-antena-3_1_13716086.html',
+      },
+      {
+        title: 'elDiario.es Vertele — Audiencias del martes 1 de diciembre: El Hormiguero lidera con los mejores datos del curso',
+        url: 'https://www.eldiario.es/vertele/audiencias-tv/martes-1-diciembre-2026-hormiguero-lidera-mejores-datos-curso-horizonte-supera-entrega-nevera-revuelta-rtve_1_13710036.html',
+      },
+      {
+        title: 'Las Provincias — Broncano se pronuncia sobre las audiencias de La Revuelta y El Hormiguero',
+        url: 'https://www.lasprovincias.es/culturas/tv/broncano-pronuncia-sobre-audiencias-revuelta-hormiguero-sigue-20261204082744-nt.html',
+      },
+    ],
+    es: {
+      title: 'El Hormiguero contra La Revuelta: la guerra del access ya se cuenta en directo',
+      deck: 'Marc Márquez lleva a Antena 3 al 16,5% el jueves 3; Broncano responde con un papel arrancado de una agenda y los datos de noviembre. El access prime time es el último campo de batalla de la tele en abierto.',
+      body: [
+        'El jueves 3 de diciembre El Hormiguero firmó un 16,5% de cuota y 1.997.000 espectadores con Marc Márquez, en su primera entrevista tras anunciar su retirada después de octavo título de MotoGP. Fue la tercera emisión más vista de la temporada y la tercera noche consecutiva de victoria, cerrando la mejor semana del curso —y desde febrero— del programa de Pablo Motos. Enfrente, La Revuelta se quedó en un 12,1% y 1.461.000 con Carmen Machi, y Horizonte (Cuatro) aguantó tercero con un 11,1% y 1.377.000.',
+        'La semana había empezado al revés: el lunes 30 de noviembre La Revuelta ganó con la reacción de Broncano a las elecciones del 29N, y el martes 1 El Hormiguero respondió con un 15,5% y 1.896.000 (Pablo Chiapella y Salva Reina). Los techos de la temporada siguen siendo políticos: Feijóo el 11 de noviembre (19%, 2.455.000) y Ayuso el 2 de diciembre (17,3%, 2.246.000). La política pone el récord; el entretenimiento pelea cada noche por el suelo.',
+        'El viernes 4 Broncano convirtió la derrota en contenido: negó en directo que El Hormiguero hubiera sido lo más visto de noviembre y sacó un papel arrancado de una agenda para «desmentirlo». «Voy a dar el dato real. \'El Hormiguero\' tuvo un 12,6% de share y más de 1.700.000 espectadores, muy buena audiencia. Pero nosotros, un 16% y 2 millones de espectadores. Terminamos el año por todo lo alto», afirmó, tras ironizar: «Ganan todos los meses y para dos que no lo hacen». La guerra de audiencias ya es parte del programa.',
+        'Por debajo del titular, la parrilla cruje: Entre tierras (Antena 3) marcó su mínimo histórico con un 8,1% y 584.000 espectadores, y el minuto de oro del día fue para Pasapalabra a las 21:04 (2.601.100, 22,7%). En el total del día Antena 3 mandó con un 14,1% frente al 12,1% de La 1. Dos platós, dos micrófonos y un país entero mirando el contador: el access es lo último que la tele en abierto hace en masa.',
+      ],
+      quote: '«16,5% contra 12,1%: el access prime time es el último campo de batalla de la tele en abierto.»',
+    },
+    en: {
+      title: 'El Hormiguero vs La Revuelta: the access-slot war is now told live',
+      deck: 'Marc Márquez drives Antena 3 to 16.5% on Thursday the 3rd; Broncano answers with a page torn from an agenda and November\'s numbers. Access prime time is free-to-air TV\'s last battlefield.',
+      body: [
+        'On Thursday, December 3, El Hormiguero posted a 16.5% share and 1,997,000 viewers with Marc Márquez, in his first interview after announcing his retirement following his eighth MotoGP title. It was the season\'s third most-watched broadcast and a third consecutive nightly win, closing the show\'s best week of the course —and since February. Opposite, La Revuelta settled for 12.1% and 1,461,000 with Carmen Machi, while Horizonte (Cuatro) held third with 11.1% and 1,377,000.',
+        'The week had started the other way round: on Monday, November 30, La Revuelta won with Broncano\'s reaction to the November 29 elections, and on Tuesday the 1st El Hormiguero answered with 15.5% and 1,896,000 (Pablo Chiapella and Salva Reina). The season\'s ceilings remain political: Feijóo on November 11 (19%, 2,455,000) and Ayuso on December 2 (17.3%, 2,246,000). Politics sets the record; entertainment fights for the floor every night.',
+        'On Friday the 4th Broncano turned defeat into content: he denied on air that El Hormiguero had been November\'s most-watched show and pulled a page torn from an agenda to "debunk" it. "I\'ll give you the real number. \'El Hormiguero\' had a 12.6% share and over 1,700,000 viewers, a very good audience. But we had 16% and 2 million viewers. We\'re ending the year on a high," he said, after the quip: "They win every month, and the two times they don\'t..." The ratings war is now part of the show.',
+        'Under the headline, the grid creaks: Entre tierras (Antena 3) hit its historic low at 8.1% and 584,000 viewers, and the day\'s golden minute went to Pasapalabra at 21:04 (2,601,100, 22.7%). Across the whole day Antena 3 led with 14.1% against La 1\'s 12.1%. Two studios, two microphones and a whole country watching the counter: access is the last thing free-to-air television still does en masse.',
+      ],
+      quote: '"16.5% against 12.1%: access prime time is free-to-air TV\'s last battlefield."',
+    },
+  },
+  {
+    slug: 'gh-vip-9-primera-expulsion-porta-esteban',
+    category: 'tv',
+    motif: 'casa',
+    kanji: '目',
+    date: '2026-12-04',
+    sources: [
+      {
+        title: 'elDiario.es Vertele — Terremoto en GH VIP 9: primera expulsión y la gran mentira de Belén Esteban',
+        url: 'https://www.eldiario.es/vertele/noticias/terremoto-gh-vip-9-primera-expulsion-gran-mentira-belen-esteban-luz-tristeza-pais_1_13715756.html',
+      },
+      {
+        title: 'elDiario.es Vertele — Audiencias del jueves 3 de diciembre: GH VIP, mínimo de espectadores',
+        url: 'https://www.eldiario.es/vertele/audiencias-tv/jueves-3-diciembre-2026-hormiguero-cierra-triunfo-mejor-semana-curso-tierras-no-aprovecha-despues-antena-3_1_13716086.html',
+      },
+      {
+        title: 'elDiario.es Vertele — Telecinco recula y mantiene GH VIP en su horario tras las quejas del público',
+        url: 'https://www.eldiario.es/vertele/noticias/telecinco-recula-mantiene-gh-vip-horario-jueves-quejas-publico-cambio-programacion_1_13710180.html',
+      },
+    ],
+    es: {
+      title: 'GH VIP 9: primera expulsión, la infiltrada Esteban y un reality que pelea por no hundirse',
+      deck: 'Cristina Porta sale por 55,1% contra 44,9% ante Onestini y Belén Esteban confiesa que nunca fue concursante real. La gala del jueves fue la menos vista de la edición: 13,8% y 770.000.',
+      body: [
+        'La gala del jueves 3 de diciembre dio a GH VIP 9 su primera expulsión real —tras la salida ficticia de Belén Esteban— y la enfrentó a sus dos mayores rivales: Cristina Porta y Gianmarco Onestini, con porcentajes ciegos ajustadísimos, 55,1% contra 44,9%. Porta salió con un «qué tristeza de país» y, ya en plató, remató: «Mi equivocación ha sido volver a Telecinco, donde nunca se me dio mi lugar». Onestini celebró la salvación corriendo por la sala.',
+        'El mismo día Belén Esteban desveló su «gran mentira»: volvió a la casa como supuesta repescada y, cuando todos aceptaron su regreso, confesó que había sido una infiltrada desde el primer día. «Me llamó Gran Hermano para concursar, pero no lo tenía claro. Entré una semana y cuando me fui me propusieron quedarme como concursante», explicó, antes de rematar: «Mis nominaciones eran falsas». El giro del reality se comió al reality.',
+        'Los números explican la prisa por el giro: la gala del jueves fue la menos vista de la edición, con un 13,8% y 770.000 espectadores. Telecinco incluso reculó con el cambio de horario que había anunciado para el formato, tras las quejas del público, y lo mantuvo en su noche de siempre. La nueva lista de nominados —Corbacho, Roberto, Karmele y Náyades, con Paloma inmune— llega con la edición obligada a remontar.',
+        'Gran Hermano inventó el reality español en el año 2000; veintiséis años después, su versión VIP pelea en una parrilla fragmentada donde el escándalo viaja más lejos que el programa. Pero la casa sigue siendo el plató más reconocible de la tele: una puerta, un ojo y un país votando. En este zine la dibujamos con su ojo encima del tejado: porque en GH la casa siempre devuelve la mirada.',
+      ],
+      quote: '«La casa siempre devuelve la mirada: 26 años después, GH sigue siendo el ojo de la tele.»',
+    },
+    en: {
+      title: 'GH VIP 9: first eviction, Esteban the mole, and a reality fighting to stay afloat',
+      deck: 'Cristina Porta leaves by 55.1% to 44.9% against Onestini and Belén Esteban confesses she was never a real contestant. Thursday\'s gala was the edition\'s least-watched: 13.8% and 770,000.',
+      body: [
+        'Thursday, December 3\'s gala gave GH VIP 9 its first real eviction —after Belén Esteban\'s fake exit— and pitted its two biggest rivals against each other: Cristina Porta and Gianmarco Onestini, with razor-thin blind percentages, 55.1% to 44.9%. Porta left with a "what a sad country" and, back in the studio, finished the thought: "My mistake was coming back to Telecinco, where I was never given my place." Onestini celebrated his save by running laps of the room.',
+        'The same night Belén Esteban revealed her "big lie": she returned to the house as a supposed re-entry and, once everyone had accepted her back, confessed she had been a mole from day one. "Gran Hermano called me to compete, but I wasn\'t sure. I went in for a week and when I left they offered me to stay as a contestant," she explained, before the kicker: "My nominations were fake." The reality\'s twist ate the reality.',
+        'The numbers explain the rush for the twist: Thursday\'s gala was the edition\'s least-watched, at 13.8% and 770,000 viewers. Telecinco even backed down on the schedule change it had announced for the format, after viewer complaints, and kept it on its usual night. The new nomination list —Corbacho, Roberto, Karmele and Náyades, with Paloma immune— arrives with the edition obliged to climb back.',
+        'Gran Hermano invented the Spanish reality in 2000; twenty-six years on, its VIP version fights in a fragmented grid where scandal travels further than the show. But the house remains television\'s most recognisable set: a door, an eye and a country voting. In this zine we draw it with that eye above the roof: because in GH the house always watches back.',
+      ],
+      quote: '"The house always watches back: 26 years on, GH is still television\'s eye."',
+    },
+  },
+  {
+    slug: 'benidorm-fest-2027-18-candidatos-enero',
+    category: 'tv',
+    motif: 'beni',
+    kanji: '星',
+    date: '2026-12-07',
+    sources: [
+      {
+        title: 'Visit Benidorm — Benidorm Fest 2027: fechas oficiales, artistas confirmados y venta de entradas',
+        url: 'https://www.visitbenidorm.es/ver/10274/-benidorm-fest-2027-fechas-oficiales---artistas-confirmados-y-venta-de-entradas.html',
+      },
+      {
+        title: 'RTVE — Las entradas del Benidorm Fest 2027 saldrán a la venta los días 24, 25 y 26 de noviembre',
+        url: 'https://www.rtve.es/play/noticias/20261118/entradas-del-benidorm-fest-2027-saldran-a-venta-dias-24-25-26-noviembre/17319369.shtml',
+      },
+      {
+        title: 'elEconomista — Benidorm Fest: fechas, precios y cómo comprar las entradas para las tres galas',
+        url: 'https://www.eleconomista.es/informalia/television/noticias/14028775/11/26/benidorm-fest-fechas-precios-y-como-comprar-las-entradas-para-las-tres-galas.html',
+      },
+    ],
+    es: {
+      title: 'Benidorm Fest 2027: 18 candidatos, tres galas y el billete a Eurovisión en juego',
+      deck: 'Del 23 al 30 de enero en el Palau d\'Esports L\'Illa: semifinales el 26 y el 28, final el 30. Vicco, Merche, Bombai, Ladilla Rusa e Isabel Aaiún encabezan una lista que cruza pop, indie y verbena.',
+      body: [
+        'El Benidorm Fest 2027 ya tiene calendario completo: del 23 al 30 de enero en el Palau d\'Esports L\'Illa, con gala inaugural el sábado 23, semifinales el martes 26 y el jueves 28 y gran final el sábado 30. Es la preselección de RTVE para Eurovisión 2027: quien gane esas tres noches representará a España en mayo, y enero se convierte en el mes más eurovisivo del año.',
+        'Los 18 candidatos confirmados mezclan nombres de primera fila y escena: Alba Morena, Andrés Koi, Bombai, Chema Rivas, Dani Dicostas, Fran Tuduri, Gale, Isabel Aaiún, Ladilla Rusa, Merche, Pipiolas, Polo Nández & Sebastián Llosa, Rossa, Sara Abad, Sev\'s, Suzete, Tami Tamako y Vicco. Conviven el pop de estadio (Merche, Bombai, Vicco), la verbena electrónica (Ladilla Rusa) y el indie con raíz (Pipiolas, Isabel Aaiún): un cartel que busca tanto el voto del sofá como el del festival.',
+        'Las entradas se pusieron a la venta los días 24, 25 y 26 de noviembre a las 12:00 por Vivaticket, de forma escalonada por gala: 40 euros las semifinales y 75 la final, más gastos. El detalle que define la edición: cada entrada incluye un CD con las 18 canciones. En plena era del streaming, Benidorm sigue regalando un objeto físico que se puede coleccionar.',
+        'Desde el SloMo de Chanel en 2022, el Benidorm Fest convirtió la preselección eurovisiva en un acontecimiento de prime time de enero, con el país entero discutiendo puestas en escena. La edición de 2027 apuesta por mezclar reconocimiento y escena, y por una sede —el Palau d\'Esports L\'Illa— que ya sabe mover a miles de personas en pleno invierno. En este zine lo dibujamos con palmeras y una estrella: porque Benidorm en enero es lo más parecido a un verano televisado.',
+      ],
+      quote: '«18 canciones, tres galas y un billete a Eurovisión: enero ya tiene escenario.»',
+    },
+    en: {
+      title: 'Benidorm Fest 2027: 18 contenders, three galas and the Eurovision ticket at stake',
+      deck: 'January 23-30 at the Palau d\'Esports L\'Illa: semifinals on the 26th and 28th, final on the 30th. Vicco, Merche, Bombai, Ladilla Rusa and Isabel Aaiún head a list crossing pop, indie and street party.',
+      body: [
+        'Benidorm Fest 2027 now has its full calendar: January 23 to 30 at the Palau d\'Esports L\'Illa, with an opening gala on Saturday the 23rd, semifinals on Tuesday the 26th and Thursday the 28th, and the grand final on Saturday the 30th. It is RTVE\'s preselection for Eurovision 2027: whoever wins those three nights represents Spain in May, and January becomes the most Eurovision month of the year.',
+        'The 18 confirmed contenders mix front-row names and scene: Alba Morena, Andrés Koi, Bombai, Chema Rivas, Dani Dicostas, Fran Tuduri, Gale, Isabel Aaiún, Ladilla Rusa, Merche, Pipiolas, Polo Nández & Sebastián Llosa, Rossa, Sara Abad, Sev\'s, Suzete, Tami Tamako and Vicco. Stadium pop (Merche, Bombai, Vicco), electronic street party (Ladilla Rusa) and rooted indie (Pipiolas, Isabel Aaiún) coexist: a bill courting both the sofa vote and the festival vote.',
+        'Tickets went on sale on November 24, 25 and 26 at 12:00 via Vivaticket, staggered per gala: 40 euros for the semifinals and 75 for the final, plus fees. The detail that defines the edition: every ticket includes a CD with the 18 songs. Deep into the streaming era, Benidorm still hands out a physical object you can collect.',
+        'Since Chanel\'s SloMo in 2022, Benidorm Fest has turned the Eurovision preselection into a January prime-time event, with the whole country arguing about staging. The 2027 edition bets on mixing recognition and scene, and on a venue —the Palau d\'Esports L\'Illa— that already knows how to move thousands of people in midwinter. In this zine we draw it with palms and a star: because Benidorm in January is the closest thing to a televised summer.',
+      ],
+      quote: '"18 songs, three galas and a ticket to Eurovision: January already has its stage."',
     },
   },
   {
@@ -511,6 +641,13 @@ export const CULTURA_AGENDA: AgendaEvent[] = [
     url: 'https://www.eldiario.es/vertele/noticias/movistar-plus-anuncia-fecha-estreno-la-bola-negra-javis-historia-cines_1_13721162.html',
   },
   {
+    name: 'Benidorm Fest 2027 · Galas',
+    kanji: '星',
+    place: 'Benidorm · Palau d’Esports L’Illa',
+    window: { es: '26–30 ENE 2027 · confirmado', en: 'JAN 26–30, 2027 · confirmed' },
+    url: 'https://www.visitbenidorm.es/ver/10274/-benidorm-fest-2027-fechas-oficiales---artistas-confirmados-y-venta-de-entradas.html',
+  },
+  {
     name: 'Fito & Fitipaldis · Inverfest',
     kanji: '狼',
     place: 'Madrid · Teatro Circo Price',
@@ -557,22 +694,26 @@ export const CULTURA_AGENDA: AgendaEvent[] = [
 export const CULTURA_UI = {
   es: {
     nav: 'Cultura',
-    issue: 'Nº 02 · Diciembre 2026',
+    issue: 'Nº 03 · Diciembre 2026',
     price: 'Gratis · open source',
     heroKicker: 'HubPunk presenta',
     heroTitle: 'CULTURA',
     heroJp: 'ブンカ',
-    heroTagline: 'Cine español · Series · Rock · Festivales · Conciertos — la escena de aquí, dibujada en manga.',
+    heroTagline: 'Cine español · Series · TV · Rock · Festivales · Conciertos — la escena de aquí, dibujada en manga.',
     heroBubble: '¡El rock está vivo!',
     heroCta: 'Leer el zine',
     heroCta2: 'La temporada',
-    heroVertical: 'シネマ・ドラマ・ロック',
+    heroVertical: 'シネマ・ドラマ・テレビ',
     ticker: [
       'Goya 2027 · 232 películas',
       'La bola negra · 11 Critics Choice',
       'Matar a un oso · 10 dic Movistar+',
       'Caldas · noir vigués en Disney+',
       'Marusía · la Armada en Telecinco',
+      'El Hormiguero · 16,5% con Márquez',
+      'Broncano · el papel de la agenda',
+      'GH VIP 9 · primera expulsión',
+      'Benidorm Fest · 18 candidatos',
       'Bunbury · gira Nuevas Mutaciones',
       'Arde Bogotá · Disco de Oro',
       'Fito & Fitipaldis · Aullidos Tour',
@@ -591,9 +732,9 @@ export const CULTURA_UI = {
     agendaTitle: 'La temporada',
     agendaNote: 'Fechas confirmadas donde las hay · el resto, ventanas habituales pendientes de anuncio oficial.',
     agendaCta: 'Web oficial',
-    manifestoTitle: 'Por qué un chaval de pelo azul cubre el cine, las series y el rock de aquí',
+    manifestoTitle: 'Por qué un chaval de pelo azul cubre el cine, las series, la tele y el rock de aquí',
     manifesto: [
-      'HubPunk cubre las máquinas. Cultura cubre lo que se rueda y suena aquí: cine español que gana en Cannes y llena salas, series que convierten un caso real o una novela en la cita de la semana, rock que va del club al pabellón, festivales que ordenan el verano y conciertos que se agotan en una mañana. De Lorca a Bunbury, del Valle de Arán a Vigo: la escena es el argumento.',
+      'HubPunk cubre las máquinas. Cultura cubre lo que se rueda, se emite y suena aquí: cine español que gana en Cannes y llena salas, series que convierten un caso real o una novela en la cita de la semana, televisión que pelea cada noche el access y realities que se cuentan en directo, rock que va del club al pabellón, festivales que ordenan el verano y conciertos que se agotan en una mañana. De Lorca a Bunbury, del Valle de Arán a Benidorm: la escena es el argumento.',
       'El manga es el lenguaje: tinta negra, papel crema, tramas de puntos y un chaval de pelo azul que corre de concierto en concierto. Arte barato de reproducir, caro de olvidar. Este zine se dibuja con la misma filosofía que el resto del ecosistema: open source, fuentes citadas y cero respeto por las fronteras entre géneros.',
     ],
     manifestoBubble: '¡ESTO ES CULTURA!',
@@ -610,22 +751,26 @@ export const CULTURA_UI = {
   },
   en: {
     nav: 'Culture',
-    issue: 'No. 02 · December 2026',
+    issue: 'No. 03 · December 2026',
     price: 'Free · open source',
     heroKicker: 'HubPunk presents',
     heroTitle: 'CULTURE',
     heroJp: 'ブンカ',
-    heroTagline: 'Spanish film · Series · Rock · Festivals · Gigs — the scene from here, drawn in manga.',
+    heroTagline: 'Spanish film · Series · TV · Rock · Festivals · Gigs — the scene from here, drawn in manga.',
     heroBubble: 'Rock is alive!',
     heroCta: 'Read the zine',
     heroCta2: 'The season',
-    heroVertical: 'シネマ・ドラマ・ロック',
+    heroVertical: 'シネマ・ドラマ・テレビ',
     ticker: [
       'Goya 2027 · 232 films',
       'La bola negra · 11 Critics Choice',
       'Matar a un oso · Dec 10 Movistar+',
       'Caldas · Vigo noir on Disney+',
       'Marusía · the Navy on Telecinco',
+      'El Hormiguero · 16.5% with Márquez',
+      'Broncano · the agenda paper',
+      'GH VIP 9 · first eviction',
+      'Benidorm Fest · 18 contenders',
       'Bunbury · Nuevas Mutaciones tour',
       'Arde Bogotá · Gold record',
       'Fito & Fitipaldis · Aullidos Tour',
@@ -644,9 +789,9 @@ export const CULTURA_UI = {
     agendaTitle: 'The season',
     agendaNote: 'Confirmed dates where they exist · the rest, usual windows awaiting official announcement.',
     agendaCta: 'Official site',
-    manifestoTitle: 'Why a blue-haired kid covers our film, series and rock',
+    manifestoTitle: 'Why a blue-haired kid covers our film, series, TV and rock',
     manifesto: [
-      'HubPunk covers the machines. Culture covers what shoots and sounds here: Spanish film that wins at Cannes and fills theatres, series that turn a true case or a novel into the week\'s appointment, rock that goes from club to arena, festivals that order the summer and gigs that sell out in a morning. From Lorca to Bunbury, from the Aran Valley to Vigo: the scene is the plot.',
+      'HubPunk covers the machines. Culture covers what shoots, airs and sounds here: Spanish film that wins at Cannes and fills theatres, series that turn a true case or a novel into the week\'s appointment, television that fights for the access slot every night and realities told live, rock that goes from club to arena, festivals that order the summer and gigs that sell out in a morning. From Lorca to Bunbury, from the Aran Valley to Benidorm: the scene is the plot.',
       'Manga is the language: black ink, cream paper, screentone dots and a blue-haired kid running from gig to gig. Art cheap to reproduce, expensive to forget. This zine is drawn with the same philosophy as the rest of the ecosystem: open source, cited sources, and zero respect for the borders between genres.',
     ],
     manifestoBubble: 'THIS IS CULTURE!',
