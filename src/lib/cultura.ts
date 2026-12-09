@@ -36,11 +36,97 @@ export const CULTURA_CATEGORY_META: Record<
 
 export const CULTURA_ARTICLES: CulturaArticle[] = [
   {
+    slug: 'cine-espanol-record-taquilla-2026',
+    category: 'cine',
+    motif: 'taquilla',
+    kanji: '億',
+    date: '2026-12-09',
+    sources: [
+      {
+        title: 'elDiario.es — El éxito de \'La bola negra\' y \'Torrente\' llevan al cine español al mejor dato en taquilla de su historia',
+        url: 'https://www.eldiario.es/cultura/cine/exito-bola-negra-torrente-llevan-cine-espanol-mejor-dato-taquilla-historia_1_13723303.html',
+      },
+      {
+        title: 'Cine con Ñ — 2026 ya es el mejor año en taquilla del cine español al superar los 131 millones de euros',
+        url: 'https://cineconn.es/taquilla-cine-espanol-2026-mejor-ano-historia-2014/',
+      },
+      {
+        title: 'La Vanguardia — El cine español logra una cifra histórica en taquilla gracias al éxito de \'La bola negra\' y \'Torrente presidente\'',
+        url: 'https://www.lavanguardia.com/cultura/20261209/11703932/cine-espanol-logra-cifra-historica-taquilla-gracias-exito-bola-negra-torrente-presidente.html',
+      },
+    ],
+    es: {
+      title: 'El cine español firma su mejor año de taquilla: 131 millones y un récord que esperaba desde 2014',
+      deck: 'La bola negra (41 millones) y Torrente, presidente (28) empujan una cosecha histórica: el ICAA contabilizaba 131,3 millones y 19,3 millones de espectadores antes de que el puente de diciembre batiera el techo de 2014.',
+      body: [
+        'El cine español ya tiene el mejor año de taquilla de su historia. El ICAA contabilizaba, al 29 de noviembre, 131.364.329 euros y 19.327.647 espectadores: con el fin de semana y el puente de la Constitución, la cosecha de 2026 ha superado los 131.794.104 euros de 2014 y apunta a rebasar también los 22,4 millones de entradas de aquel ejercicio. Quedan cuatro semanas de diciembre y el techo de una década ya está roto.',
+        'Los dos motores tienen nombre. La bola negra, de Javier Calvo y Javier Ambrossi, acumula cerca de 41 millones de euros y más de seis millones de espectadores desde su estreno el 25 de noviembre, y seguirá en cartel hasta final de año antes de pasar a las plataformas. Torrente, presidente suma 28 millones y 3,7 millones de entradas. Entre las dos rozan los 70 millones: sin ellas, el resto del cine español sumaría unos 60, una cifra parecida a la de 2025. El Top 5 lo completan Tadeo Jones y la lámpara maravillosa (8 millones y 1,2 de espectadores), Aída y vuelta (5 y 734.000) y El ser querido (4,5 y 686.000).',
+        'El récord tiene otra lectura: La bola negra ha superado en recaudación dentro de España a dos fenómenos globales como la nueva entrega de Spiderman y La Odisea, de Christopher Nolan, y se convirtió en el primer número uno español en taquilla de la década. El analista cinematográfico Pau Brunet avanzó los datos del fin de semana, y el ICAA confirmó el marco: cinco años por debajo de los 100 millones y una recuperación que parecía estancada en los 80. El 18 de diciembre llegan Los Vengadores y Dune 3; el margen debería aguantar.',
+        'La industria celebra, pero el dibujo es de dos películas-evento sosteniendo el año. El propio Cine con Ñ advierte de la dependencia de los taquillazos y de una comedia local que sigue mandando cuando no hay fenómeno. La temporada de premios —nominaciones Goya el 15 de diciembre, gala el 6 de febrero— puede estirar la vida en salas de La bola negra y El ser querido. En este zine lo dibujamos como una taquilla con flecha ascendente y monedas: porque un récord también es una cola de gente.',
+      ],
+      quote: '«131,3 millones de euros y 19,3 millones de entradas: el cine español vuelve a llenar la taquilla.»',
+    },
+    en: {
+      title: 'Spanish cinema posts its best box-office year: €131m and a record it had waited for since 2014',
+      deck: 'La bola negra (€41m) and Torrente, presidente (€28m) drive a historic crop: the ICAA had logged €131.3m and 19.3 million admissions before the December holiday weekend broke 2014\'s ceiling.',
+      body: [
+        'Spanish cinema now has the best box-office year in its history. The ICAA\'s figures to November 29 stood at €131,364,329 and 19,327,647 admissions: with the weekend and the Constitution Day break added, the 2026 crop has passed 2014\'s €131,794,104 and is on course to top that year\'s 22.4 million tickets too. Four weeks of December remain and a decade-old ceiling is already broken.',
+        'The two engines have names. La bola negra, by Javier Calvo and Javier Ambrossi, has taken close to €41 million and more than six million admissions since its November 25 release, and will stay in theatres until the end of the year before moving to streaming. Torrente, presidente adds €28 million and 3.7 million tickets. Together they approach €70 million: without them, the rest of Spanish cinema would total around €60 million, similar to 2025. The top five is completed by Tadeo Jones y la lámpara maravillosa (€8m and 1.2m admissions), Aída y vuelta (€5m and 734,000) and El ser querido (€4.5m and 686,000).',
+        'The record has another reading: La bola negra has out-grossed in Spain two global phenomena, the new Spider-Man instalment and Christopher Nolan\'s The Odyssey, and became the decade\'s first Spanish number one at the box office. Analyst Pau Brunet advanced the weekend figures, and the ICAA confirmed the frame: five years below €100 million and a recovery that seemed stuck around €80 million. On December 18 arrive The Avengers and Dune 3; the margin should hold.',
+        'The industry celebrates, but the picture is two event films carrying the year. Cine con Ñ itself warns about dependence on blockbusters and a local comedy that still rules when there is no phenomenon. Awards season —Goya nominations on December 15, the gala on February 6— may stretch the theatrical life of La bola negra and El ser querido. In this zine we draw it as a box office with a rising arrow and coins: because a record is also a queue.',
+      ],
+      quote: '"€131.3 million and 19.3 million tickets: Spanish cinema is filling the box office again."',
+    },
+  },
+  {
+    slug: 'canela-party-2027-20-aniversario',
+    category: 'festivales',
+    motif: 'canela',
+    kanji: '祝',
+    date: '2026-12-09',
+    sources: [
+      {
+        title: 'Rock and Roll Army — Canela Party 2027 anuncia segunda tanda de confirmaciones',
+        url: 'https://www.rockandrollarmy.com/magazine/2026/12/09/canela-party-2027-anuncia-segunda-tanda-de-confirmaciones/',
+      },
+      {
+        title: 'La Opinión de Málaga — El Canela 2027 sigue afinando su cartel con nuevos nombres',
+        url: 'https://www.laopiniondemalaga.es/cultura-espectaculos/2026/12/09/canela-2027-sigue-afinando-cartel-137311208.html',
+      },
+      {
+        title: 'Crazy Minds — Canela Party 2027: cartel, entradas y fechas',
+        url: 'https://crazyminds.es/festivales/canela-party/',
+      },
+    ],
+    es: {
+      title: 'Canela Party 2027: 20 años, dos escenarios y una segunda tanda que mira a The Rapture',
+      deck: 'Del 26 al 28 de agosto en el Recinto Ferial de Torremolinos: Alcalá Norte, Gurriers, Mujeres, Los Punsetes, The Rapture, Slow Pulp y Triángulo de Amor Bizarro se suman a un cartel que ya tenía a Rodrigo Cuevas y Maria Arnal.',
+      body: [
+        'Canela Party anunció este miércoles 9 de diciembre la segunda tanda de nombres para su edición de 2027, la del vigésimo aniversario. El festival volverá al Recinto Ferial de Torremolinos del jueves 26 al sábado 28 de agosto, tres jornadas con dos escenarios —Fistro y Jarl— y una regla que ya es marca de la casa: cero solapes entre conciertos. La edición de 2026 reunió a 16.500 personas; la de 2027 quiere celebrar dos décadas con la misma mezcla de cercanía y cartel imposible.',
+        'A la primera ronda —Agriculture, DITZ, Maria Arnal, Nothing, paco te quiero, Perfecto Miserable, Rodrigo Cuevas, Ratboys y Rolling Blackouts C.F.— se suman ahora Alcalá Norte, Citizen (EE UU), Gurriers (Irlanda), Hofe, Mujeres, Los Punsetes, The Rapture (EE UU), Slow Pulp (EE UU) y Triángulo de Amor Bizarro. El anuncio incluye además los primeros conciertos en España de Mrs. Magician (EE UU), Swapmeet (Australia) y Tigers Jaw (EE UU): guitarras, ruido y melodía en la misma playa.',
+        'El formato es la tesis: dos escenarios sin solapes, tres días y una fiesta de disfraces para cerrar el sábado. Los abonos ya están a la venta y los packs de descuento dejan el pase en 99 euros si se compran dos, o 95 si son cuatro. SON Estrella Galicia vuelve a presentar una edición que se piensa como quedada más que como macroevento: allí caben el post-punk de Gurriers y la verbena de Rodrigo Cuevas sin que ninguno tenga que esperar turno.',
+        'En un verano cada vez más dominado por festivales de carteles gigantes y recintos intercambiables, Canela defiende lo contrario: capacidad contenida, programación de autor y Torremolinos como casa. Veinte años después, el festival que empezó como una fiesta de amigos sigue afinando su cartel con nombres que no salen en todos los titulares pero llenan todas las conversaciones. En este zine lo dibujamos con una piña, confeti y dos torres de escenario: porque cumplir 20 años también es montar una fiesta.',
+      ],
+      quote: '«Dos escenarios, cero solapes y 16.500 personas: Canela Party cumple 20 años a su manera.»',
+    },
+    en: {
+      title: 'Canela Party 2027: 20 years, two stages and a second wave eyeing The Rapture',
+      deck: 'August 26-28 at Torremolinos\' Recinto Ferial: Alcalá Norte, Gurriers, Mujeres, Los Punsetes, The Rapture, Slow Pulp and Triángulo de Amor Bizarro join a bill that already had Rodrigo Cuevas and Maria Arnal.',
+      body: [
+        'Canela Party announced on Wednesday, December 9 its second wave of names for 2027, the twentieth-anniversary edition. The festival returns to Torremolinos\' Recinto Ferial from Thursday, August 26 to Saturday, August 28: three days, two stages —Fistro and Jarl— and a rule that is now house style: no overlaps between concerts. The 2026 edition drew 16,500 people; the 2027 one wants to celebrate two decades with the same mix of closeness and impossible lineup.',
+        'To the first round —Agriculture, DITZ, Maria Arnal, Nothing, paco te quiero, Perfecto Miserable, Rodrigo Cuevas, Ratboys and Rolling Blackouts C.F.— now add Alcalá Norte, Citizen (USA), Gurriers (Ireland), Hofe, Mujeres, Los Punsetes, The Rapture (USA), Slow Pulp (USA) and Triángulo de Amor Bizarro. The announcement also includes the first Spanish shows by Mrs. Magician (USA), Swapmeet (Australia) and Tigers Jaw (USA): guitars, noise and melody on the same beach.',
+        'The format is the thesis: two stages without overlaps, three days and a costume party to close Saturday. Passes are already on sale and discount packs bring the pass to €99 when buying two, or €95 for four. SON Estrella Galicia again presents an edition conceived as a gathering rather than a mega-event: Gurriers\' post-punk and Rodrigo Cuevas\' street party both fit without anyone waiting their turn.',
+        'In a summer increasingly dominated by giant lineups and interchangeable sites, Canela defends the opposite: contained capacity, auteur programming and Torremolinos as home. Twenty years on, the festival that began as a friends\' party keeps refining a bill with names that don\'t make every headline but fill every conversation. In this zine we draw it with a pineapple, confetti and two stage towers: because turning 20 also means throwing a party.',
+      ],
+      quote: '"Two stages, zero overlaps and 16,500 people: Canela Party turns 20 its own way."',
+    },
+  },
+  {
     slug: 'goya-2027-232-peliculas-pamplona',
     category: 'cine',
     motif: 'goya',
     kanji: '賞',
-    date: '2026-12-06',
+    date: '2026-12-09',
     sources: [
       {
         title: 'Academia de Cine — 232 largometrajes españoles aspiran a los Goya 2027',
@@ -49,6 +135,14 @@ export const CULTURA_ARTICLES: CulturaArticle[] = [
       {
         title: 'Box Office ES — Los nominados se anunciarán el 15 de diciembre',
         url: 'https://box-office.es/news/los-nominados-a-los-premios-goya-2027-se-anunciaran-el-proximo-15-de-diciembre/',
+      },
+      {
+        title: 'Academia de Cine — Carmen Machi presentará los Premios Goya 2027',
+        url: 'https://www.academiadecine.com/2026/12/09/carmen-machi-presentara-los-premios-goya-2027/',
+      },
+      {
+        title: 'ABC — Carmen Machi presentará la Gala de los Premios Goya 2027 con guión de Félix Sabroso',
+        url: 'https://www.abc.es/cultura/carmen-machi-presentara-gala-premios-goya-2027-20261209121839-nt.html',
       },
       {
         title: 'Premios Goya — 41 edición',
@@ -62,7 +156,7 @@ export const CULTURA_ARTICLES: CulturaArticle[] = [
         'La Academia de Cine ha confirmado que 232 largometrajes españoles aspiran a los Goya 2027: 139 de ficción, 85 documentales y 8 de animación. Son catorce más que el año pasado, y entre ellos hay 75 óperas primas: casi un tercio de la carrera lo firman cineastas que van a por su primer cabezón.',
         'El desglose completo da la medida del año: 145 guiones originales y 44 adaptados, 19 películas europeas y 19 iberoamericanas compitiendo en sus categorías, y 45 cortometrajes repartidos a partes iguales entre ficción, documental y animación. En la lista larga conviven los nombres esperados —La bola negra, Amarga Navidad, Karateka— con debuts que nadie tenía apuntados.',
         'Las nominaciones se anunciarán el martes 15 de diciembre a las 11:00, leídas por Irene Escolar y Ricardo Gómez y retransmitidas en directo por el canal de YouTube de los Goya. Es la primera gran cita del calendario: a partir de esa mañana, cada tertulia de cine del país tendrá la misma lista en la mano.',
-        'La gala de la 41ª edición será el sábado 6 de febrero de 2027 en el Navarra Arena de Pamplona, que repite como casa de los Goya. Con Bardem, Carmen Maura, Almodóvar y Sorogoyen sonando en todas las quinielas, diciembre y enero van a ser un serial en sí mismos: nominaciones, Feroz, campaña y alfombra roja.',
+        'La gala ya tiene presentadora con nombre propio: Carmen Machi conducirá la 41ª edición el sábado 6 de febrero de 2027 en el Navarra Arena de Pamplona, con guion de Félix Sabroso y dirección de Ángel Custodio y Tinet Rubira. La actriz vuelve al escenario de los Goya dieciocho años después de presentarlos en 2009 y llega con un mensaje de celebración: «Estamos viviendo un año de cine español esplendoroso». Con Bardem, Carmen Maura, Almodóvar y Sorogoyen sonando en todas las quinielas, diciembre y enero van a ser un serial en sí mismos: nominaciones, Feroz, campaña y alfombra roja.',
       ],
       quote: '«75 óperas primas en la carrera: el cine español no está en transición, está en eclosión.»',
     },
@@ -73,7 +167,7 @@ export const CULTURA_ARTICLES: CulturaArticle[] = [
         'Spain\'s Film Academy has confirmed 232 Spanish features in the race for the 2027 Goya Awards: 139 fiction films, 85 documentaries and 8 animated works. That is fourteen more than last year, and 75 of them are first features: nearly a third of the field is chasing a first-ever bust of Goya.',
         'The full breakdown measures the year: 145 original screenplays and 44 adapted, 19 European and 19 Ibero-American films competing in their categories, and 45 shorts split evenly between fiction, documentary and animation. The longlist mixes the expected names —La bola negra, Amarga Navidad, Karateka— with debuts nobody had pencilled in.',
         'Nominations will be announced on Tuesday, December 15 at 11:00, read by Irene Escolar and Ricardo Gómez and streamed live on the Goya YouTube channel. It is the season\'s first big date: from that morning on, every film conversation in the country will hold the same list.',
-        'The 41st gala takes place on Saturday, February 6, 2027 at Navarra Arena in Pamplona, again the home of the Goyas. With Bardem, Carmen Maura, Almodóvar and Sorogoyen in every prediction pool, December and January will be a serial in themselves: nominations, Feroz awards, campaign trail and red carpet.',
+        'The gala now has a host with a name: Carmen Machi will emcee the 41st edition on Saturday, February 6, 2027 at Navarra Arena in Pamplona, with a script by Félix Sabroso and direction by Ángel Custodio and Tinet Rubira. The actress returns to the Goya stage eighteen years after hosting in 2009, carrying a message of celebration: "We are living a splendid year for Spanish cinema." With Bardem, Carmen Maura, Almodóvar and Sorogoyen in every prediction pool, December and January will be a serial in themselves: nominations, Feroz awards, campaign trail and red carpet.',
       ],
       quote: '"75 first features in the race: Spanish cinema isn\'t in transition — it\'s in bloom."',
     },
@@ -689,12 +783,19 @@ export const CULTURA_AGENDA: AgendaEvent[] = [
     window: { es: '30 JUN–3 JUL 2027 · confirmado', en: 'JUN 30–JUL 3, 2027 · confirmed' },
     url: 'https://www.resurrectionfest.es/',
   },
+  {
+    name: 'Canela Party 2027 · 20 aniversario',
+    kanji: '祝',
+    place: 'Torremolinos · Recinto Ferial',
+    window: { es: '26–28 AGO 2027 · confirmado', en: 'AUG 26–28, 2027 · confirmed' },
+    url: 'https://www.rockandrollarmy.com/magazine/2026/12/09/canela-party-2027-anuncia-segunda-tanda-de-confirmaciones/',
+  },
 ];
 
 export const CULTURA_UI = {
   es: {
     nav: 'Cultura',
-    issue: 'Nº 03 · Diciembre 2026',
+    issue: 'Nº 04 · Diciembre 2026',
     price: 'Gratis · open source',
     heroKicker: 'HubPunk presenta',
     heroTitle: 'CULTURA',
@@ -705,7 +806,9 @@ export const CULTURA_UI = {
     heroCta2: 'La temporada',
     heroVertical: 'シネマ・ドラマ・テレビ',
     ticker: [
-      'Goya 2027 · 232 películas',
+      'Cine español · récord de taquilla',
+      'Canela Party · 20 aniversario',
+      'Goya 2027 · Carmen Machi presentará',
       'La bola negra · 11 Critics Choice',
       'Matar a un oso · 10 dic Movistar+',
       'Caldas · noir vigués en Disney+',
@@ -751,7 +854,7 @@ export const CULTURA_UI = {
   },
   en: {
     nav: 'Culture',
-    issue: 'No. 03 · December 2026',
+    issue: 'No. 04 · December 2026',
     price: 'Free · open source',
     heroKicker: 'HubPunk presents',
     heroTitle: 'CULTURE',
@@ -762,7 +865,9 @@ export const CULTURA_UI = {
     heroCta2: 'The season',
     heroVertical: 'シネマ・ドラマ・テレビ',
     ticker: [
-      'Goya 2027 · 232 films',
+      'Spanish cinema · box-office record',
+      'Canela Party · 20th anniversary',
+      'Goya 2027 · Carmen Machi to host',
       'La bola negra · 11 Critics Choice',
       'Matar a un oso · Dec 10 Movistar+',
       'Caldas · Vigo noir on Disney+',
