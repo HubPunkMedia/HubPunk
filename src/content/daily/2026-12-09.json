@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-09",
+  "quote": {
+    "es": "La ciencia y la vida cotidiana no pueden ni deben separarse.",
+    "en": "Science and everyday life cannot and should not be separated.",
+    "author": "Rosalind Franklin",
+    "source": "https://en.wikiquote.org/wiki/Rosalind_Franklin"
+  },
+  "events": [
+    {
+      "year": 1868,
+      "es": "El ingeniero John Peake Knight instala en Londres, junto al Palacio de Westminster, la primera señal de tráfico del mundo. Era un poste con brazos de semáforo ferroviario y luces de gas rojas y verdes para regular el tráfico de carruajes.",
+      "en": "Engineer John Peake Knight installs the world's first traffic signal in London, outside the Palace of Westminster. It was a post with railway-style semaphore arms and red and green gas lamps to regulate horse-drawn traffic.",
+      "source": "https://www.britannica.com/today-in-history/December-9-The-First-Streetlight-Stops-Traffic"
+    },
+    {
+      "year": 1968,
+      "es": "Douglas Engelbart presenta en la Fall Joint Computer Conference de San Francisco la «Mother of All Demos», donde muestra en público por primera vez el ratón de ordenador, el hipertexto y una interfaz gráfica con ventanas sobre su sistema NLS.",
+      "en": "Douglas Engelbart gives the \"Mother of All Demos\" at the Fall Joint Computer Conference in San Francisco, publicly showing the computer mouse, hypertext and a windowed graphical interface on his NLS system for the first time.",
+      "source": "https://en.wikipedia.org/wiki/The_Mother_of_All_Demos"
+    },
+    {
+      "year": 1979,
+      "es": "La Comisión Global de la OMS para la Certificación de la Erradicación de la Viruela confirma que la enfermedad ha sido erradicada en todo el mundo. Era la primera vez que se certificaba la extinción de una enfermedad humana.",
+      "en": "The WHO Global Commission for the Certification of Smallpox Eradication confirms that the disease has been eradicated worldwide. It was the first time the extinction of a human disease had been certified.",
+      "source": "https://www.who.int/news/item/13-12-2019-who-commemorates-the-40th-anniversary-of-smallpox-eradication"
+    },
+    {
+      "year": 2006,
+      "es": "El transbordador Discovery despega en la misión STS-116 rumbo a la Estación Espacial Internacional, con el segmento de celosía P5 y equipo para reconfigurar el sistema eléctrico del complejo orbital.",
+      "en": "Space Shuttle Discovery launches on mission STS-116 to the International Space Station, carrying the P5 truss segment and equipment to rewire the orbital complex's power system.",
+      "source": "https://en.wikipedia.org/wiki/STS-116"
+    }
+  ],
+  "comic": {
+    "es": [
+      "/images/comic/2026-12-09-es-1.png",
+      "/images/comic/2026-12-09-es-2.png",
+      "/images/comic/2026-12-09-es-3.png"
+    ],
+    "en": [
+      "/images/comic/2026-12-09-en-1.png",
+      "/images/comic/2026-12-09-en-2.png",
+      "/images/comic/2026-12-09-en-3.png"
+    ],
+    "altEs": "Viñeta de tres paneles en el AIT: El Director, con su taza de café, señala una solicitud de financiación y dice «Pide un grant.», mientras Dr. Punkarra sostiene un informe de revisión y responde «El revisor pide más datos.»; después El Director presenta la cafetera etiquetada AIT con «Así compramos el café.» y Punkarra pregunta «¿Y la ciencia?»; en el último panel El Director levanta su taza proclamando «Ciencia aplicada.» y Punkarra, con el grant en la mano, zanja «El grant era para café.»",
+    "altEn": "Three-panel strip at the AIT: the Director, holding his coffee mug, points at a grant application and says \"Ask for a grant.\" while Dr. Punkarra holds a peer-review report and replies \"Reviewer wants more data.\"; then the Director presents the coffee machine labeled AIT saying \"That funds the coffee.\" and Punkarra asks \"What about science?\"; in the last panel the Director raises his mug proclaiming \"Applied science.\" and Punkarra, grant in hand, answers \"The grant was for coffee.\""
+  }
+}
