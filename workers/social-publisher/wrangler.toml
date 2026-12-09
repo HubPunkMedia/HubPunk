@@ -1,0 +1,11 @@
+name = "hubpunk-social"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+
+kv_namespaces = [{ binding = "SOCIAL_KV", id = "739156b634944c0ca0b3b13bbe35622f" }]
+
+[triggers]
+crons = ["*/30 * * * *"]
+
+[vars]
+FB_PAGE_ID = "1535559576297023"
