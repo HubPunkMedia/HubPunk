@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-10",
+  "quote": {
+    "es": "En los campos de la observación, el azar solo favorece a las mentes preparadas.",
+    "en": "In the fields of observation, chance favors only the prepared mind.",
+    "author": "Louis Pasteur",
+    "source": "https://en.wikiquote.org/wiki/Louis_Pasteur"
+  },
+  "events": [
+    {
+      "year": 1799,
+      "es": "La ley del 19 frimario del año VIII (10 de diciembre de 1799) define el metro y el kilogramo en Francia, consolidando el sistema métrico decimal que acabaría extendiéndose por el mundo.",
+      "en": "The law of 19 Frimaire, Year VIII (10 December 1799) defines the metre and the kilogram in France, consolidating the decimal metric system that would eventually spread around the world.",
+      "source": "https://en.wikipedia.org/wiki/French_units_of_measurement"
+    },
+    {
+      "year": 1815,
+      "es": "Nace en Londres la matemática Ada Lovelace, considerada la primera programadora de la historia por su trabajo sobre la máquina analítica de Charles Babbage y su descripción de un algoritmo para calcular los números de Bernoulli.",
+      "en": "Mathematician Ada Lovelace is born in London. She is regarded as the first computer programmer for her work on Charles Babbage's Analytical Engine and her description of an algorithm to compute Bernoulli numbers.",
+      "source": "https://www.britannica.com/biography/Ada-Lovelace"
+    },
+    {
+      "year": 1901,
+      "es": "En Estocolmo se celebra la primera ceremonia de entrega de los Premios Nobel, en el quinto aniversario de la muerte de Alfred Nobel. El físico Wilhelm Röntgen recibe el Nobel de Física por el descubrimiento de los rayos X.",
+      "en": "The first Nobel Prize award ceremony is held in Stockholm, on the fifth anniversary of Alfred Nobel's death. Physicist Wilhelm Röntgen receives the Nobel Prize in Physics for the discovery of X-rays.",
+      "source": "https://en.wikipedia.org/wiki/1901_Nobel_Prize_in_Physics"
+    },
+    {
+      "year": 1993,
+      "es": "id Software publica la versión shareware de Doom para MS-DOS. Su motor 3D, el modo multijugador deathmatch y los niveles editables la convirtieron en un hito que definió el género de los shooters en primera persona.",
+      "en": "id Software releases the shareware version of Doom for MS-DOS. Its 3D engine, the multiplayer deathmatch mode and editable levels made it a landmark that defined the first-person shooter genre.",
+      "source": "https://en.wikipedia.org/wiki/Doom_(1993_video_game)"
+    }
+  ],
+  "comic": {
+    "es": [
+      "/images/comic/2026-12-10-es-1.png",
+      "/images/comic/2026-12-10-es-2.png",
+      "/images/comic/2026-12-10-es-3.png"
+    ],
+    "en": [
+      "/images/comic/2026-12-10-en-1.png",
+      "/images/comic/2026-12-10-en-2.png",
+      "/images/comic/2026-12-10-en-3.png"
+    ],
+    "altEs": "Viñeta de tres paneles en el AIT: El Director pregunta «¿La demo funciona?» y Dr. Punkarra responde «En mi portátil, sí.»; ante una pantalla con un símbolo de error y un dispositivo que echa chispas, El Director pregunta «¿Y ahora qué?» y Punkarra lo llama «un fallo creativo»; al final El Director propone «Ponlo en el paper.» y Punkarra, con el artículo impreso en la mano, contesta «Ya lo hice.»",
+    "altEn": "Three-panel strip at the AIT: the Director asks \"Does the demo work?\" and Dr. Punkarra replies \"On my laptop, yes.\"; facing a screen showing an error symbol and a device shooting sparks, the Director asks \"What now?\" and Punkarra calls it \"a creative bug\"; finally the Director suggests \"Put it in the paper.\" and Punkarra, holding the printed paper, answers \"Already did.\""
+  }
+}
