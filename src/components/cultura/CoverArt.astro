@@ -490,6 +490,57 @@ const crowd = [62, 94, 126, 158, 190, 222, 254, 286, 318, 350];
     </g>
   )}
 
+  {motif === 'otro' && (
+    <g>
+      <path d="M118 104 L56 186 L246 186 L148 104 Z" fill="#ffb703" opacity="0.18" />
+      <rect x="44" y="182" width="232" height="16" fill="#1c1712" />
+      <path d="M66 198 L58 232 M262 198 L270 232" stroke="#1c1712" stroke-width="6" />
+      <rect x="112" y="26" width="44" height="14" fill="#e8402a" stroke="#1c1712" stroke-width="5" />
+      <path d="M134 40 L134 62" stroke="#1c1712" stroke-width="6" />
+      <path d="M96 62 L172 62 L150 104 L118 104 Z" fill="#e8402a" stroke="#1c1712" stroke-width="5" />
+      <circle cx="134" cy="96" r="6" fill="#ffb703" stroke="#1c1712" stroke-width="2.5" />
+      <g transform="rotate(-3 150 150)">
+        <rect x="92" y="116" width="118" height="66" fill="#fbf5e6" stroke="#1c1712" stroke-width="4" />
+        <path d="M104 132 L198 132 M104 146 L198 146 M104 160 L182 160 M104 174 L170 174" stroke="#1c1712" stroke-width="3" opacity="0.55" />
+        <circle cx="192" cy="170" r="9" fill="#e8402a" stroke="#1c1712" stroke-width="3" />
+      </g>
+      <path d="M300 92 L322 78 L344 92 L338 118 L322 132 L306 118 Z" fill="#ffb703" stroke="#1c1712" stroke-width="5" />
+      <circle cx="322" cy="102" r="9" fill="#2b44ff" stroke="#1c1712" stroke-width="3" />
+      <circle cx="292" cy="182" r="15" fill="none" stroke="#1c1712" stroke-width="6" />
+      <circle cx="330" cy="182" r="15" fill="none" stroke="#1c1712" stroke-width="6" />
+      <path d="M307 182 L315 182" stroke="#1c1712" stroke-width="6" />
+      <path d="M262 44 l4 10 l10 4 l-10 4 l-4 10 l-4 -10 l-10 -4 l10 -4 Z" fill="#ff2e88" stroke="#1c1712" stroke-width="3" />
+      <text x="24" y="46" font-family="'Zen Kaku Gothic New', sans-serif" font-weight="900" font-size="26" fill="#1c1712">告</text>
+    </g>
+  )}
+
+  {motif === 'guitarra' && (
+    <g>
+      <rect x="52" y="150" width="120" height="66" fill="#1c1712" stroke="#1c1712" stroke-width="5" />
+      <rect x="62" y="160" width="100" height="46" fill={`url(#htw-${uid})`} stroke="#fbf5e6" stroke-width="3" />
+      {[0, 1, 2].map((i) => (
+        <circle cx={76 + i * 14} cy={170} r="4" fill="#ffb703" stroke="#1c1712" stroke-width="2" />
+      ))}
+      <path d="M62 198 L162 198" stroke="#fbf5e6" stroke-width="3" opacity="0.6" />
+      <g transform="rotate(-18 250 150)">
+        <ellipse cx="250" cy="150" rx="56" ry="44" fill="#e8402a" stroke="#1c1712" stroke-width="6" />
+        <ellipse cx="250" cy="96" rx="38" ry="30" fill="#e8402a" stroke="#1c1712" stroke-width="6" />
+        <circle cx="250" cy="150" r="16" fill="#1c1712" />
+        <rect x="226" y="126" width="48" height="10" fill="#fbf5e6" stroke="#1c1712" stroke-width="3" />
+        <rect x="228" y="158" width="44" height="9" fill="#fbf5e6" stroke="#1c1712" stroke-width="3" />
+        <rect x="240" y="24" width="20" height="58" fill="#ffb703" stroke="#1c1712" stroke-width="5" />
+        <rect x="234" y="10" width="32" height="18" fill="#1c1712" />
+        {[0, 1, 2].map((i) => (
+          <path d={`M${244 + i * 6} 28 L${244 + i * 6} 168`} stroke="#1c1712" stroke-width="1.5" opacity="0.6" />
+        ))}
+        <path d="M268 120 C286 116 296 128 292 142" fill="none" stroke="#fbf5e6" stroke-width="5" stroke-linecap="round" opacity="0.7" />
+      </g>
+      <path d="M352 24 L322 92 L344 92 L312 156 L366 82 L340 82 L372 24 Z" fill="#2b44ff" stroke="#1c1712" stroke-width="4" />
+      <path d="M300 44 l4 10 l10 4 l-10 4 l-4 10 l-4 -10 l-10 -4 l10 -4 Z" fill="#ff2e88" stroke="#1c1712" stroke-width="3" />
+      <text x="24" y="46" font-family="'Zen Kaku Gothic New', sans-serif" font-weight="900" font-size="26" fill="#1c1712">英</text>
+    </g>
+  )}
+
   <g transform="translate(324,166) scale(0.3)">
     <MangaKid uid={`stamp-${uid}`} />
   </g>

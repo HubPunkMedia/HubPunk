@@ -36,12 +36,106 @@ export const CULTURA_CATEGORY_META: Record<
 
 export const CULTURA_ARTICLES: CulturaArticle[] = [
   {
+    slug: 'en-nombre-de-otro-oriol-paulo-netflix',
+    category: 'cine',
+    motif: 'otro',
+    kanji: '告',
+    date: '2026-12-10',
+    sources: [
+      {
+        title: 'Netflix — Oriol Paulo vuelve a Netflix con En nombre de otro, que se estrena el 11 de diciembre',
+        url: 'https://about.netflix.com/es_es/news/oriol-paulo-returns-to-netflix-with-proxies-premiering-on-11-december',
+      },
+      {
+        title: 'SensaCine — 10 estrenos en Netflix: esta semana, uno de los casos criminales sin resolver más conocidos de la historia de Estados Unidos',
+        url: 'https://www.sensacine.com/noticias/cine/noticia-1000234934/',
+      },
+      {
+        title: 'Noche de Cine — En nombre de otro estrena el tráiler del thriller de Oriol Paulo para Netflix',
+        url: 'https://www.nochedecine.com/2026/12/01/en-nombre-de-otro-estrena-el-trailer-del-thriller-de-oriol-paulo-para-netflix/',
+      },
+    ],
+    es: {
+      title: 'En nombre de otro: Oriol Paulo regresa a Netflix con una confesión de Nochebuena',
+      deck: 'Eduard Fernández, Mario Casas, Blanca Suárez, Nicolás Francella y Alexandra Jiménez protagonizan el nuevo thriller del director de Contratiempo, que llega el 11 de diciembre a Netflix en todo el mundo.',
+      body: [
+        'Netflix estrena el 11 de diciembre En nombre de otro, el nuevo thriller de Oriol Paulo, uno de los cineastas que han redefinido el género en España en la última década. El director de Contratiempo, El inocente y Los renglones torcidos de Dios firma el guion junto a Guillem Clua y vuelve a rodar en Cataluña, esta vez con producción de su propia casa, Juanita Films, fundada con Libertad Ribera.',
+        'El punto de partida cabe en una frase: la mañana de Nochebuena, un hombre entra en una comisaría y confiesa haber matado a dos personas… o tres. La película no se queda en el quién, sino en el porqué: qué busca quien se entrega justo ahora y qué pretende con una confesión que, poco a poco, se enreda con otro caso que parecía cerrado y que desafía toda lógica.',
+        'El reparto es la carta de presentación: Eduard Fernández, Mario Casas, Blanca Suárez, Nicolás Francella y Alexandra Jiménez, con fotografía de Bernat Bosch y música de Fernando Velázquez. Paulo reúne así a dos actores fetiche del thriller español reciente —Fernández y Casas— y a una Suárez que vuelve al género: caras conocidas para un mecanismo de relojería que el director domina como pocos.',
+        'La operación importa más allá del título: Netflix consolida el thriller español de autor como marca global y Paulo demuestra que se puede tener un sello —el giro, la culpa, la trampa— y producir desde casa. Si el cine español ha batido este año su récord de taquilla, las plataformas juegan otra liga: la de estrenar en todo el mundo el mismo viernes. En este zine lo dibujamos con una comisaría, una lámpara y una confesión sobre la mesa: porque aquí el crimen empieza por una frase.',
+      ],
+      quote: '«Una confesión a las puertas de la Nochebuena: el thriller español vuelve a casa por Navidad.»',
+    },
+    en: {
+      title: 'En nombre de otro: Oriol Paulo returns to Netflix with a Christmas Eve confession',
+      deck: 'Eduard Fernández, Mario Casas, Blanca Suárez, Nicolás Francella and Alexandra Jiménez star in the new thriller from the director of Contratiempo, arriving on Netflix worldwide on December 11.',
+      body: [
+        'Netflix premieres En nombre de otro on December 11, the new thriller from Oriol Paulo, one of the filmmakers who have redefined the genre in Spain over the past decade. The director of Contratiempo, The Innocent and Los renglones torcidos de Dios writes the script with Guillem Clua and shoots again in Catalonia, this time through his own company, Juanita Films, founded with Libertad Ribera.',
+        'The starting point fits in one sentence: on Christmas Eve morning, a man walks into a police station and confesses to killing two people… or three. The film does not stop at the who but at the why: what is the man who turns himself in now after, and what does he expect from a confession that, little by little, tangles with another case that seemed closed and defies all logic.',
+        'The cast is the calling card: Eduard Fernández, Mario Casas, Blanca Suárez, Nicolás Francella and Alexandra Jiménez, with cinematography by Bernat Bosch and music by Fernando Velázquez. Paulo brings together two favourite actors of recent Spanish thriller —Fernández and Casas— and a Suárez returning to the genre: familiar faces for a clockwork mechanism the director masters like few others.',
+        'The move matters beyond the title: Netflix consolidates auteur Spanish thriller as a global brand, and Paulo proves you can keep a signature —the twist, the guilt, the trap— while producing from home. If Spanish cinema has broken its box-office record this year, streaming plays another league: releasing worldwide on the same Friday. In this zine we draw it with a police station, a lamp and a confession on the table: because here the crime begins with a sentence.',
+      ],
+      quote: '"A confession on the doorstep of Christmas Eve: Spanish thriller comes home for the holidays."',
+    },
+  },
+  {
+    slug: 'little-barrie-gravity-freeze-madrid',
+    category: 'conciertos',
+    motif: 'guitarra',
+    kanji: '英',
+    date: '2026-12-10',
+    sources: [
+      {
+        title: 'Houston Party — Little Barrie agotan las entradas para el 10 de diciembre en Madrid',
+        url: 'https://houstonpartymusic.com/news/3528/little-barrie-agotan-las-entradas-para-el-10-de-diciembre-en-madrid/',
+      },
+      {
+        title: 'QConciertos — Little Barrie presentan Gravity Freeze en una gira por siete ciudades que cierra el aniversario de Houston Party',
+        url: 'https://qconciertos.es/little-barrie-presentan-gravity-freeze-en-una-gira-por-siete-ciudades-que-cierra-el-aniversario-de-houston-party/',
+      },
+      {
+        title: 'Rockandaluz — Little Barrie presenta «Gravity Freeze» en la Sala X de Sevilla',
+        url: 'https://www.rockandaluz.com/articulo/n.php?subaction=showfull&id=1795776987&ucat=4&',
+      },
+    ],
+    es: {
+      title: 'Little Barrie cierra en Madrid un Gravity Freeze Tour de siete salas y entradas agotadas',
+      deck: 'El trío británico de psych-funk y garage rock actúa esta noche en Canopy (Madrid), sold out y fiesta del 28º aniversario de Houston Party, tras pasar por Zaragoza, Oviedo, León, Barcelona, València y Sevilla.',
+      body: [
+        'Little Barrie cierran esta noche en Madrid su Gravity Freeze Tour, la gira española de siete ciudades con la que presentan su nuevo disco, Gravity Freeze (publicado el 22 de mayo). El concierto, en Canopy, está agotado y hace doblete como fiesta del 28º aniversario de Houston Party, la promotora que ha traído al trío británico: una noche de guitarras que arrancó el 3 de diciembre en Zaragoza y ha pasado por Oviedo, León, Barcelona, València y Sevilla.',
+        'Little Barrie son un power trio —Barrie Cadogan a la voz y la guitarra, Lewis Wharton al bajo y la voz, Malcom Catto a la batería— que mezcla freakbeat, garage, psicodelia, surf y funk sin pedir permiso. Su nombre suena a serie para medio mundo: compusieron el tema principal de Better Call Saul. Pero su historia es más larga que ese riff: debutaron en 2005 con We Are Little Barrie, producido por Edwyn Collins, y llevan una carrera de culto entre Londres y las carreteras.',
+        'El tour español es también una declaración de escala: siete salas, no pabellones. Zaragoza (La Lata de Bombillas), Oviedo (Sala Gong), León (Purple Weekend), Barcelona (Aclam Club), València (16 Toneladas), Sevilla (Sala X) y Madrid (Canopy). En un invierno de macroconciertos, Little Barrie defienden el formato que mejor les sienta: sudor, distancia corta y un repertorio que se toca, no se reproduce. Que dos de esas fechas hayan colgado el cartel de sold out —Barcelona y Madrid— dice algo del público.',
+        'Que una banda con veinte años de carrera y un catálogo de culto cierre su gira en una sala de Madrid, en pleno diciembre, es la otra cara de la industria: la que no sale en las listas de récords pero sostiene la escena. Además del aniversario de Houston Party, la fecha celebra una forma de escuchar: el directo como experiencia irrepetible. En este zine lo dibujamos con una guitarra, un ampli y un rayo: porque el rock no se mide en butacas, se mide en decibelios.',
+      ],
+      quote: '«Siete salas, dos sold out y un aniversario: Little Barrie cierran el año a todo volumen.»',
+    },
+    en: {
+      title: 'Little Barrie close a seven-club Gravity Freeze Tour in Madrid with sold-out rooms',
+      deck: "The British psych-funk and garage-rock trio play Canopy in Madrid tonight, sold out and doubling as Houston Party's 28th-anniversary party, after stops in Zaragoza, Oviedo, León, Barcelona, València and Sevilla.",
+      body: [
+        'Little Barrie close in Madrid tonight their Gravity Freeze Tour, the seven-city Spanish run presenting their new album, Gravity Freeze (released May 22). The show, at Canopy, is sold out and doubles as the 28th-anniversary party of Houston Party, the promoter that brought the British trio over: a guitar night that began on December 3 in Zaragoza and has passed through Oviedo, León, Barcelona, València and Sevilla.',
+        'Little Barrie are a power trio —Barrie Cadogan on vocals and guitar, Lewis Wharton on bass and vocals, Malcom Catto on drums— mixing freakbeat, garage, psychedelia, surf and funk without asking permission. Their name rings a bell for half the world: they composed the main theme for Better Call Saul. But their story is longer than that riff: they debuted in 2005 with We Are Little Barrie, produced by Edwyn Collins, and have built a cult career between London and the road.',
+        'The Spanish tour is also a statement of scale: seven clubs, not arenas. Zaragoza (La Lata de Bombillas), Oviedo (Sala Gong), León (Purple Weekend), Barcelona (Aclam Club), València (16 Toneladas), Sevilla (Sala X) and Madrid (Canopy). In a winter of mega-concerts, Little Barrie defend the format that suits them best: sweat, short distance and a setlist that is played, not reproduced. That two of those dates have hung the sold-out sign —Barcelona and Madrid— says something about the audience.',
+        "That a band with twenty years of career and a cult catalogue closes its tour in a Madrid club, in mid-December, is the other face of the industry: the one that does not make record-book lists but sustains the scene. Alongside Houston Party's anniversary, the date celebrates a way of listening: live music as an unrepeatable experience. In this zine we draw it with a guitar, an amp and a bolt of lightning: because rock is not measured in seats, it is measured in decibels.",
+      ],
+      quote: '"Seven clubs, two sold-outs and an anniversary: Little Barrie close the year at full volume."',
+    },
+  },
+  {
     slug: 'cine-espanol-record-taquilla-2026',
     category: 'cine',
     motif: 'taquilla',
     kanji: '億',
-    date: '2026-12-09',
+    date: '2026-12-10',
     sources: [
+      {
+        title: 'La Voz de Galicia — Récord histórico de recaudación en los cines españoles en 2026 al superar los 133 millones de euros',
+        url: 'https://www.lavozdegalicia.es/noticia/cultura/2026/12/10/record-historico-recaudacion-cines-2026-superar-133-millones-euros/0003_202612G10P32992.htm',
+      },
+      {
+        title: 'EFE — Récord histórico de recaudación en cines en 2026 tras superar los 133 millones de euros',
+        url: 'https://efe.com/cultura/2026-12-09/record-historico-recaudacion-cines-espana-bola-negra/',
+      },
       {
         title: 'elDiario.es — El éxito de \'La bola negra\' y \'Torrente\' llevan al cine español al mejor dato en taquilla de su historia',
         url: 'https://www.eldiario.es/cultura/cine/exito-bola-negra-torrente-llevan-cine-espanol-mejor-dato-taquilla-historia_1_13723303.html',
@@ -56,26 +150,26 @@ export const CULTURA_ARTICLES: CulturaArticle[] = [
       },
     ],
     es: {
-      title: 'El cine español firma su mejor año de taquilla: 131 millones y un récord que esperaba desde 2014',
-      deck: 'La bola negra (41 millones) y Torrente, presidente (28) empujan una cosecha histórica: el ICAA contabilizaba 131,3 millones y 19,3 millones de espectadores antes de que el puente de diciembre batiera el techo de 2014.',
+      title: 'El cine español firma su mejor año de taquilla: 133 millones y un récord que esperaba desde 2014',
+      deck: 'La bola negra (41,5 millones y más de seis millones de entradas) y Torrente, presidente (28 y 3,7) empujan una recaudación histórica: Rentrak sitúa 2026 en 133 millones, por encima de los 131,8 de 2014. Las entradas, 19,5 millones, aún no alcanzan las 22,4 de aquel año.',
       body: [
-        'El cine español ya tiene el mejor año de taquilla de su historia. El ICAA contabilizaba, al 29 de noviembre, 131.364.329 euros y 19.327.647 espectadores: con el fin de semana y el puente de la Constitución, la cosecha de 2026 ha superado los 131.794.104 euros de 2014 y apunta a rebasar también los 22,4 millones de entradas de aquel ejercicio. Quedan cuatro semanas de diciembre y el techo de una década ya está roto.',
+        'El cine español ya tiene el mejor año de taquilla de su historia en euros. Las fuentes de Rentrak Spain confirmaban este 9 de diciembre que la recaudación de 2026 ha superado los 133 millones de euros, por encima de los 131,79 millones de 2014, el techo que parecía inalcanzable desde hacía una década. La otra cara del dato: en espectadores no hay récord. Con 19,5 millones de entradas vendidas, 2026 sigue por debajo de las 22,4 millones de hace doce años, cuando Ocho apellidos vascos sola sumó 9,5 millones. Diciembre aún puede recortar la distancia, pero el hito es de caja, no de butaca.',
         'Los dos motores tienen nombre. La bola negra, de Javier Calvo y Javier Ambrossi, acumula cerca de 41 millones de euros y más de seis millones de espectadores desde su estreno el 25 de noviembre, y seguirá en cartel hasta final de año antes de pasar a las plataformas. Torrente, presidente suma 28 millones y 3,7 millones de entradas. Entre las dos rozan los 70 millones: sin ellas, el resto del cine español sumaría unos 60, una cifra parecida a la de 2025. El Top 5 lo completan Tadeo Jones y la lámpara maravillosa (8 millones y 1,2 de espectadores), Aída y vuelta (5 y 734.000) y El ser querido (4,5 y 686.000).',
-        'El récord tiene otra lectura: La bola negra ha superado en recaudación dentro de España a dos fenómenos globales como la nueva entrega de Spiderman y La Odisea, de Christopher Nolan, y se convirtió en el primer número uno español en taquilla de la década. El analista cinematográfico Pau Brunet avanzó los datos del fin de semana, y el ICAA confirmó el marco: cinco años por debajo de los 100 millones y una recuperación que parecía estancada en los 80. El 18 de diciembre llegan Los Vengadores y Dune 3; el margen debería aguantar.',
+        'El récord tiene otra lectura: La bola negra ha superado en recaudación dentro de España a dos fenómenos globales como Spiderman: Brand New Day (40,1 millones y 4,48 millones de espectadores) y La Odisea, de Christopher Nolan (39,6 y 3 millones), y se ha convertido en la tercera película española más taquillera de la historia, con 41,5 millones: por delante solo quedan Ocho apellidos vascos (56) y Lo imposible (42), a la que probablemente supere en los próximos días. El analista Pau Brunet avanzó los datos del fin de semana y el marco del ICAA sigue siendo el mismo: cinco años por debajo de los 100 millones y una recuperación que parecía estancada en los 80. El 18 de diciembre llegan Los Vengadores y Dune 3; el margen debería aguantar.',
         'La industria celebra, pero el dibujo es de dos películas-evento sosteniendo el año. El propio Cine con Ñ advierte de la dependencia de los taquillazos y de una comedia local que sigue mandando cuando no hay fenómeno. La temporada de premios —nominaciones Goya el 15 de diciembre, gala el 6 de febrero— puede estirar la vida en salas de La bola negra y El ser querido. En este zine lo dibujamos como una taquilla con flecha ascendente y monedas: porque un récord también es una cola de gente.',
       ],
-      quote: '«131,3 millones de euros y 19,3 millones de entradas: el cine español vuelve a llenar la taquilla.»',
+      quote: '«133 millones de euros: el cine español bate su récord de caja, aunque no el de espectadores.»',
     },
     en: {
-      title: 'Spanish cinema posts its best box-office year: €131m and a record it had waited for since 2014',
-      deck: 'La bola negra (€41m) and Torrente, presidente (€28m) drive a historic crop: the ICAA had logged €131.3m and 19.3 million admissions before the December holiday weekend broke 2014\'s ceiling.',
+      title: 'Spanish cinema posts its best box-office year: €133m and a record it had waited for since 2014',
+      deck: 'La bola negra (€41.5m and more than six million admissions) and Torrente, presidente (€28m and 3.7m) drive a historic haul: Rentrak puts 2026 at €133m, above 2014\'s €131.8m. Admissions, at 19.5 million, still lag that year\'s 22.4 million.',
       body: [
-        'Spanish cinema now has the best box-office year in its history. The ICAA\'s figures to November 29 stood at €131,364,329 and 19,327,647 admissions: with the weekend and the Constitution Day break added, the 2026 crop has passed 2014\'s €131,794,104 and is on course to top that year\'s 22.4 million tickets too. Four weeks of December remain and a decade-old ceiling is already broken.',
+        'Spanish cinema now has what is, in euros, the best box-office year in its history. Rentrak Spain sources confirmed on December 9 that 2026 receipts have passed €133 million, above 2014\'s €131.79 million, a ceiling that had seemed out of reach for a decade. The other side of the figure: there is no admissions record. With 19.5 million tickets sold, 2026 remains below the 22.4 million of twelve years ago, when Ocho apellidos vascos alone drew 9.5 million. December can still narrow the gap, but the milestone is one of cash, not seats.',
         'The two engines have names. La bola negra, by Javier Calvo and Javier Ambrossi, has taken close to €41 million and more than six million admissions since its November 25 release, and will stay in theatres until the end of the year before moving to streaming. Torrente, presidente adds €28 million and 3.7 million tickets. Together they approach €70 million: without them, the rest of Spanish cinema would total around €60 million, similar to 2025. The top five is completed by Tadeo Jones y la lámpara maravillosa (€8m and 1.2m admissions), Aída y vuelta (€5m and 734,000) and El ser querido (€4.5m and 686,000).',
-        'The record has another reading: La bola negra has out-grossed in Spain two global phenomena, the new Spider-Man instalment and Christopher Nolan\'s The Odyssey, and became the decade\'s first Spanish number one at the box office. Analyst Pau Brunet advanced the weekend figures, and the ICAA confirmed the frame: five years below €100 million and a recovery that seemed stuck around €80 million. On December 18 arrive The Avengers and Dune 3; the margin should hold.',
+        'The record has another reading: La bola negra has out-grossed in Spain two global phenomena, Spider-Man: Brand New Day (€40.1m and 4.48 million admissions) and Christopher Nolan\'s The Odyssey (€39.6m and 3 million), and is now the third highest-grossing Spanish film ever, at €41.5 million: only Ocho apellidos vascos (€56m) and Lo imposible (€42m) remain ahead, and it will likely pass the latter within days. Analyst Pau Brunet advanced the weekend figures, and the ICAA frame is unchanged: five years below €100 million and a recovery that seemed stuck around €80 million. On December 18 arrive The Avengers and Dune 3; the margin should hold.',
         'The industry celebrates, but the picture is two event films carrying the year. Cine con Ñ itself warns about dependence on blockbusters and a local comedy that still rules when there is no phenomenon. Awards season —Goya nominations on December 15, the gala on February 6— may stretch the theatrical life of La bola negra and El ser querido. In this zine we draw it as a box office with a rising arrow and coins: because a record is also a queue.',
       ],
-      quote: '"€131.3 million and 19.3 million tickets: Spanish cinema is filling the box office again."',
+      quote: '"€133 million: Spanish cinema breaks its box-office record — though not its admissions record."',
     },
   },
   {
@@ -177,8 +271,20 @@ export const CULTURA_ARTICLES: CulturaArticle[] = [
     category: 'series',
     motif: 'oso',
     kanji: '熊',
-    date: '2026-12-05',
+    date: '2026-12-10',
     sources: [
+      {
+        title: 'Movistar Plus+ — Tráiler y cartel de Matar a un oso, que se estrena el 10 de diciembre',
+        url: 'https://www.movistarplus.es/comunicacion/notas-de-prensa/trailer-cartel-matar-a-un-oso-serie-original-movistar-plus-creada-por-jorge-y-alberto-sanchez-cabezudo-se-estrenara-el-10-de-diciembre/',
+      },
+      {
+        title: 'Audiovisual451 — Matar a un oso, estreno 10 de diciembre en Movistar Plus+',
+        url: 'https://www.audiovisual451.com/matar-a-un-oso-estreno-10-de-diciembre-en-movistar-plus/',
+      },
+      {
+        title: 'Fuera de Series — Crítica de Matar a un oso (sin spoilers)',
+        url: 'https://fueradeseries.com/critica-de-matar-a-un-oso-sin-spoilers-movistar-plus/',
+      },
       {
         title: 'elDiario.es Vertele — Las 10 grandes series de diciembre: calendario de estrenos',
         url: 'https://www.eldiario.es/vertele/noticias/10-grandes-series-diciembre-calendario-estrenos-nuevo-harry-potter-final-emily-in-paris_1_13697774.html',
@@ -186,9 +292,9 @@ export const CULTURA_ARTICLES: CulturaArticle[] = [
     ],
     es: {
       title: 'Matar a un oso: el caso Cachou convierte el Valle de Arán en el thriller del 10 de diciembre',
-      deck: 'Movistar Plus+ estrena la serie de los hermanos Sánchez-Cabezudo con Eduard Fernández: seis episodios, seis puntos de vista sobre la muerte de un oso que se investigó como un homicidio.',
+      deck: 'Movistar Plus+ estrena hoy la serie de los hermanos Sánchez-Cabezudo con Eduard Fernández: seis episodios ya disponibles, seis puntos de vista sobre la muerte de un oso que se investigó como un homicidio.',
       body: [
-        'El 10 de diciembre Movistar Plus+ estrena Matar a un oso, la nueva serie de Jorge y Alberto Sánchez-Cabezudo, los creadores de Nos vemos en otra vida. Parte de un caso real que parecía imposible de ficcionalizar: la muerte del oso Cachou en el Valle de Arán durante el confinamiento de la pandemia, investigada por la justicia como si se tratara de un asesinato.',
+        'Movistar Plus+ estrena hoy, 10 de diciembre, Matar a un oso, la nueva serie de Jorge y Alberto Sánchez-Cabezudo, los creadores de Nos vemos en otra vida. Los seis episodios llegan completos a la plataforma y parten de un caso real que parecía imposible de ficcionalizar: la muerte del oso Cachou en el Valle de Arán durante el confinamiento, investigada por la justicia como si se tratara de un asesinato. La crítica la recibe como un thriller rural que mide el choque entre la modernidad y el mundo de siempre.',
         'La estructura es la firma de la casa: seis episodios y cada uno contado desde una perspectiva distinta —la jueza, el jefe policial, el político y ganadero sospechoso, los agentes rurales, la técnica de medio ambiente—. Nadie tiene la historia completa; el espectador la monta como un puzle donde cada pieza esconde algo.',
         'Eduard Fernández encabeza un reparto con Nora Navas, en otra incursión del actor en el thriller de autor después de una década de papeles que ya son historia del cine español. Los Cabezudo vuelven al formato que mejor dominan: el crimen real contado sin morbo, con el paisaje —aquí, un Pirineo nevado y cerrado sobre sí mismo— como un personaje más.',
         'Que la muerte de un animal protegido llegara a instruirse como homicidio dice mucho del caso y de la serie: el oso no es la excusa, es el espejo. Ganaderos, conservacionistas, política local y Guardia Civil compartían un valle pequeño donde todos se conocían. Diciembre estrena muchas series; pocas tienen un sumario real detrás.',
@@ -197,9 +303,9 @@ export const CULTURA_ARTICLES: CulturaArticle[] = [
     },
     en: {
       title: 'Matar a un oso: the Cachou case turns the Aran Valley into December 10\'s thriller',
-      deck: 'Movistar Plus+ premieres the Sánchez-Cabezudo brothers\' series with Eduard Fernández: six episodes, six points of view on a bear\'s death investigated like a homicide.',
+      deck: 'Movistar Plus+ premieres today the Sánchez-Cabezudo brothers\' series with Eduard Fernández: six episodes available now, six points of view on a bear\'s death investigated like a homicide.',
       body: [
-        'On December 10, Movistar Plus+ premieres Matar a un oso (To Kill a Bear), the new series from Jorge and Alberto Sánchez-Cabezudo, the creators of Nos vemos en otra vida. It starts from a true case that seemed impossible to fictionalize: the death of the bear Cachou in the Aran Valley during the pandemic lockdown, investigated by the courts as if it were a murder.',
+        'Movistar Plus+ premieres today, December 10, Matar a un oso (To Kill a Bear), the new series from Jorge and Alberto Sánchez-Cabezudo, the creators of Nos vemos en otra vida. All six episodes arrive at once on the platform, starting from a true case that seemed impossible to fictionalize: the death of the bear Cachou in the Aran Valley during lockdown, investigated by the courts as if it were a murder. Reviewers greet it as a rural thriller measuring the clash between modernity and the old world.',
         'The structure is the house signature: six episodes, each told from a different perspective —the judge, the police chief, the politician-rancher suspect, the rural agents, the environmental technician. Nobody holds the whole story; the viewer assembles it like a puzzle where every piece hides something.',
         'Eduard Fernández heads a cast that includes Nora Navas, another turn into auteur thriller for an actor whose last decade of roles is already Spanish film history. The Cabezudos return to the format they master best: real crime told without morbidness, with the landscape —here, a snowed-in Pyrenees closed in on itself— as one more character.',
         'That the death of a protected animal was ever prosecuted like a homicide says a lot about the case and the series: the bear is not the excuse, it is the mirror. Ranchers, conservationists, local politics and the Guardia Civil shared one small valley where everyone knew everyone. December premieres many series; few have a real case file behind them.',
@@ -721,6 +827,13 @@ export interface AgendaEvent {
 
 export const CULTURA_AGENDA: AgendaEvent[] = [
   {
+    name: 'En nombre de otro · Netflix',
+    kanji: '告',
+    place: 'España y global · Juanita Films',
+    window: { es: '11 DIC 2026 · estreno', en: 'DEC 11, 2026 · premiere' },
+    url: 'https://about.netflix.com/es_es/news/oriol-paulo-returns-to-netflix-with-proxies-premiering-on-11-december',
+  },
+  {
     name: 'Goya 2027 · Anuncio de nominados',
     kanji: '賞',
     place: 'YouTube Goya · Escolar + Gómez',
@@ -777,6 +890,13 @@ export const CULTURA_AGENDA: AgendaEvent[] = [
     url: 'https://www.primaverasound.com/',
   },
   {
+    name: 'La Cura Fest Madrid',
+    kanji: '癒',
+    place: 'Rivas-Vaciamadrid · Auditorio Miguel Ríos',
+    window: { es: '12 JUN 2027 · confirmado', en: 'JUN 12, 2027 · confirmed' },
+    url: 'https://www.ticketmaster.es/artist/la-cura-fest-entradas/1414064',
+  },
+  {
     name: 'Resurrection Fest 2027',
     kanji: '蘇',
     place: 'Viveiro · A Mariña lucense',
@@ -795,7 +915,7 @@ export const CULTURA_AGENDA: AgendaEvent[] = [
 export const CULTURA_UI = {
   es: {
     nav: 'Cultura',
-    issue: 'Nº 04 · Diciembre 2026',
+    issue: 'Nº 05 · Diciembre 2026',
     price: 'Gratis · open source',
     heroKicker: 'HubPunk presenta',
     heroTitle: 'CULTURA',
@@ -806,11 +926,13 @@ export const CULTURA_UI = {
     heroCta2: 'La temporada',
     heroVertical: 'シネマ・ドラマ・テレビ',
     ticker: [
-      'Cine español · récord de taquilla',
+      'Cine español · récord: 133 M€',
+      'En nombre de otro · 11 dic Netflix',
       'Canela Party · 20 aniversario',
       'Goya 2027 · Carmen Machi presentará',
       'La bola negra · 11 Critics Choice',
-      'Matar a un oso · 10 dic Movistar+',
+      'Matar a un oso · ya disponible',
+      'Little Barrie · Madrid sold out',
       'Caldas · noir vigués en Disney+',
       'Marusía · la Armada en Telecinco',
       'El Hormiguero · 16,5% con Márquez',
@@ -854,7 +976,7 @@ export const CULTURA_UI = {
   },
   en: {
     nav: 'Culture',
-    issue: 'No. 04 · December 2026',
+    issue: 'No. 05 · December 2026',
     price: 'Free · open source',
     heroKicker: 'HubPunk presents',
     heroTitle: 'CULTURE',
@@ -865,11 +987,13 @@ export const CULTURA_UI = {
     heroCta2: 'The season',
     heroVertical: 'シネマ・ドラマ・テレビ',
     ticker: [
-      'Spanish cinema · box-office record',
+      'Spanish cinema · record: €133m',
+      'En nombre de otro · Dec 11 Netflix',
       'Canela Party · 20th anniversary',
       'Goya 2027 · Carmen Machi to host',
       'La bola negra · 11 Critics Choice',
-      'Matar a un oso · Dec 10 Movistar+',
+      'Matar a un oso · streaming now',
+      'Little Barrie · Madrid sold out',
       'Caldas · Vigo noir on Disney+',
       'Marusía · the Navy on Telecinco',
       'El Hormiguero · 16.5% with Márquez',
