@@ -36,15 +36,101 @@ export const CULTURA_CATEGORY_META: Record<
 
 export const CULTURA_ARTICLES: CulturaArticle[] = [
   {
+    slug: 'caballero-siete-reinos-t2-febrero-2027',
+    category: 'series',
+    motif: 'espada',
+    kanji: '剣',
+    date: '2026-12-11',
+    sources: [
+      {
+        title: 'HBO Max — La segunda temporada de El caballero de los Siete Reinos se estrena el 22 de febrero',
+        url: 'https://press-spain.max.com/post/la-segunda-temporada-de-la-serie-dramatica-original-de-hbo-el-ca',
+      },
+      {
+        title: 'AltaFidelidad — HBO Max lanza el primer avance de la segunda temporada de El caballero de los Siete Reinos',
+        url: 'https://www.altafidelidad.org/hbo-max-lanza-el-primer-avance-de-la-segunda-temporada-de-el-caballero-de-los-siete-reinos/',
+      },
+    ],
+    es: {
+      title: 'El caballero de los Siete Reinos vuelve el 22 de febrero: Dunk y Egg, camino del Dominio',
+      deck: 'HBO Max estrena la segunda temporada el lunes 22 de febrero de 2027, seis episodios basados en La espada leal, con Lucy Boynton como la Viuda Roja y Peter Mullan en el reparto.',
+      body: [
+        'HBO Max ya tiene fecha para su próximo regreso a Poniente: la segunda temporada de El caballero de los Siete Reinos se estrena el lunes 22 de febrero de 2027 en España (21 de febrero en Estados Unidos), con seis episodios que llegarán uno por semana hasta el final de temporada del 29 de marzo. Lo confirmó HBO en un comunicado del 10 de diciembre, el mismo día en que publicó el primer tráiler, después de que un avance se filtrara en internet.',
+        'La nueva entrega adapta La espada leal, la segunda novela corta de Dunk y Egg de George R. R. Martin, y arranca año y medio después del final de la primera temporada, con Ser Duncan el Alto y su escudero Egg camino del Dominio. Allí, una tierra castigada por la sequía, la trama se enreda con la sombra de la rebelión Blackfyre y con un conflicto mucho más local que los grandes torneos del primer curso.',
+        'El reparto vuelve a estar encabezado por Peter Claffey como Ser Duncan «Dunk» el Alto y Dexter Sol Ansell como Egg. Se suman Lucy Boynton como Lady Rohanne Webber, la Viuda Roja y nuevo interés amoroso de Dunk, Babou Ceesay como Ser Bennis y Peter Mullan como Ser Eustace Osgrey. George R. R. Martin figura como creador y productor ejecutivo, con Ira Parker como cocreador, showrunner y productor ejecutivo, y Ryan Condal y Vince Gerardis entre los productores.',
+        'Que HBO mueva ficha con Dunk y Egg mientras prepara el desembarco de su serie de Harry Potter el 25 de diciembre dice mucho de su estrategia: dos franquicias de casa, un calendario de invierno y la misma promesa de fidelidad al material original. El tráiler enseña menos dragones y más barro, campesinos y espadas: el juego de tronos a ras de suelo. En este zine lo dibujamos con una espada, un escudo y un huevo: porque las grandes sagas también se cuentan en los caminos.',
+      ],
+      quote: '«Menos dragones, más barro: Dunk y Egg vuelven a Poniente por el camino largo.»',
+    },
+    en: {
+      title: 'The Knight of the Seven Kingdoms returns February 22: Dunk and Egg head for the Reach',
+      deck: 'HBO Max premieres season two on Monday, February 22, 2027, six episodes based on The Sworn Sword, with Lucy Boynton as the Red Widow and Peter Mullan joining the cast.',
+      body: [
+        'HBO Max now has a date for its next return to Westeros: season two of The Knight of the Seven Kingdoms premieres on Monday, February 22, 2027 in Spain (February 21 in the US), with six episodes rolling out weekly until the season finale on March 29. HBO confirmed it in a December 10 release, the same day it published the first trailer, shortly after a teaser leaked online.',
+        'The new run adapts The Sworn Sword, George R. R. Martin\'s second Dunk and Egg novella, and picks up a year and a half after season one ended, with Ser Duncan the Tall and his squire Egg bound for the Reach. There, in a land scorched by drought, the story tangles with the shadow of the Blackfyre rebellion and with a much more local conflict than the great tourneys of the first season.',
+        'The cast again leads with Peter Claffey as Ser Duncan "Dunk" the Tall and Dexter Sol Ansell as Egg. They are joined by Lucy Boynton as Lady Rohanne Webber, the Red Widow and Dunk\'s new love interest, Babou Ceesay as Ser Bennis and Peter Mullan as Ser Eustace Osgrey. George R. R. Martin is credited as creator and executive producer, with Ira Parker as co-creator, showrunner and executive producer, and Ryan Condal and Vince Gerardis among the EPs.',
+        'That HBO is moving ahead with Dunk and Egg while preparing the launch of its Harry Potter series on December 25 says a lot about its strategy: two homegrown franchises, one winter calendar and the same promise of fidelity to the source material. The trailer shows fewer dragons and more mud, peasants and swords: the game of thrones at ground level. In this zine we draw it with a sword, a shield and an egg: because great sagas are also told on the road.',
+      ],
+      quote: '"Fewer dragons, more mud: Dunk and Egg take the long road back to Westeros."',
+    },
+  },
+  {
+    slug: 'bilbao-bbk-live-2027-cartel-dias',
+    category: 'festivales',
+    motif: 'bbk',
+    kanji: '岳',
+    date: '2026-12-11',
+    sources: [
+      {
+        title: 'Jenesaispop — Bilbao BBK Live 2027 publica cartel por días',
+        url: 'https://jenesaispop.com/2026/12/10/535070/bbk-cartel-por-dias/',
+      },
+      {
+        title: 'AltaFidelidad — Bilbao BBK Live 2027 desvela su programación por días',
+        url: 'https://www.altafidelidad.org/bilbao-bbk-live-2027-desvela-su-programacion-por-dias/',
+      },
+    ],
+    es: {
+      title: 'Bilbao BBK Live 2027 reparte su cartel por días: The xx, Pixies y The War on Drugs mandan en Kobetamendi',
+      deck: 'Del 8 al 10 de julio, el festival bilbaíno ordena su XXI edición con Teddy Swims, Vetusta Morla, Bonobo, Of Monsters and Men y Amelie Lens; abonos a 190 euros y entradas de día a 79.',
+      body: [
+        'Bilbao BBK Live ha desvelado la distribución por días de su XXI edición, que se celebrará del 8 al 10 de julio de 2027 en Kobetamendi. El festival amplía horarios para ofrecer más horas de música y suma nombres como Mike D 5D, María Escarmiento y Sukena a un cartel que ya tenía a The xx, Pixies y The War on Drugs como grandes reclamos.',
+        'El jueves 8 lo encabezan The xx, Bonobo y Jack Johnson, con Lykke Li (una de sus dos únicas fechas europeas), Viva Suecia, Sofia Isella, Womack Sisters, Ari Abdul, Fat Dog, María Escarmiento y el folk vasco de Nøgen. El viernes 9 llega la única fecha en España de Teddy Swims, junto a Vetusta Morla presentando Lo importante, Two Door Cinema Club, alt-J, Armin van Buuren, Mike D 5D, Triángulo de Amor Bizarro con Mi Catedral y DJ Shadow celebrando los treinta años de Endtroducing…..',
+        'El sábado 10 cierran Pixies, los conciertos exclusivos en el Estado de The War on Drugs y Of Monsters and Men, y el espectáculo audiovisual de Amelie Lens presents AURA, con Alcalá Norte (Dejémoslo como estaba), Barry B, Sanguijuelas del Guadiana, Sexy Zebras, Merina Gris y Paris Jackson. La electrónica se reparte entre Basoa (Boys Noize, Olof Dreijer, Nicola Cruz, Nicolas Lutz, Ángel Molina) y Lasai (OK Williams, CCL, Toshiki Ohta, Katatonic Silentio), y Gorria vuelve a convertir el recinto en club con Six Sex, Dngdngdng b2b Florentino y POGO.',
+        'La parte práctica también importa: los abonos generales cuestan 190 euros más gastos y las entradas de día, 79 más gastos, con precio promocional de día hasta el 12 de enero de 2027. En un verano de macrofestivales, Bilbao BBK Live apuesta por el cartel ecléctico y el horario largo —del techno de Basoa al rock de Pixies— sin mover el escenario de su colina. En este zine lo dibujamos con una montaña, focos y una multitud: porque el verano se planifica en diciembre.',
+      ],
+      quote: '«Del techno de Basoa a los Pixies: Kobetamendi ordena su verano en tres jornadas.»',
+    },
+    en: {
+      title: 'Bilbao BBK Live 2027 lays out its day-by-day bill: The xx, Pixies and The War on Drugs lead Kobetamendi',
+      deck: 'July 8-10, the Bilbao festival maps its 21st edition with Teddy Swims, Vetusta Morla, Bonobo, Of Monsters and Men and Amelie Lens; passes at €190 and day tickets at €79.',
+      body: [
+        'Bilbao BBK Live has revealed the day-by-day layout of its 21st edition, set for July 8-10, 2027 at Kobetamendi. The festival is extending its hours to offer more music and adding names such as Mike D 5D, María Escarmiento and Sukena to a bill that already had The xx, Pixies and The War on Drugs as headline draws.',
+        'Thursday the 8th is led by The xx, Bonobo and Jack Johnson, with Lykke Li (one of only two European dates), Viva Suecia, Sofia Isella, Womack Sisters, Ari Abdul, Fat Dog, María Escarmiento and the Basque folk of Nøgen. Friday the 9th brings Teddy Swims\' only Spanish date, alongside Vetusta Morla presenting Lo importante, Two Door Cinema Club, alt-J, Armin van Buuren, Mike D 5D, Triángulo de Amor Bizarro with Mi Catedral and DJ Shadow marking thirty years of Endtroducing…..',
+        'Saturday the 10th closes with Pixies, exclusive Spanish shows by The War on Drugs and Of Monsters and Men, and the audiovisual show Amelie Lens presents AURA, plus Alcalá Norte (Dejémoslo como estaba), Barry B, Sanguijuelas del Guadiana, Sexy Zebras, Merina Gris and Paris Jackson. Electronic music is split between Basoa (Boys Noize, Olof Dreijer, Nicola Cruz, Nicolas Lutz, Ángel Molina) and Lasai (OK Williams, CCL, Toshiki Ohta, Katatonic Silentio), while Gorria turns the site into a club again with Six Sex, Dngdngdng b2b Florentino and POGO.',
+        'The practical side matters too: general passes cost €190 plus fees and day tickets €79 plus fees, with promotional day pricing until January 12, 2027. In a summer of mega-festivals, Bilbao BBK Live bets on an eclectic bill and long hours —from Basoa techno to Pixies rock— without moving from its hill. In this zine we draw it with a mountain, spotlights and a crowd: because summer is planned in December.',
+      ],
+      quote: '"From Basoa techno to Pixies: Kobetamendi orders its summer in three days."',
+    },
+  },
+  {
     slug: 'en-nombre-de-otro-oriol-paulo-netflix',
     category: 'cine',
     motif: 'otro',
     kanji: '告',
-    date: '2026-12-10',
+    date: '2026-12-11',
     sources: [
       {
         title: 'Netflix — Oriol Paulo vuelve a Netflix con En nombre de otro, que se estrena el 11 de diciembre',
         url: 'https://about.netflix.com/es_es/news/oriol-paulo-returns-to-netflix-with-proxies-premiering-on-11-december',
+      },
+      {
+        title: 'El País — Crítica de En nombre de otro: los excesos de Oriol Paulo, un prestidigitador del juego criminal',
+        url: 'https://elpais.com/cultura/cine/2026-12-11/en-nombre-de-otro-los-excesos-de-oriol-paulo-un-prestidigitador-del-juego-criminal.html',
+      },
+      {
+        title: 'Otros Cines — Crítica de En nombre de otro, película de Oriol Paulo con Eduard Fernández y Mario Casas',
+        url: 'https://www.otroscines.com/post/critica-de-en-nombre-de-otro-pelicula-de-oriol-paulo-con-eduard-fernandez-mario-casas-blanca-suarez-y-nicolas-francella-netflix',
       },
       {
         title: 'SensaCine — 10 estrenos en Netflix: esta semana, uno de los casos criminales sin resolver más conocidos de la historia de Estados Unidos',
@@ -57,23 +143,23 @@ export const CULTURA_ARTICLES: CulturaArticle[] = [
     ],
     es: {
       title: 'En nombre de otro: Oriol Paulo regresa a Netflix con una confesión de Nochebuena',
-      deck: 'Eduard Fernández, Mario Casas, Blanca Suárez, Nicolás Francella y Alexandra Jiménez protagonizan el nuevo thriller del director de Contratiempo, que llega el 11 de diciembre a Netflix en todo el mundo.',
+      deck: 'Eduard Fernández, Mario Casas, Blanca Suárez, Nicolás Francella y Alexandra Jiménez protagonizan el nuevo thriller del director de Contratiempo, ya disponible en Netflix en todo el mundo.',
       body: [
-        'Netflix estrena el 11 de diciembre En nombre de otro, el nuevo thriller de Oriol Paulo, uno de los cineastas que han redefinido el género en España en la última década. El director de Contratiempo, El inocente y Los renglones torcidos de Dios firma el guion junto a Guillem Clua y vuelve a rodar en Cataluña, esta vez con producción de su propia casa, Juanita Films, fundada con Libertad Ribera.',
+        'Netflix ya tiene en su catálogo En nombre de otro, el nuevo thriller de Oriol Paulo, uno de los cineastas que han redefinido el género en España en la última década. El estreno mundial llegó este viernes 11 de diciembre, y el director de Contratiempo, El inocente y Los renglones torcidos de Dios vuelve a firmar el guion junto a Guillem Clua y a rodar en Cataluña, esta vez con producción de su propia casa, Juanita Films, fundada con Libertad Ribera.',
         'El punto de partida cabe en una frase: la mañana de Nochebuena, un hombre entra en una comisaría y confiesa haber matado a dos personas… o tres. La película no se queda en el quién, sino en el porqué: qué busca quien se entrega justo ahora y qué pretende con una confesión que, poco a poco, se enreda con otro caso que parecía cerrado y que desafía toda lógica.',
         'El reparto es la carta de presentación: Eduard Fernández, Mario Casas, Blanca Suárez, Nicolás Francella y Alexandra Jiménez, con fotografía de Bernat Bosch y música de Fernando Velázquez. Paulo reúne así a dos actores fetiche del thriller español reciente —Fernández y Casas— y a una Suárez que vuelve al género: caras conocidas para un mecanismo de relojería que el director domina como pocos.',
-        'La operación importa más allá del título: Netflix consolida el thriller español de autor como marca global y Paulo demuestra que se puede tener un sello —el giro, la culpa, la trampa— y producir desde casa. Si el cine español ha batido este año su récord de taquilla, las plataformas juegan otra liga: la de estrenar en todo el mundo el mismo viernes. En este zine lo dibujamos con una comisaría, una lámpara y una confesión sobre la mesa: porque aquí el crimen empieza por una frase.',
+        'La acogida crítica llega dividida y eso también cuenta: El País habla de «los excesos de Oriol Paulo, un prestidigitador del juego criminal» y elogia las interpretaciones, la persecución a pie y los primeros giros, pero reprocha las explicaciones de más y los trucos que se acumulan; Otros Cines lo ve «de a ratos inquietante y atrapante», aunque advierte de que pierde encanto por la compulsión a sumar capas. Más allá del titular, la operación importa: Netflix consolida el thriller español de autor como marca global y Paulo demuestra que se puede tener un sello —el giro, la culpa, la trampa— y producir desde casa. En este zine lo dibujamos con una comisaría, una lámpara y una confesión sobre la mesa: porque aquí el crimen empieza por una frase.',
       ],
       quote: '«Una confesión a las puertas de la Nochebuena: el thriller español vuelve a casa por Navidad.»',
     },
     en: {
       title: 'En nombre de otro: Oriol Paulo returns to Netflix with a Christmas Eve confession',
-      deck: 'Eduard Fernández, Mario Casas, Blanca Suárez, Nicolás Francella and Alexandra Jiménez star in the new thriller from the director of Contratiempo, arriving on Netflix worldwide on December 11.',
+      deck: 'Eduard Fernández, Mario Casas, Blanca Suárez, Nicolás Francella and Alexandra Jiménez star in the new thriller from the director of Contratiempo, now available on Netflix worldwide.',
       body: [
-        'Netflix premieres En nombre de otro on December 11, the new thriller from Oriol Paulo, one of the filmmakers who have redefined the genre in Spain over the past decade. The director of Contratiempo, The Innocent and Los renglones torcidos de Dios writes the script with Guillem Clua and shoots again in Catalonia, this time through his own company, Juanita Films, founded with Libertad Ribera.',
+        'Netflix now has En nombre de otro in its catalogue, the new thriller from Oriol Paulo, one of the filmmakers who have redefined the genre in Spain over the past decade. The worldwide release landed this Friday, December 11, and the director of Contratiempo, The Innocent and Los renglones torcidos de Dios again writes the script with Guillem Clua and shoots in Catalonia, this time through his own company, Juanita Films, founded with Libertad Ribera.',
         'The starting point fits in one sentence: on Christmas Eve morning, a man walks into a police station and confesses to killing two people… or three. The film does not stop at the who but at the why: what is the man who turns himself in now after, and what does he expect from a confession that, little by little, tangles with another case that seemed closed and defies all logic.',
         'The cast is the calling card: Eduard Fernández, Mario Casas, Blanca Suárez, Nicolás Francella and Alexandra Jiménez, with cinematography by Bernat Bosch and music by Fernando Velázquez. Paulo brings together two favourite actors of recent Spanish thriller —Fernández and Casas— and a Suárez returning to the genre: familiar faces for a clockwork mechanism the director masters like few others.',
-        'The move matters beyond the title: Netflix consolidates auteur Spanish thriller as a global brand, and Paulo proves you can keep a signature —the twist, the guilt, the trap— while producing from home. If Spanish cinema has broken its box-office record this year, streaming plays another league: releasing worldwide on the same Friday. In this zine we draw it with a police station, a lamp and a confession on the table: because here the crime begins with a sentence.',
+        'Critical reception arrives split, and that counts too: El País calls it "the excesses of Oriol Paulo, a sleight-of-hand artist of the criminal game," praising the performances, the foot chase and the early twists while faulting the over-explanation and the piling-up of tricks; Otros Cines finds it "at times unsettling and gripping" but warns it loses charm to its compulsion to add layers. Beyond the headline, the move matters: Netflix consolidates auteur Spanish thriller as a global brand, and Paulo proves you can keep a signature —the twist, the guilt, the trap— while producing from home. In this zine we draw it with a police station, a lamp and a confession on the table: because here the crime begins with a sentence.',
       ],
       quote: '"A confession on the doorstep of Christmas Eve: Spanish thriller comes home for the holidays."',
     },
@@ -827,13 +913,6 @@ export interface AgendaEvent {
 
 export const CULTURA_AGENDA: AgendaEvent[] = [
   {
-    name: 'En nombre de otro · Netflix',
-    kanji: '告',
-    place: 'España y global · Juanita Films',
-    window: { es: '11 DIC 2026 · estreno', en: 'DEC 11, 2026 · premiere' },
-    url: 'https://about.netflix.com/es_es/news/oriol-paulo-returns-to-netflix-with-proxies-premiering-on-11-december',
-  },
-  {
     name: 'Goya 2027 · Anuncio de nominados',
     kanji: '賞',
     place: 'YouTube Goya · Escolar + Gómez',
@@ -867,6 +946,13 @@ export const CULTURA_AGENDA: AgendaEvent[] = [
     place: 'Pamplona · Navarra Arena',
     window: { es: '6 FEB 2027 · confirmado', en: 'FEB 6, 2027 · confirmed' },
     url: 'https://www.premiosgoya.com/41-edicion/',
+  },
+  {
+    name: 'El caballero de los Siete Reinos · T2',
+    kanji: '剣',
+    place: 'HBO Max · España',
+    window: { es: '22 FEB 2027 · confirmado', en: 'FEB 22, 2027 · confirmed' },
+    url: 'https://press-spain.max.com/post/la-segunda-temporada-de-la-serie-dramatica-original-de-hbo-el-ca',
   },
   {
     name: 'Vetusta Morla · SanSan Festival',
@@ -904,6 +990,13 @@ export const CULTURA_AGENDA: AgendaEvent[] = [
     url: 'https://www.resurrectionfest.es/',
   },
   {
+    name: 'Bilbao BBK Live 2027',
+    kanji: '岳',
+    place: 'Bilbao · Kobetamendi',
+    window: { es: '8–10 JUL 2027 · confirmado', en: 'JUL 8–10, 2027 · confirmed' },
+    url: 'https://bilbaobbklive.com/',
+  },
+  {
     name: 'Canela Party 2027 · 20 aniversario',
     kanji: '祝',
     place: 'Torremolinos · Recinto Ferial',
@@ -915,7 +1008,7 @@ export const CULTURA_AGENDA: AgendaEvent[] = [
 export const CULTURA_UI = {
   es: {
     nav: 'Cultura',
-    issue: 'Nº 05 · Diciembre 2026',
+    issue: 'Nº 06 · Diciembre 2026',
     price: 'Gratis · open source',
     heroKicker: 'HubPunk presenta',
     heroTitle: 'CULTURA',
@@ -927,7 +1020,9 @@ export const CULTURA_UI = {
     heroVertical: 'シネマ・ドラマ・テレビ',
     ticker: [
       'Cine español · récord: 133 M€',
-      'En nombre de otro · 11 dic Netflix',
+      'En nombre de otro · ya en Netflix',
+      'El caballero de los Siete Reinos · 22 feb',
+      'Bilbao BBK Live · The xx y Pixies',
       'Canela Party · 20 aniversario',
       'Goya 2027 · Carmen Machi presentará',
       'La bola negra · 11 Critics Choice',
@@ -976,7 +1071,7 @@ export const CULTURA_UI = {
   },
   en: {
     nav: 'Culture',
-    issue: 'No. 05 · December 2026',
+    issue: 'No. 06 · December 2026',
     price: 'Free · open source',
     heroKicker: 'HubPunk presents',
     heroTitle: 'CULTURE',
@@ -988,7 +1083,9 @@ export const CULTURA_UI = {
     heroVertical: 'シネマ・ドラマ・テレビ',
     ticker: [
       'Spanish cinema · record: €133m',
-      'En nombre de otro · Dec 11 Netflix',
+      'En nombre de otro · now on Netflix',
+      'The Knight of the Seven Kingdoms · Feb 22',
+      'Bilbao BBK Live · The xx & Pixies',
       'Canela Party · 20th anniversary',
       'Goya 2027 · Carmen Machi to host',
       'La bola negra · 11 Critics Choice',

@@ -541,6 +541,65 @@ const crowd = [62, 94, 126, 158, 190, 222, 254, 286, 318, 350];
     </g>
   )}
 
+  {motif === 'espada' && (
+    <g>
+      <circle cx="318" cy="66" r="40" fill="#ffb703" stroke="#1c1712" stroke-width="5" />
+      <circle cx="318" cy="66" r="40" fill={`url(#ht-${uid})`} opacity="0.5" />
+      <path d="M0 214 L96 150 L196 214 Z" fill="#2b44ff" opacity="0.16" />
+      <path d="M168 214 L286 132 L400 214 Z" fill="#e8402a" opacity="0.16" />
+      <g transform="rotate(-16 150 118)">
+        <path d="M144 26 L156 26 L162 74 L138 74 Z" fill="#fbf5e6" stroke="#1c1712" stroke-width="5" stroke-linejoin="round" />
+        <rect x="140" y="74" width="20" height="94" fill="#fbf5e6" stroke="#1c1712" stroke-width="5" />
+        <path d="M150 78 L150 166" stroke="#1c1712" stroke-width="2" opacity="0.4" />
+        <rect x="110" y="168" width="80" height="14" rx="4" fill="#ffb703" stroke="#1c1712" stroke-width="5" />
+        <rect x="141" y="182" width="18" height="26" fill="#e8402a" stroke="#1c1712" stroke-width="4" />
+        <circle cx="150" cy="214" r="10" fill="#1c1712" />
+      </g>
+      <path d="M258 118 L306 130 L306 176 C306 204 282 218 258 226 C234 218 210 204 210 176 L210 130 Z" fill="#fbf5e6" stroke="#1c1712" stroke-width="5" />
+      <path d="M258 118 L306 130 L306 176 C306 204 282 218 258 226 Z" fill={`url(#ht-${uid})`} opacity="0.5" />
+      <ellipse cx="258" cy="172" rx="20" ry="26" fill="#ffb703" stroke="#1c1712" stroke-width="4" />
+      <path d="M244 170 C250 158 266 158 272 170" fill="none" stroke="#1c1712" stroke-width="3" />
+      <path d="M258 130 L258 150" stroke="#2b44ff" stroke-width="4" opacity="0.7" />
+      <path d="M350 148 l4 10 l10 4 l-10 4 l-4 10 l-4 -10 l-10 -4 l10 -4 Z" fill="#ff2e88" stroke="#1c1712" stroke-width="3" />
+      <path d="M92 82 l4 9 l9 4 l-9 4 l-4 9 l-4 -9 l-9 -4 l9 -4 Z" fill="#2b44ff" stroke="#1c1712" stroke-width="3" />
+      <text x="24" y="46" font-family="'Zen Kaku Gothic New', sans-serif" font-weight="900" font-size="26" fill="#1c1712">剣</text>
+    </g>
+  )}
+
+  {motif === 'bbk' && (
+    <g>
+      <path d="M0 150 L96 54 L196 150 Z" fill="#2b44ff" opacity="0.18" />
+      <path d="M150 160 L260 44 L384 160 Z" fill="#0fb5a5" opacity="0.16" />
+      <circle cx="334" cy="50" r="26" fill="#ffb703" stroke="#1c1712" stroke-width="4" />
+      <rect x="64" y="86" width="14" height="120" fill="#1c1712" />
+      <rect x="322" y="86" width="14" height="120" fill="#1c1712" />
+      <rect x="64" y="78" width="272" height="14" fill="#1c1712" />
+      <rect x="112" y="92" width="176" height="12" fill="#ffb703" stroke="#1c1712" stroke-width="3" />
+      <path d="M116 104 L52 214 L164 214 Z" fill="#ffb703" opacity="0.55" />
+      <path d="M200 104 L148 214 L252 214 Z" fill="#2b44ff" opacity="0.55" />
+      <path d="M284 104 L236 214 L348 214 Z" fill="#ff2e88" opacity="0.55" />
+      <rect x="74" y="150" width="34" height="46" fill="#1c1712" />
+      <rect x="292" y="150" width="34" height="46" fill="#1c1712" />
+      {flags.slice(0, 6).map((f, i) => (
+        <path d={`M${f.x} ${60 + (i % 2) * 6} l10 20 l10 -20 Z`} fill={f.c} stroke="#1c1712" stroke-width="3" />
+      ))}
+      <path d="M0 214 L400 214" stroke="#1c1712" stroke-width="5" />
+      {crowd.map((x, i) => (
+        <g stroke="#1c1712" stroke-width="4" stroke-linecap="round" fill="none">
+          <path d={`M${x - 5} 240 L${x - 13} ${214 - (i % 3) * 5} M${x + 5} 240 L${x + 13} ${216 - (i % 2) * 6}`} />
+          <circle cx={x - 13} cy={214 - (i % 3) * 5} r="3.5" fill="#1c1712" stroke="none" />
+          <circle cx={x + 13} cy={216 - (i % 2) * 6} r="3.5" fill="#1c1712" stroke="none" />
+          <circle cx={x} cy={244} r="7" fill="#1c1712" stroke="none" />
+        </g>
+      ))}
+      <g transform="rotate(-3 200 50)">
+        <rect x="132" y="32" width="136" height="30" fill="#e8402a" stroke="#1c1712" stroke-width="4" />
+        <text x="200" y="54" text-anchor="middle" font-family="'Archivo Black', sans-serif" font-size="15" fill="#fbf5e6">BBK · 2027</text>
+      </g>
+      <text x="24" y="46" font-family="'Zen Kaku Gothic New', sans-serif" font-weight="900" font-size="26" fill="#1c1712">岳</text>
+    </g>
+  )}
+
   <g transform="translate(324,166) scale(0.3)">
     <MangaKid uid={`stamp-${uid}`} />
   </g>
