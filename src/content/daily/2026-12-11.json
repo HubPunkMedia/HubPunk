@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-11",
+  "quote": {
+    "es": "Todo hombre puede ser, si se lo propone, escultor de su propio cerebro.",
+    "en": "Every man can be, if he sets his mind to it, the sculptor of his own brain.",
+    "author": "Santiago Ramón y Cajal",
+    "source": "https://cvc.cervantes.es/ciencia/cajal/cajal_reglas/prologos.htm"
+  },
+  "events": [
+    {
+      "year": 1843,
+      "es": "Nace en Clausthal (Reino de Hannover) el médico y microbiólogo Robert Koch, Premio Nobel de Medicina en 1905 por sus trabajos sobre la tuberculosis. Sus postulados para identificar el agente causal de una enfermedad siguen siendo una referencia en microbiología.",
+      "en": "Physician and microbiologist Robert Koch is born in Clausthal, Kingdom of Hanover. He received the 1905 Nobel Prize in Medicine for his work on tuberculosis, and his postulates for identifying the causative agent of a disease remain a cornerstone of microbiology.",
+      "source": "https://en.wikipedia.org/wiki/Robert_Koch"
+    },
+    {
+      "year": 1863,
+      "es": "Nace en Dover (Delaware) la astrónoma Annie Jump Cannon, responsable de la clasificación espectral de cientos de miles de estrellas para el catálogo Henry Draper. Su secuencia de clases O-B-A-F-G-K-M ordenó la astronomía estelar del siglo XX.",
+      "en": "Astronomer Annie Jump Cannon is born in Dover, Delaware. She classified the spectra of hundreds of thousands of stars for the Henry Draper Catalogue, and her O-B-A-F-G-K-M class sequence shaped twentieth-century stellar astronomy.",
+      "source": "https://en.wikipedia.org/wiki/Annie_Jump_Cannon"
+    },
+    {
+      "year": 1972,
+      "es": "El módulo lunar Challenger de la misión Apollo 17 aterriza en el valle de Taurus-Littrow; es el último alunizaje tripulado de la historia. Eugene Cernan y el geólogo Harrison Schmitt permanecieron tres días en la superficie lunar.",
+      "en": "The Apollo 17 lunar module Challenger lands in the Taurus-Littrow valley, the last crewed Moon landing to date. Eugene Cernan and geologist Harrison Schmitt spent three days on the lunar surface.",
+      "source": "https://www.nasa.gov/mission/apollo-17/"
+    },
+    {
+      "year": 2009,
+      "es": "Rovio Entertainment publica Angry Birds para iOS; el juego de pájaros y cerdos con física de tirachinas se convertiría en uno de los primeros grandes éxitos de la telefonía móvil. Llegó a Android en octubre de 2010.",
+      "en": "Rovio Entertainment releases Angry Birds for iOS; the slingshot-physics game about birds and pigs became one of the first major mobile-phone hits. It arrived on Android in October 2010.",
+      "source": "https://en.wikipedia.org/wiki/Angry_Birds_(video_game)"
+    },
+    {
+      "year": 2020,
+      "es": "La FDA estadounidense emite una autorización de uso de emergencia para la vacuna de Pfizer-BioNTech contra la COVID-19, la primera de este tipo concedida en el país. Las primeras dosis se administraron días después, al inicio de la campaña de vacunación masiva.",
+      "en": "The U.S. FDA issues an emergency use authorization for the Pfizer-BioNTech COVID-19 vaccine, the first such authorization in the country. The first doses were administered days later, at the start of the mass vaccination campaign.",
+      "source": "https://en.wikipedia.org/wiki/Pfizer%E2%80%93BioNTech_COVID-19_vaccine"
+    }
+  ],
+  "comic": {
+    "es": [
+      "/images/comic/2026-12-11-es-1.png",
+      "/images/comic/2026-12-11-es-2.png",
+      "/images/comic/2026-12-11-es-3.png"
+    ],
+    "en": [
+      "/images/comic/2026-12-11-en-1.png",
+      "/images/comic/2026-12-11-en-2.png",
+      "/images/comic/2026-12-11-en-3.png"
+    ],
+    "altEs": "Viñeta de tres paneles en el AIT: El Director pregunta «¿Cómo va el paper?» y Dr. Punkarra responde «Rechazado. Piden datos.»; ante la pregunta «¿Cuántos datos?», Punkarra contesta «Los que no tengo.»; entonces El Director sugiere «Cambia la fuente.» y Punkarra, con el manuscrito en la mano, replica «Por eso eres el jefe.»",
+    "altEn": "Three-panel strip at the AIT: the Director asks \"How's the paper?\" and Dr. Punkarra replies \"Rejected. They want data.\"; when asked \"How much data?\", Punkarra answers \"The kind I don't have.\"; then the Director suggests \"Change the font.\" and Punkarra, holding the manuscript, answers \"That's why you're the boss.\""
+  }
+}
