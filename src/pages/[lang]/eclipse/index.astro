@@ -31,14 +31,20 @@ const equivalents = Object.fromEntries(LOCALES.map((l) => [l, eclipseBlogPath(l)
   <body>
     <Masthead lang={lang} equivalents={equivalents} />
     <main>
-      <img
+      <video
         class="archive-hero"
-        src="/images/eclipse-blog-hero.jpg"
-        alt={lang === 'es' ? 'Eclipse solar total sobre el estrecho de Gibraltar' : 'Total solar eclipse over the Strait of Gibraltar'}
-        width="2560"
-        height="1080"
-        loading="eager"
-      />
+        src="/videos/cadiz-eclipse-2027-30s.mp4"
+        poster="/images/eclipse-blog-hero.jpg"
+        width="1280"
+        height="720"
+        autoplay
+        muted
+        loop
+        playsinline
+        controls
+        preload="metadata"
+        aria-label={lang === 'es' ? 'Vídeo promocional de Cádiz, Vejer y Tarifa que termina con el eclipse solar total del 2 de agosto de 2027 desde Vejer' : 'Promotional video of Cadiz, Vejer and Tarifa ending with the total solar eclipse of 2 August 2027 from Vejer'}
+      ></video>
       <div class="page-head">
         <h1>{ui.eclipseBlogTitle}</h1>
         <span class="mono">
@@ -63,6 +69,14 @@ const equivalents = Object.fromEntries(LOCALES.map((l) => [l, eclipseBlogPath(l)
           <a href="https://eclipse.gsfc.nasa.gov/SEplot/SEplot2001/SE2027Aug02T.GIF" rel="noopener noreferrer">NASA GSFC ↗</a>
         </figcaption>
       </figure>
+      <img
+        class="archive-hero"
+        src="/images/eclipse-blog-hero.jpg"
+        alt={lang === 'es' ? 'Eclipse solar total sobre el estrecho de Gibraltar' : 'Total solar eclipse over the Strait of Gibraltar'}
+        width="2560"
+        height="1080"
+        loading="lazy"
+      />
       <div class="grid">
         {articles.map((article) => (
           <article class="card">
