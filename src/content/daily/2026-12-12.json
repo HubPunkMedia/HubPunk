@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-12",
+  "quote": {
+    "es": "Dejad que el futuro diga la verdad y juzgue a cada uno por su trabajo y sus logros. El presente es de ellos; el futuro, por el que realmente he trabajado, es mío.",
+    "en": "Let the future tell the truth, and evaluate each one according to his work and accomplishments. The present is theirs; the future, for which I really worked, is mine.",
+    "author": "Nikola Tesla",
+    "source": "https://en.wikiquote.org/wiki/Nikola_Tesla"
+  },
+  "events": [
+    {
+      "year": 1866,
+      "es": "Nace en Mulhouse (Alsacia) el químico suizo Alfred Werner, premio Nobel de Química en 1913 por proponer la configuración octaédrica de los complejos de metales de transición, base de la química de coordinación moderna.",
+      "en": "Swiss chemist Alfred Werner is born in Mulhouse (Alsace). He received the 1913 Nobel Prize in Chemistry for proposing the octahedral configuration of transition metal complexes, the foundation of modern coordination chemistry.",
+      "source": "https://en.wikipedia.org/wiki/Alfred_Werner"
+    },
+    {
+      "year": 1901,
+      "es": "Guglielmo Marconi recibe en Signal Hill (St. John's, Terranova) la primera señal de radio transatlántica: la letra «S» en código Morse enviada desde Poldhu, en Cornualles.",
+      "en": "Guglielmo Marconi receives the first transatlantic radio signal at Signal Hill (St. John's, Newfoundland): the Morse letter \"S\" transmitted from Poldhu, Cornwall.",
+      "source": "https://en.wikipedia.org/wiki/Guglielmo_Marconi"
+    },
+    {
+      "year": 1921,
+      "es": "Muere en Cambridge (Massachusetts) la astrónoma Henrietta Swan Leavitt, cuya relación periodo-luminosidad de las cefeidas, la «ley de Leavitt», permitió medir por primera vez distancias a otras galaxias.",
+      "en": "Astronomer Henrietta Swan Leavitt dies in Cambridge, Massachusetts. Her period-luminosity relation for Cepheid variables, \"Leavitt's law\", made it possible for the first time to measure distances to other galaxies.",
+      "source": "https://en.wikipedia.org/wiki/Henrietta_Swan_Leavitt"
+    },
+    {
+      "year": 2012,
+      "es": "Corea del Norte pone en órbita el Kwangmyŏngsŏng-3 Unit 2, el primer satélite lanzado con éxito con un cohete propio del país, que la convirtió en la décima potencia con capacidad de lanzamiento orbital.",
+      "en": "North Korea places Kwangmyŏngsŏng-3 Unit 2 in orbit, the first satellite successfully launched on a domestically built rocket, making it the tenth country capable of orbital launch.",
+      "source": "https://en.wikipedia.org/wiki/Kwangmy%C5%8Fngs%C5%8Fng-3_Unit_2"
+    }
+  ],
+  "comic": {
+    "es": [
+      "/images/comic/2026-12-12-es-1.png",
+      "/images/comic/2026-12-12-es-2.png",
+      "/images/comic/2026-12-12-es-3.png"
+    ],
+    "en": [
+      "/images/comic/2026-12-12-en-1.png",
+      "/images/comic/2026-12-12-en-2.png",
+      "/images/comic/2026-12-12-en-3.png"
+    ],
+    "altEs": "Viñeta de tres paneles en el AIT: El Director pregunta «¿Funciona ya la antena?» y Dr. Punkarra responde «Recibe señales de todo el mundo.», pero añade «Pero solo capta una emisora.»; ante la pregunta «¿Y qué emisora es?», el altavoz de la radio emite «Reunión a las nueve. Puntualidad, Punkarra.» y El Director, encantado, remata «Esa emisora soy yo.»",
+    "altEn": "Three-panel strip at the AIT: the Director asks \"Does the antenna work yet?\" and Dr. Punkarra replies \"It picks up signals worldwide.\", adding \"But only one station comes through.\"; when the Director asks \"And which station is it?\", the radio loudspeaker broadcasts \"Meeting at nine. Be punctual, Punkarra.\" and the Director, pleased, concludes \"That station is me.\""
+  }
+}
