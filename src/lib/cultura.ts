@@ -36,6 +36,96 @@ export const CULTURA_CATEGORY_META: Record<
 
 export const CULTURA_ARTICLES: CulturaArticle[] = [
   {
+    slug: 'cartas-de-estado-oso-de-oro-berlin',
+    category: 'cine',
+    motif: 'teatro',
+    kanji: '封',
+    date: '2026-12-12',
+    sources: [
+      {
+        title: 'ABC — Cartas de Estado, ganadora de la Berlinale, entre los estrenos de cine de este viernes',
+        url: 'https://www.abc.es/cultura/cartas-estado-ganadora-berlinale-estrenos-cine-viernes-20261211102811-nt.html',
+      },
+      {
+        title: 'El Mundo — Cartas de Estado (Yellow Letters): el fascismo acaba con todo, matrimonio incluido',
+        url: 'https://www.elmundo.es/cultura/cine/2026/12/10/6b1989b321efa0417c8b4570.html',
+      },
+      {
+        title: 'La Razón — Crítica de Cartas de Estado: un culebrón contra la censura',
+        url: 'https://www.larazon.es/cultura/cine/critica-de-cartas-de-estado-un-culebron-contra-la-censura-1-2_202612106cf1b8dc9a303822360901ce.html',
+      },
+      {
+        title: 'Cortosfera — Cartas de estado, Oso de Oro en Berlín, llegará a los cines españoles el 11 de diciembre',
+        url: 'https://cortosfera.es/cartas-de-estado-oso-de-oro-en-berlin-llegara-a-los-cines-espanoles-el-11-de-diciembre/',
+      },
+    ],
+    es: {
+      title: 'Cartas de Estado: el Oso de Oro de Berlín llega a las salas con la censura en el punto de mira',
+      deck: 'İlker Çatak, director de Sala de profesores, estrena este viernes 11 de diciembre su drama sobre una pareja de artistas perseguida en Turquía, distribuido por A Contracorriente Films y con Özgü Namal y Tansu Biçer al frente.',
+      body: [
+        'El viernes 11 de diciembre llegó a las salas españolas Cartas de Estado (Yellow Letters), el nuevo largometraje de İlker Çatak, ganador del Oso de Oro en la Berlinale de 2026. La distribuye A Contracorriente Films, que ha apostado por estrenar en cines un título de autor europeo en plena temporada de blockbusters. La película llega avalada por el máximo premio del festival alemán y por el nombre de su director, responsable de Sala de profesores, y confirma que el cine político de Çatak ha encontrado un hueco en el calendario español: no es una ventana de plataformas, es un estreno en sala con recorrido de premios.',
+        'La historia arranca en un escenario: Derya y Aziz Tufan son una pareja de artistas de Ankara, ella actriz y él profesor y guionista, cuya vida se rompe cuando una de sus obras provoca la reacción de las autoridades turcas. Con su hija Ezgi, deben abandonar su vida anterior y empezar de nuevo bajo vigilancia, mientras la persecución política se cuela en la intimidad del hogar. Çatak rodó en Berlín y Hamburgo para representar Ankara y Estambul, un recurso que añade distancia a un relato sobre Turquía que evita quedarse en un solo país. El reparto lo encabezan Özgü Namal, Tansu Biçer y Leyla Smyrna Cabas, con guion del propio Çatak junto a Ayda Meryem Çatak y Enis Köstepen.',
+        'Cartas de Estado no separa el debate político de la trama familiar: la censura no se queda en el expediente ni en la rueda de prensa, sino que obliga a la pareja a tomar decisiones que afectan a su hija y a su futuro. Esa doble escala —el Estado y la mesa de la cocina— es lo que conecta la película con Sala de profesores, donde Çatak ya retrataba una institución bajo tensión. Aquí la institución es el poder que decide qué se puede representar, y las «cartas amarillas» del título original funcionan como aviso: la burocracia también es violencia. El resultado es un drama de cámara que pide paciencia al espectador y desconfía del subrayado.',
+        'La acogida crítica llega dividida, y eso también forma parte de la noticia. El Mundo la recibe con cuatro estrellas y la describe como un retrato de cómo «el fascismo acaba con todo, matrimonio incluido»; La Razón la ve como «un culebrón contra la censura» y le concede dos estrellas y media; Diario de Sevilla resume el gesto con un titular afilado: «Turquía 2026, Alemania 1933». En un diciembre de récords de taquilla y estrenos de franquicia, que una película así aterrice en sala es una señal de que el cine de autor sigue teniendo público. En este zine la dibujamos con un escenario, unas cartas amarillas y un oso dorado: porque la libertad de expresión también se defiende en una butaca.',
+      ],
+      quote: '«Una obra de teatro lo cambia todo: la censura también se estrena en diciembre.»',
+    },
+    en: {
+      title: 'Cartas de Estado: Berlin\'s Golden Bear reaches theatres with censorship in its sights',
+      deck: 'İlker Çatak, director of The Teachers\' Lounge, releases this Friday, December 11, his drama about an artist couple persecuted in Turkey, distributed by A Contracorriente Films and led by Özgü Namal and Tansu Biçer.',
+      body: [
+        'On Friday, December 11, Cartas de Estado (Yellow Letters) opened in Spanish cinemas, the new feature by İlker Çatak, winner of the Golden Bear at the 2026 Berlinale. It is distributed by A Contracorriente Films, which has chosen to release a European auteur title theatrically in the middle of blockbuster season. The film arrives backed by the German festival\'s top prize and by its director\'s name —he made The Teachers\' Lounge— and confirms that Çatak\'s political cinema has found a slot in the Spanish calendar: this is not a streaming window but a theatrical release with an awards-season tail.',
+        'The story begins on a stage: Derya and Aziz Tufan are an Ankara artist couple —she is an actress, he is a teacher and screenwriter— whose life breaks apart when one of their plays provokes the Turkish authorities. With their daughter Ezgi, they must leave their former life and start again under surveillance, while political persecution seeps into the intimacy of the home. Çatak shot in Berlin and Hamburg standing in for Ankara and Istanbul, a device that adds distance to a story about Turkey that refuses to be confined to a single country. The cast is led by Özgü Namal, Tansu Biçer and Leyla Smyrna Cabas, from a script by Çatak with Ayda Meryem Çatak and Enis Köstepen.',
+        'Cartas de Estado does not separate the political argument from the family plot: censorship is not confined to a file or a press conference but forces the couple into decisions that shape their daughter\'s future. That double scale —the state and the kitchen table— connects the film to The Teachers\' Lounge, where Çatak already portrayed an institution under strain. Here the institution is the power that decides what can be represented, and the "yellow letters" of the original title work as a warning: bureaucracy is also violence. The result is a chamber drama that asks for patience and distrusts underlining.',
+        'Critical reception is split, and that is part of the story too. El Mundo gives it four stars and describes it as a portrait of how "fascism ends everything, marriage included"; La Razón calls it "a soap opera against censorship" and grants it two and a half stars; Diario de Sevilla sums up the gesture with a sharp headline: "Turkey 2026, Germany 1933." In a December of box-office records and franchise launches, a film like this landing in theatres signals that auteur cinema still has an audience. In this zine we draw it with a stage, yellow letters and a golden bear: because freedom of expression is also defended from a seat.',
+      ],
+      quote: '"One play changes everything: censorship also opens in December."',
+    },
+  },
+  {
+    slug: 'supersubmarina-despertar-bichos-2027',
+    category: 'conciertos',
+    motif: 'submarino',
+    kanji: '潜',
+    date: '2026-12-12',
+    sources: [
+      {
+        title: 'El País — Supersubmarina regresa solo para un concierto',
+        url: 'https://elpais.com/cultura/2026-12-10/supersubmarina-regresa-para-un-unico-concierto.html',
+      },
+      {
+        title: 'RTVE — Supersubmarina celebrará un concierto único el 2 de marzo de 2027',
+        url: 'https://www.rtve.es/noticias/20261210/supersubmarina-celebrara-concierto-unico-2-marzo-2027-destino-devuelva-algo-quito/17351375.shtml',
+      },
+      {
+        title: 'ABC — Supersubmarina: «Vamos a seguir apostando por intentar volver»',
+        url: 'https://www.abc.es/cultura/musica/supersubmarina-vamos-seguir-apostando-intentar-volver-20261211190335-nt.html',
+      },
+    ],
+    es: {
+      title: 'Supersubmarina vuelven a los escenarios: un solo concierto, diez años después',
+      deck: 'La banda de Baeza anuncia «El despertar de los bichos», un recital único el 2 de marzo de 2027 en el Movistar Arena de Madrid, con Viva Suecia, Lori Meyers, Arde Bogotá, Dani Martín y Zahara; entradas a la venta el 16 de diciembre.',
+      body: [
+        'Supersubmarina volverán a subirse a un escenario diez años después del accidente que truncó su carrera. La banda de Baeza anunció este jueves 10 de diciembre, en rueda de prensa en el Movistar Arena de Madrid, un concierto único titulado Supersubmarina: El despertar de los bichos, que se celebrará el 2 de marzo de 2027 en ese mismo recinto. Las entradas salen a la venta el miércoles 16 de diciembre a las 10:00 en baila.fm y en la web oficial del Movistar Arena. No es una gira: es una noche, y el grupo la ha presentado como un «broche final» a su historia.',
+        'El formato sigue la lógica de The Last Waltz, el concierto de despedida de The Band que Martin Scorsese convirtió en película: sobre el escenario estarán los tres instrumentistas —Jaime Gandía en la guitarra, Antonio Cabrera «Pope» en el bajo y Juan Carlos Gómez «Juanca» en la batería— como banda residente, y por ahí irán desfilando invitados bajo la dirección musical de Ricky Falkner. La lista confirmada incluye a Viva Suecia, Lori Meyers, Arde Bogotá, Rufus T. Firefly, Dani Martín, Shinova, Morgan, Anni B. Sweet, Zahara, La M.O.D.A., La Habitación Roja, Sidecars, Ángeles Toledano e Iván Ferreiro. José Marín «Chino», el cantante, verá el concierto desde la primera fila, todavía recuperándose de las secuelas del accidente.',
+        'El contexto pesa tanto como el cartel. La madrugada del 14 al 15 de agosto de 2016, al volver de una actuación en el festival Medusa de Cullera, la banda sufrió un accidente de tráfico cerca de Baeza: Juanca y Chino entraron en coma, Jaime pasó por más de treinta operaciones en la pierna y Pope se fracturó varias costillas. Diez años después, el regreso coincide con De las canciones infinitas, un disco de versiones que se publica el viernes 11 de diciembre con Love of Lesbian, Vetusta Morla, Rozalén, Dani Martín, Sidecars, Zahara y otros reinterpretando su repertorio. La misma semana, los músicos pasaron por La Revuelta para hablar de la vuelta.',
+        'Que tres de los cuatro miembros vuelvan a tocar juntos, y que lo hagan en un pabellón de más de 15.000 personas, mide el tamaño del afecto: el indie español que creció con ellos convierte una despedida en una celebración. El propio grupo ha insistido en que se trata de algo excepcional, sin prometer continuidad, y esa honestidad es parte del encanto. En un calendario lleno de macrofestivales y giras interminables, un único concierto, con entradas que salen a la venta el 16 de diciembre, recuerda que la música en directo también se mide en reencuentros. En este zine lo dibujamos con un submarino que emerge entre olas y focos: porque «los bichos» han despertado.',
+      ],
+      quote: '«Diez años después, tres de los cuatro vuelven al escenario: no es una gira, es un reencuentro.»',
+    },
+    en: {
+      title: 'Supersubmarina return to the stage: one concert, ten years later',
+      deck: 'The Baeza band announces "El despertar de los bichos," a one-off show on March 2, 2027 at Madrid\'s Movistar Arena with Viva Suecia, Lori Meyers, Arde Bogotá, Dani Martín and Zahara; tickets on sale December 16.',
+      body: [
+        'Supersubmarina will return to a stage ten years after the crash that cut their career short. The Baeza band announced on Thursday, December 10, at a press conference at Madrid\'s Movistar Arena, a one-off concert titled Supersubmarina: El despertar de los bichos, to take place on March 2, 2027 at the same venue. Tickets go on sale on Wednesday, December 16 at 10:00 via baila.fm and the Movistar Arena website. This is not a tour: it is one night, presented by the band as a "final bow" to their story.',
+        'The format follows the logic of The Last Waltz, The Band\'s farewell concert that Martin Scorsese turned into a film: the three instrumentalists —Jaime Gandía on guitar, Antonio Cabrera "Pope" on bass and Juan Carlos Gómez "Juanca" on drums— will be the resident band while guests parade under the musical direction of Ricky Falkner. The confirmed list includes Viva Suecia, Lori Meyers, Arde Bogotá, Rufus T. Firefly, Dani Martín, Shinova, Morgan, Anni B. Sweet, Zahara, La M.O.D.A., La Habitación Roja, Sidecars, Ángeles Toledano and Iván Ferreiro. Singer José Marín "Chino" will watch from the front row, still recovering from the aftermath of the crash.',
+        'The context weighs as much as the bill. In the early hours of August 14-15, 2016, on the way back from a show at the Medusa festival in Cullera, the band suffered a traffic accident near Baeza: Juanca and Chino fell into comas, Jaime underwent more than thirty leg operations and Pope broke several ribs. Ten years on, the return coincides with De las canciones infinitas, a tribute album out Friday, December 11, with Love of Lesbian, Vetusta Morla, Rozalén, Dani Martín, Sidecars, Zahara and others reworking their catalogue. That same week, the musicians appeared on La Revuelta to talk about coming back.',
+        'That three of the four members will play together again, and that they will do it in a venue of more than 15,000 people, measures the scale of the affection: the Spanish indie scene that grew up with them turns a farewell into a celebration. The band has insisted this is something exceptional, without promising more, and that honesty is part of the appeal. In a calendar packed with mega-festivals and endless tours, a single concert, with tickets going on sale on December 16, is a reminder that live music is also measured in reunions. In this zine we draw it with a submarine surfacing among waves and spotlights: because "the bugs" have woken up.',
+      ],
+      quote: '"Ten years on, three of the four return to the stage: this is not a tour, it\'s a reunion."',
+    },
+  },
+  {
     slug: 'caballero-siete-reinos-t2-febrero-2027',
     category: 'series',
     motif: 'espada',
@@ -955,6 +1045,13 @@ export const CULTURA_AGENDA: AgendaEvent[] = [
     url: 'https://press-spain.max.com/post/la-segunda-temporada-de-la-serie-dramatica-original-de-hbo-el-ca',
   },
   {
+    name: 'Supersubmarina · El despertar de los bichos',
+    kanji: '潜',
+    place: 'Madrid · Movistar Arena',
+    window: { es: '2 MAR 2027 · entradas 16 dic', en: 'MAR 2, 2027 · tickets Dec 16' },
+    url: 'https://www.movistararena.es/programacion/evento/supersubmarina-el-despertar-de-los-bichos',
+  },
+  {
     name: 'Vetusta Morla · SanSan Festival',
     kanji: '亀',
     place: 'Benicàssim · SanSan',
@@ -1023,6 +1120,8 @@ export const CULTURA_UI = {
       'En nombre de otro · ya en Netflix',
       'El caballero de los Siete Reinos · 22 feb',
       'Bilbao BBK Live · The xx y Pixies',
+      'Cartas de Estado · Oso de Oro en salas',
+      'Supersubmarina · 2 mar en Madrid',
       'Canela Party · 20 aniversario',
       'Goya 2027 · Carmen Machi presentará',
       'La bola negra · 11 Critics Choice',
@@ -1086,6 +1185,8 @@ export const CULTURA_UI = {
       'En nombre de otro · now on Netflix',
       'The Knight of the Seven Kingdoms · Feb 22',
       'Bilbao BBK Live · The xx & Pixies',
+      'Cartas de Estado · Golden Bear in cinemas',
+      'Supersubmarina · Mar 2 in Madrid',
       'Canela Party · 20th anniversary',
       'Goya 2027 · Carmen Machi to host',
       'La bola negra · 11 Critics Choice',

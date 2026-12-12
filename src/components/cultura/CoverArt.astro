@@ -600,6 +600,87 @@ const crowd = [62, 94, 126, 158, 190, 222, 254, 286, 318, 350];
     </g>
   )}
 
+  {motif === 'teatro' && (
+    <g>
+      <path d="M0 6 L400 6 L400 34 Q200 68 0 34 Z" fill="#e8402a" stroke="#1c1712" stroke-width="5" />
+      {[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11].map((i) => (
+        <path d={`M${i * 34} ${34 + (i % 2) * 2} Q${i * 34 + 17} ${56 + (i % 2) * 2} ${i * 34 + 34} ${34 + (i % 2) * 2}`} fill="none" stroke="#1c1712" stroke-width="3" />
+      ))}
+      <path d="M0 30 C48 74 32 150 58 216 L0 216 Z" fill="#e8402a" stroke="#1c1712" stroke-width="5" />
+      <path d="M400 30 C352 74 368 150 342 216 L400 216 Z" fill="#e8402a" stroke="#1c1712" stroke-width="5" />
+      <path d="M16 44 C44 92 34 158 40 208" fill="none" stroke="#1c1712" stroke-width="2" opacity="0.45" />
+      <path d="M384 44 C356 92 366 158 360 208" fill="none" stroke="#1c1712" stroke-width="2" opacity="0.45" />
+      <path d="M120 40 L96 216 L304 216 Z" fill="#ffb703" opacity="0.2" />
+      <rect x="184" y="30" width="32" height="14" fill="#1c1712" />
+      <ellipse cx="200" cy="47" rx="15" ry="8" fill="#ffb703" stroke="#1c1712" stroke-width="4" />
+      <path d="M200 55 L200 62" stroke="#1c1712" stroke-width="3" />
+      <g transform="rotate(-10 96 92)">
+        <rect x="68" y="74" width="56" height="38" fill="#ffb703" stroke="#1c1712" stroke-width="4" />
+        <path d="M68 74 L96 96 L124 74" fill="none" stroke="#1c1712" stroke-width="3" />
+        <circle cx="96" cy="96" r="5" fill="#e8402a" stroke="#1c1712" stroke-width="2" />
+      </g>
+      <g transform="rotate(8 130 138)">
+        <rect x="104" y="120" width="50" height="34" fill="#fbf5e6" stroke="#1c1712" stroke-width="4" />
+        <path d="M104 120 L129 139 L154 120" fill="none" stroke="#1c1712" stroke-width="3" />
+        <circle cx="129" cy="139" r="4" fill="#e8402a" stroke="#1c1712" stroke-width="2" />
+      </g>
+      <g transform="rotate(6 300 88)">
+        <rect x="274" y="72" width="52" height="34" fill="#ffb703" stroke="#1c1712" stroke-width="4" />
+        <path d="M274 72 L300 92 L326 72" fill="none" stroke="#1c1712" stroke-width="3" />
+        <circle cx="300" cy="92" r="4" fill="#e8402a" stroke="#1c1712" stroke-width="2" />
+      </g>
+      <rect x="238" y="198" width="72" height="18" fill="#1c1712" />
+      <path d="M238 198 L310 198" stroke="#ffb703" stroke-width="3" opacity="0.5" />
+      <ellipse cx="274" cy="170" rx="22" ry="26" fill="#ffb703" stroke="#1c1712" stroke-width="4" />
+      <circle cx="274" cy="140" r="14" fill="#ffb703" stroke="#1c1712" stroke-width="4" />
+      <circle cx="263" cy="129" r="6" fill="#ffb703" stroke="#1c1712" stroke-width="3" />
+      <circle cx="285" cy="129" r="6" fill="#ffb703" stroke="#1c1712" stroke-width="3" />
+      <circle cx="269" cy="139" r="2.2" fill="#1c1712" />
+      <circle cx="279" cy="139" r="2.2" fill="#1c1712" />
+      <ellipse cx="274" cy="146" rx="5" ry="3.5" fill="#1c1712" />
+      <path d="M255 168 L244 178 M293 168 L304 178" stroke="#1c1712" stroke-width="4" stroke-linecap="round" />
+      <path d="M262 196 L262 198 M286 196 L286 198" stroke="#1c1712" stroke-width="4" />
+      <path d="M60 32 l4 9 l9 4 l-9 4 l-4 9 l-4 -9 l-9 -4 l9 -4 Z" fill="#ff2e88" stroke="#1c1712" stroke-width="3" />
+      <path d="M360 112 l4 9 l9 4 l-9 4 l-4 9 l-4 -9 l-9 -4 l9 -4 Z" fill="#2b44ff" stroke="#1c1712" stroke-width="3" />
+      <path d="M0 216 L400 216" stroke="#1c1712" stroke-width="5" />
+      <text x="24" y="46" font-family="'Zen Kaku Gothic New', sans-serif" font-weight="900" font-size="26" fill="#fbf5e6">封</text>
+    </g>
+  )}
+
+  {motif === 'submarino' && (
+    <g>
+      <path d="M58 18 L24 170 L128 170 Z" fill="#ff2e88" opacity="0.16" />
+      <path d="M342 18 L286 170 L390 170 Z" fill="#2b44ff" opacity="0.14" />
+      <g transform="rotate(-3 300 46)">
+        <rect x="248" y="30" width="116" height="30" fill="#fbf5e6" stroke="#1c1712" stroke-width="4" />
+        <text x="306" y="52" text-anchor="middle" font-family="'Archivo Black', sans-serif" font-size="15" fill="#1c1712">SUPERSUB · 2027</text>
+      </g>
+      <path d="M150 100 L150 60 L178 60 L178 74" fill="none" stroke="#1c1712" stroke-width="8" />
+      <ellipse cx="180" cy="76" rx="7" ry="5" fill="#ffb703" stroke="#1c1712" stroke-width="3" />
+      <rect x="124" y="94" width="52" height="30" fill="#ffb703" stroke="#1c1712" stroke-width="5" />
+      <ellipse cx="150" cy="152" rx="98" ry="44" fill="#ffb703" stroke="#1c1712" stroke-width="6" />
+      <ellipse cx="150" cy="152" rx="98" ry="44" fill={`url(#ht-${uid})`} opacity="0.35" />
+      {[100, 130, 160, 190].map((x) => (
+        <g>
+          <circle cx={x} cy="152" r="9" fill="#fbf5e6" stroke="#1c1712" stroke-width="3" />
+          <circle cx={x - 3} cy="149" r="2.6" fill="#2b44ff" />
+        </g>
+      ))}
+      <path d="M244 152 L262 134 M244 152 L262 170" stroke="#1c1712" stroke-width="5" />
+      <circle cx="246" cy="152" r="6" fill="#e8402a" stroke="#1c1712" stroke-width="3" />
+      <path d="M0 188 L400 188" stroke="#2b44ff" stroke-width="4" opacity="0.55" />
+      <path d="M14 208 C50 192 90 224 130 208 C170 192 210 224 250 208 C290 192 330 224 386 208" fill="none" stroke="#2b44ff" stroke-width="5" />
+      <path d="M14 228 C50 212 90 244 130 228 C170 212 210 244 250 228 C290 212 330 244 386 228" fill="none" stroke="#1c1712" stroke-width="4" opacity="0.55" />
+      <path d="M14 244 C50 228 90 260 130 244 C170 228 210 260 250 244 C290 228 330 260 386 244" fill="none" stroke="#2b44ff" stroke-width="4" opacity="0.4" />
+      {[{ x: 236, y: 104, r: 6 }, { x: 254, y: 84, r: 4 }, { x: 266, y: 66, r: 3 }].map((b) => (
+        <circle cx={b.x} cy={b.y} r={b.r} fill="none" stroke="#2b44ff" stroke-width="3" opacity="0.75" />
+      ))}
+      <path d="M300 112 l5 12 l12 5 l-12 5 l-5 12 l-5 -12 l-12 -5 l12 -5 Z" fill="#ff2e88" stroke="#1c1712" stroke-width="3" />
+      <path d="M78 108 C90 90 114 82 138 86" fill="none" stroke="#fbf5e6" stroke-width="5" stroke-linecap="round" opacity="0.6" />
+      <text x="24" y="46" font-family="'Zen Kaku Gothic New', sans-serif" font-weight="900" font-size="26" fill="#1c1712">潜</text>
+    </g>
+  )}
+
   <g transform="translate(324,166) scale(0.3)">
     <MangaKid uid={`stamp-${uid}`} />
   </g>
