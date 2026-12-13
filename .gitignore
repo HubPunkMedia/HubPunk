@@ -3,6 +3,10 @@ dist/
 # generated types
 .astro/
 
+# JPG derivados de las tiras (los genera prepare-images en el build)
+public/images/comic/*.jpg
+public/images/comic-cultura/*.jpg
+
 # dependencies
 node_modules/
 
