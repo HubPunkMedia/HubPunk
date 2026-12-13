@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-13",
+  "quote": {
+    "es": "El propósito de la computación es la comprensión, no los números.",
+    "en": "The purpose of computing is insight, not numbers.",
+    "author": "Richard Hamming",
+    "source": "https://en.wikiquote.org/wiki/Richard_Hamming"
+  },
+  "events": [
+    {
+      "year": 1816,
+      "es": "Nace en Lenthe (Reino de Hannover) Ernst Werner von Siemens, ingeniero eléctrico e industrial fundador del conglomerado Siemens; inventó el tranvía eléctrico, el trolebús y la locomotora eléctrica, y su dinamo sentó las bases de la electrotecnia moderna. La unidad del SI de conductancia eléctrica, el siemens, lleva su nombre.",
+      "en": "Ernst Werner von Siemens is born in Lenthe (Kingdom of Hanover), the electrical engineer and industrialist who founded the Siemens conglomerate; he invented the electric tram, the trolleybus and the electric locomotive, and his dynamo laid the foundations of modern electrical engineering. The SI unit of electrical conductance, the siemens, bears his name.",
+      "source": "https://en.wikipedia.org/wiki/Werner_von_Siemens"
+    },
+    {
+      "year": 1923,
+      "es": "Nace en Indianápolis el físico teórico Philip W. Anderson, premio Nobel de Física en 1977 por sus trabajos sobre la estructura electrónica de los sistemas magnéticos y desordenados; acuñó el concepto de localización de Anderson y el lema «more is different».",
+      "en": "Theoretical physicist Philip W. Anderson is born in Indianapolis; he shared the 1977 Nobel Prize in Physics for his work on the electronic structure of magnetic and disordered systems, and coined Anderson localization and the motto \"more is different\".",
+      "source": "https://en.wikipedia.org/wiki/Philip_W._Anderson"
+    },
+    {
+      "year": 1962,
+      "es": "La NASA lanza Relay 1 con un cohete Delta B desde Cabo Cañaveral: el primer satélite de comunicaciones con repetidor activo en órbita, que después realizó las primeras transmisiones estadounidenses de televisión a través del océano Pacífico.",
+      "en": "NASA launches Relay 1 on a Delta B rocket from Cape Canaveral: the first active-repeater communications satellite in orbit, which later carried the first American television transmissions across the Pacific Ocean.",
+      "source": "https://en.wikipedia.org/wiki/Relay_program"
+    },
+    {
+      "year": 2004,
+      "es": "Muere en Cambridge el científico de la computación británico David Wheeler, pionero de EDSAC y creador del concepto de subrutina (el «salto de Wheeler»); miembro de la Royal Society y figura clave del Laboratorio de Computación de Cambridge.",
+      "en": "British computer scientist David Wheeler dies in Cambridge; an EDSAC pioneer and creator of the subroutine concept (the \"Wheeler jump\"), Fellow of the Royal Society and a key figure of the Cambridge Computer Laboratory.",
+      "source": "https://en.wikipedia.org/wiki/David_Wheeler_(computer_scientist)"
+    }
+  ],
+  "comic": {
+    "es": [
+      "/images/comic/2026-12-13-es-1.png",
+      "/images/comic/2026-12-13-es-2.png",
+      "/images/comic/2026-12-13-es-3.png"
+    ],
+    "en": [
+      "/images/comic/2026-12-13-en-1.png",
+      "/images/comic/2026-12-13-en-2.png",
+      "/images/comic/2026-12-13-en-3.png"
+    ],
+    "altEs": "Viñeta de tres paneles en el AIT: El Director anuncia «Sobra presupuesto. Gástalo hoy.» y Dr. Punkarra pregunta «¿Todo? ¿Hoy mismo?»; en el laboratorio, junto a una caja gigante rotulada AIT-3000, Punkarra explica «Llegó el láser gigante.» y El Director pregunta «¿Para investigación?»; en el tercer panel Punkarra usa el láser para abrir más cajas diciendo «Para abrir las cajas.» y El Director, encantado, remata «Eso también es ciencia.»",
+    "altEn": "Three-panel strip at the AIT: the Director announces \"Budget left. Spend it today.\" and Dr. Punkarra asks \"All of it? Today?\"; in the lab, next to a giant crate labelled AIT-3000, Punkarra explains \"The giant laser arrived.\" and the Director asks \"For research?\"; in the third panel Punkarra uses the laser to open more boxes saying \"For opening the boxes.\" and the Director, delighted, concludes \"That's science too.\""
+  }
+}
