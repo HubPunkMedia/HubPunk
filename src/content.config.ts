@@ -53,6 +53,14 @@ const daily = defineCollection({
       altEs: z.string(),
       altEn: z.string(),
     }),
+    comicCultura: z
+      .object({
+        es: z.array(z.string()).length(3),
+        en: z.array(z.string()).length(3),
+        altEs: z.string(),
+        altEn: z.string(),
+      })
+      .optional(),
   }),
 });
 

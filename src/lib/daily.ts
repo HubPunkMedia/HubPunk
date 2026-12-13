@@ -15,6 +15,11 @@ export async function allDaily(): Promise<DailyEntry[]> {
   return entries.sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
 }
 
+export async function latestCulturaComic(): Promise<DailyEntry['data']['comicCultura'] | undefined> {
+  const entries = await allDaily();
+  return entries.find((e) => e.data.comicCultura)?.data.comicCultura;
+}
+
 export function comicArchivePath(lang: Locale): string {
   return `/${lang}/${lang === 'es' ? 'vinetas' : 'comics'}/`;
 }

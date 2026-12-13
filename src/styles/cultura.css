@@ -1047,3 +1047,31 @@ body.cultura-article .back-kid {
     animation: none;
   }
 }
+
+/* Daily culture strip: HombrePlaneta + IndiXoXo */
+body.cultura .cc-section {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 2.5rem 1.25rem 0;
+}
+body.cultura .cultura-comic {
+  margin: 1.2rem 0 0;
+}
+body.cultura .cultura-comic .cc-panels {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 6px;
+  background: var(--ink);
+  border: 3px solid var(--ink);
+}
+body.cultura .cultura-comic .cc-panels img {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: #fff;
+}
+@media (max-width: 720px) {
+  body.cultura .cultura-comic .cc-panels {
+    grid-template-columns: 1fr;
+  }
+}

@@ -63,11 +63,43 @@ No toca artículos de noticias ni entradas diarias anteriores.
 - Verifica que el texto renderizado en la imagen coincide exactamente con el guion;
   si sale mal escrito, regenera esa versión.
 
+## 4bis. Viñeta de cultura (`comicCultura`): HombrePlaneta e IndiXoXo
+
+- SEGUNDA tira diaria, publicada en la sección de cultura (`/es/cultura/` y `/en/cultura/`),
+  el mismo día que la tira principal. Campo OPCIONAL del JSON diario: si una ejecución no
+  puede producirla, omite el campo (la página oculta el bloque y conserva la última tira).
+- Mismo formato: 3 paneles por idioma, PNG de 1280x1024 sin borde de panel:
+  `public/images/comic-cultura/<YYYY-MM-DD>-es-1.png` … `-es-3.png` y `-en-1.png` … `-en-3.png`
+  (6 imágenes). Los arrays `comicCultura.es` / `comicCultura.en` listan las 3 rutas en orden;
+  `altEs` / `altEn` describen la viñeta y el chiste.
+- Referencias OBLIGATORIAS en CADA panel: `public/brand/hombreplaneta.png` (HombrePlaneta:
+  flequillo negro desgreñado, gafas redondas negras, camiseta negra con planeta anillado,
+  vaqueros grises, zapatillas blancas, media sonrisa de suficiencia) y
+  `public/brand/indixoxo.png` (IndiXoXo: bob rosa lila con flequillo, camiseta crema con
+  casete, auriculares amarillos al cuello, tote con chapas, pantalón negro ancho, botas
+  rojas). Diseño idéntico entre paneles y entre tiras; prohibido cambiar pelo, ropa o rasgos.
+- Dinámica FIJA: HombrePlaneta es fan ultra de **Los Planetas** y **Alcalá Norte** y un pureta
+  musical; IndiXoXo tiene una visión mucho más amplia del panorama musical y le propone
+  grupos o estilos de cualquier parte; él responde con una salida pureta (Granada, Alcalá,
+  Los Planetas, Alcalá Norte, vinilo, «eso no es indie»…); ella termina SIEMPRE frustrada
+  (facepalm, ojos en blanco, brazos cruzados). En el fondo le gusta él: en la última viñeta
+  puede aparecer un corazoncito o una mirada tierna, pero el remate del chiste es su
+  frustración. Humor blanco.
+- Escenarios rotatorios: tienda de discos, bar de conciertos, recinto de festival, sala de
+  ensayo, feria de vinilos, salón con tocadiscos. Carteles y rótulos SIN texto legible.
+- Se pueden nombrar grupos reales como referencia musical (Los Planetas, Alcalá Norte…);
+  NUNCA personas reales como personajes.
+- Globos ≤ 6 palabras, MAYÚSCULAS, tildes correctas (ALCALÁ lleva tilde en la Á);
+  verifica con Read el texto renderizado y regenera el panel que salga mal.
+- Temas: lee `COMIC_IDEAS_CULTURA.md`; la primera línea `- [ ]` de «Pendientes» es el tema
+  de hoy (ES y EN); muévela a «Usadas» como `- [x] <YYYY-MM-DD> — <tema>` en el mismo commit.
+  Sin pendientes, inventa un tema respetando la dinámica fija. No borres ni reordenes el resto.
+
 ## 5. Verificación antes del commit
 
 - El JSON valida contra el esquema; `npm ci && npm run build` sin errores.
 - Ningún artículo, entrada diaria anterior, componente o estilo modificado.
-- Las dos imágenes existen y pesan > 0.
+- Las 12 imágenes del día (6 de la tira principal + 6 de la tira de cultura) existen y pesan > 0.
 
 ## 6. Commit y push
 
