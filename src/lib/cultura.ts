@@ -36,6 +36,100 @@ export const CULTURA_CATEGORY_META: Record<
 
 export const CULTURA_ARTICLES: CulturaArticle[] = [
   {
+    slug: 'salen-las-lobas-trap-seminci',
+    category: 'cine',
+    motif: 'lobas',
+    kanji: '狼',
+    date: '2026-12-13',
+    sources: [
+      {
+        title: 'El País — Crítica de Salen las lobas: gruesa denuncia del sistema de internamiento de menores',
+        url: 'https://elpais.com/cultura/cine/2026-12-11/salen-las-lobas-gruesa-denuncia-del-sistema-de-internamiento-de-menores.html',
+      },
+      {
+        title: 'ABC — Crítica de Salen las lobas: música de encierro y libertad',
+        url: 'https://www.abc.es/play/cine/critica-salen-lobas-musica-encierro-libertad-20261210185743-nt.html',
+      },
+      {
+        title: 'Fotogramas — La premiada película española sobre un caso real con actrices captadas en castings callejeros',
+        url: 'https://www.fotogramas.es/peliculas-criticas/a74673141/salen-las-lobas-critica-pelicula-opinion/',
+      },
+      {
+        title: 'Cinerama — Estrenos del viernes 11 de diciembre: Salen las lobas, Gurú, Dos + Dos, Cartas de Estado',
+        url: 'https://cinerama.es/estrenos-cine-11-de-diciembre-2026/',
+      },
+      {
+        title: 'Seminci — Premios 2026: Premio Seminci Joven para Salen las lobas',
+        url: 'https://www.seminci.com/premios-2026/',
+      },
+    ],
+    es: {
+      title: 'Salen las lobas: el debut de Claudia Estrada convierte un centro de menores en un escenario de trap',
+      deck: 'La ópera prima de la valenciana Claudia Estrada Tarascó, inspirada en la reclusión de su hermana Valeria —que se interpreta a sí misma—, llega a las salas el 11 de diciembre con los premios Seminci Joven y del Público de Punto de Encuentro bajo el brazo.',
+      body: [
+        'Salen las lobas llegó el viernes 11 de diciembre a los cines españoles con una historia que no se inventa: Claudia Estrada Tarascó debuta en el largometraje contando lo que vivió su hermana Valeria, internada con 14 años tras ser denunciada por su padre y recluida hasta la mayoría de edad. La película, de 85 minutos, se presentó en la Seminci de Valladolid, donde se llevó el Premio Seminci Joven y el Premio del Público de la sección Punto de Encuentro. Lo hace, además, con un gesto poco habitual: Valeria Estrada se interpreta a sí misma.',
+        'La ficción sigue a Luna, una adolescente de quince años acusada por su padre de malos tratos y enviada a un centro de internamiento juvenil. Allí conoce a Yanira, Rocío y Melissa, tres internas con las que forma una amistad y, sobre todo, un grupo: Las Lobas. Cuando descubren su talento para la música, las cuatro se ponen un objetivo concreto, casi imposible: llegar a un concurso de trap en Barcelona. El reparto lo completan Houda Marrouch Laamarti, Nessa Badji, Sara Martínez, Alex Brendemühl como el padre y Viví Lépori como la tutora.',
+        'El detalle que más ha llamado la atención no es solo el tema, sino cómo se rueda: buena parte de las intérpretes son actrices accidentales, captadas en castings de calle o vinculadas a la música urbana, y la directora evita el cliché del centro penitenciario siniestro para mirar a las chicas de frente. La crítica llega dividida. El País habla de «un volcán en erupción de credibilidad situacional» y aplaude el trabajo de Valeria, pero reprocha que la tesis quede cerrada y sin matices; ABC le da cuatro estrellas y la resume como «música de encierro y libertad»; Fotogramas destaca «la valentía de Valeria al interpretar su propia historia».',
+        'Que una ópera prima española sobre justicia juvenil llegue a las salas en plena temporada de franquicias ya es noticia; que lo haga con el trap como vía de escape y con su protagonista real en pantalla, todavía más. La película no resuelve el debate, pero lo pone encima de la mesa con nombres, canciones y grietas concretas. En este zine la dibujamos con una luna, cuatro chicas y una barandilla: porque a veces la libertad empieza por una maqueta.',
+      ],
+      quote: '«No es una historia basada en hechos reales: es la historia de su hermana, interpretada por ella misma.»',
+    },
+    en: {
+      title: "Salen las lobas: Claudia Estrada's debut turns a juvenile centre into a trap stage",
+      deck: "The debut feature by Valencian director Claudia Estrada Tarascó, inspired by the detention of her sister Valeria —who plays herself—, opens in Spanish cinemas on December 11 with the Seminci Joven and Punto de Encuentro Audience Awards.",
+      body: [
+        'Salen las lobas reached Spanish cinemas on Friday, December 11 with a story that is not invented: Claudia Estrada Tarascó makes her feature debut telling what her sister Valeria lived through, sent to a juvenile centre at 14 after her father reported her and held until she came of age. The 85-minute film screened at the Seminci festival in Valladolid, where it won the Seminci Joven Award and the Audience Award in the Punto de Encuentro section. It does so with an unusual gesture: Valeria Estrada plays herself.',
+        'The fiction follows Luna, a fifteen-year-old accused by her father of abuse and sent to a juvenile detention centre. There she meets Yanira, Rocío and Melissa, three inmates with whom she forms a friendship and, above all, a group: Las Lobas. When they discover their talent for music, the four set themselves a concrete, almost impossible goal: to reach a trap contest in Barcelona. The cast is completed by Houda Marrouch Laamarti, Nessa Badji, Sara Martínez, Alex Brendemühl as the father and Viví Lépori as the tutor.',
+        'The detail that has drawn most attention is not only the subject but how it is shot: many of the performers are accidental actresses, found in street castings or linked to urban music, and the director avoids the cliché of the sinister prison to look the girls in the eye. Reviews are split. El País calls it "a volcano of situational credibility" and praises Valeria\'s work but faults a thesis that stays closed and unshaded; ABC gives it four stars and sums it up as "music of confinement and freedom"; Fotogramas highlights "Valeria\'s courage in playing her own story."',
+        'That a Spanish debut about juvenile justice reaches theatres in the middle of franchise season is already news; that it does so with trap as a way out and its real protagonist on screen, even more so. The film does not settle the debate, but it puts it on the table with names, songs and concrete cracks. In this zine we draw it with a moon, four girls and a railing: because sometimes freedom starts with a demo.',
+      ],
+      quote: '"This is not a story based on real events: it is her sister\'s story, played by herself."',
+    },
+  },
+  {
+    slug: 'iron-maiden-burning-ambition-movistar',
+    category: 'rock',
+    motif: 'maiden',
+    kanji: '鉄',
+    date: '2026-12-13',
+    sources: [
+      {
+        title: 'Movistar Plus+ — 50 años de Iron Maiden (ficha oficial)',
+        url: 'https://www.movistarplus.es/documentales/50-anos-de-iron-maiden/ficha?tipo=E&id=4351767',
+      },
+      {
+        title: 'AS / MeriStation — Qué ver el fin de semana del 11 al 13 de diciembre en Netflix, HBO Max, Movistar Plus+ y resto de plataformas',
+        url: 'https://as.com/meristation/series/que-ver-el-fin-de-semana-del-11-al-13-de-diciembre-en-netflix-disney-prime-video-hbo-max-y-resto-de-plataformas-f202612-n/',
+      },
+      {
+        title: 'FilmAffinity — Iron Maiden: Burning Ambition (2026)',
+        url: 'https://www.filmaffinity.com/es/film815920.html',
+      },
+    ],
+    es: {
+      title: 'Iron Maiden cumplen 50 años en pantalla: Burning Ambition llega a Movistar Plus+',
+      deck: 'El documental de Malcolm Venville repasa medio siglo de la banda, de los pubs del East End en 1975 a los estadios, con la última entrevista filmada de Paul Di’Anno, animaciones de Eddie y admiradores como Javier Bardem y Lars Ulrich. Ya disponible en Movistar Plus+.',
+      body: [
+        'Iron Maiden: Burning Ambition, titulado en España 50 años de Iron Maiden, ya está disponible en Movistar Plus+ desde el sábado 12 de diciembre, después de su paso por cines en mayo. Dirigido por Malcolm Venville (Churchill y la guerra) y escrito por David Teague, el documental de 106 minutos reconstruye cronológicamente medio siglo de una de las bandas más influyentes del heavy metal, desde sus inicios en los pubs del este de Londres en 1975 hasta los conciertos multitudinarios.',
+        'La película combina entrevistas con miembros presentes y pasados, material de archivo y secuencias animadas protagonizadas por Eddie, la mascota del grupo. Entre los testimonios destaca la última entrevista filmada con Paul Di’Anno, cantante de los dos primeros discos, fallecido en 2024. También aparecen admiradores como Javier Bardem, Lars Ulrich (Metallica) y Chuck D (Public Enemy), además de Tom Morello, Scott Ian y Gene Simmons, según la ficha del filme.',
+        'Producido por Universal Pictures Content Group y estrenado en salas de forma limitada en mayo —el 15 de mayo en España—, el documental se presenta como una celebración de la perseverancia: la identidad inconfundible de la banda, la fidelidad de sus seguidores y una carrera que convirtió la épica en método. La acogida crítica fue positiva; Empire lo describió como «un documental lleno de energía que recorre con maestría cincuenta años repletos de acción», y Rolling Stone subrayó que no intenta justificar a Iron Maiden sino mostrar lo que es.',
+        'Que una banda de metal con medio siglo de historia ocupe la portada de un documental en plataforma dice algo del apetito por las historias de largo recorrido: no hace falta un estreno nuevo para volver a mirar. Y para una generación que creció con Eddie en las carpetas, el reencuentro tiene algo de ritual. En este zine lo dibujamos con una calavera, un 50 y un rayo: porque el heavy metal también se hereda.',
+      ],
+      quote: '«Cincuenta años, una mascota y un legado: Iron Maiden no necesita justificarse.»',
+    },
+    en: {
+      title: 'Iron Maiden turn 50 on screen: Burning Ambition arrives on Movistar Plus+',
+      deck: "Malcolm Venville's documentary traces half a century of the band, from East End pubs in 1975 to stadiums, with Paul Di'Anno's final filmed interview, Eddie animations and fans such as Javier Bardem and Lars Ulrich. Now available on Movistar Plus+.",
+      body: [
+        "Iron Maiden: Burning Ambition, titled 50 años de Iron Maiden in Spain, is now available on Movistar Plus+ since Saturday, December 12, after its theatrical run in May. Directed by Malcolm Venville (Churchill at War) and written by David Teague, the 106-minute documentary reconstructs chronologically half a century of one of heavy metal's most influential bands, from their beginnings in East London pubs in 1975 to arena shows.",
+        "The film mixes interviews with present and past members, archive material and animated sequences starring Eddie, the band's mascot. Among the testimonies is the last filmed interview with Paul Di'Anno, singer on the first two albums, who died in 2024. Also appearing are admirers such as Javier Bardem, Lars Ulrich (Metallica) and Chuck D (Public Enemy), plus Tom Morello, Scott Ian and Gene Simmons, according to the film's credits.",
+        'Produced by Universal Pictures Content Group and released in cinemas on a limited basis in May —May 15 in Spain—, the documentary presents itself as a celebration of perseverance: the band\'s unmistakable identity, the loyalty of its fans and a career that turned the epic into a method. Reviews were positive; Empire called it "an energetic documentary that masterfully covers fifty action-packed years," and Rolling Stone stressed that it does not try to justify Iron Maiden but to show what it is.',
+        "That a metal band with half a century of history takes over a streaming documentary says something about the appetite for long-haul stories: you don't need a new release to look again. And for a generation that grew up with Eddie on their school folders, the reunion has something of a ritual. In this zine we draw it with a skull, a 50 and a lightning bolt: because heavy metal is also inherited.",
+      ],
+      quote: '"Fifty years, one mascot and a legacy: Iron Maiden doesn\'t need to justify itself."',
+    },
+  },
+  {
     slug: 'cartas-de-estado-oso-de-oro-berlin',
     category: 'cine',
     motif: 'teatro',
@@ -564,8 +658,16 @@ export const CULTURA_ARTICLES: CulturaArticle[] = [
     category: 'tv',
     motif: 'late',
     kanji: '夜',
-    date: '2026-12-04',
+    date: '2026-12-12',
     sources: [
+      {
+        title: 'FormulaTV — Audiencias del jueves 10 de diciembre: El Hormiguero (15,2%) doblega a La Revuelta con Arguiñano',
+        url: 'https://www.formulatv.com/noticias/audiencias-jueves-10-diciembre-perro-andaluz-138956/',
+      },
+      {
+        title: 'Barlovento Comunicación — Audiencias 10 de diciembre 2026',
+        url: 'https://barloventocomunicacion.es/audiencias-diarias/audiencias-10-de-diciembre-2026/',
+      },
       {
         title: 'elDiario.es Vertele — Audiencias del jueves 3 de diciembre: El Hormiguero cierra su mejor semana del curso',
         url: 'https://www.eldiario.es/vertele/audiencias-tv/jueves-3-diciembre-2026-hormiguero-cierra-triunfo-mejor-semana-curso-tierras-no-aprovecha-despues-antena-3_1_13716086.html',
@@ -581,23 +683,23 @@ export const CULTURA_ARTICLES: CulturaArticle[] = [
     ],
     es: {
       title: 'El Hormiguero contra La Revuelta: la guerra del access ya se cuenta en directo',
-      deck: 'Marc Márquez lleva a Antena 3 al 16,5% el jueves 3; Broncano responde con un papel arrancado de una agenda y los datos de noviembre. El access prime time es el último campo de batalla de la tele en abierto.',
+      deck: 'Karlos Arguiñano lleva a El Hormiguero al 15,2% el jueves 10 y Marc Márquez firmó el techo del curso (16,5%) el día 3; enfrente, La Revuelta responde con Supersubmarina y un papel arrancado de una agenda. El access prime time es el último campo de batalla de la tele en abierto.',
       body: [
-        'El jueves 3 de diciembre El Hormiguero firmó un 16,5% de cuota y 1.997.000 espectadores con Marc Márquez, en su primera entrevista tras anunciar su retirada después de octavo título de MotoGP. Fue la tercera emisión más vista de la temporada y la tercera noche consecutiva de victoria, cerrando la mejor semana del curso —y desde febrero— del programa de Pablo Motos. Enfrente, La Revuelta se quedó en un 12,1% y 1.461.000 con Carmen Machi, y Horizonte (Cuatro) aguantó tercero con un 11,1% y 1.377.000.',
-        'La semana había empezado al revés: el lunes 30 de noviembre La Revuelta ganó con la reacción de Broncano a las elecciones del 29N, y el martes 1 El Hormiguero respondió con un 15,5% y 1.896.000 (Pablo Chiapella y Salva Reina). Los techos de la temporada siguen siendo políticos: Feijóo el 11 de noviembre (19%, 2.455.000) y Ayuso el 2 de diciembre (17,3%, 2.246.000). La política pone el récord; el entretenimiento pelea cada noche por el suelo.',
+        'El access prime time sigue con el contador encendido. El jueves 10 de diciembre El Hormiguero firmó un 15,2% y 1.818.000 espectadores con Karlos Arguiñano, muy por delante de La Revuelta, que con Supersubmarina se quedó en un 11,9% y 1.410.000. Una semana antes, el jueves 3, el programa de Pablo Motos había alcanzado su mejor dato del curso con Marc Márquez, en su primera entrevista tras anunciar la retirada: 16,5% y 1.997.000, su tercera emisión más vista de la temporada. Dos noches, una misma tendencia: Motos gana el duelo directo y Broncano convierte cada derrota en contenido.',
+        'La semana del 3 había empezado al revés: el lunes 30 de noviembre La Revuelta ganó con la reacción de Broncano a las elecciones del 29N, y el martes 1 El Hormiguero respondió con un 15,5% y 1.896.000 (Pablo Chiapella y Salva Reina). Los techos de la temporada siguen siendo políticos: Feijóo el 11 de noviembre (19%, 2.455.000) y Ayuso el 2 de diciembre (17,3%, 2.246.000). La política pone el récord; el entretenimiento pelea cada noche por el suelo.',
         'El viernes 4 Broncano convirtió la derrota en contenido: negó en directo que El Hormiguero hubiera sido lo más visto de noviembre y sacó un papel arrancado de una agenda para «desmentirlo». «Voy a dar el dato real. \'El Hormiguero\' tuvo un 12,6% de share y más de 1.700.000 espectadores, muy buena audiencia. Pero nosotros, un 16% y 2 millones de espectadores. Terminamos el año por todo lo alto», afirmó, tras ironizar: «Ganan todos los meses y para dos que no lo hacen». La guerra de audiencias ya es parte del programa.',
-        'Por debajo del titular, la parrilla cruje: Entre tierras (Antena 3) marcó su mínimo histórico con un 8,1% y 584.000 espectadores, y el minuto de oro del día fue para Pasapalabra a las 21:04 (2.601.100, 22,7%). En el total del día Antena 3 mandó con un 14,1% frente al 12,1% de La 1. Dos platós, dos micrófonos y un país entero mirando el contador: el access es lo último que la tele en abierto hace en masa.',
+        'Por debajo del titular, la parrilla cruje: en la noche del 10, El perro andaluz (La 1) se impuso con un 14% frente al 12,5% de GH VIP. El 3 de diciembre el minuto de oro había sido para Pasapalabra a las 21:04 (2.601.100, 22,7%), y aquel día Antena 3 mandó con un 14,1% frente al 12,1% de La 1; el 10, Antena 3 volvió a liderar el día con un 13,4%. Dos platós, dos micrófonos y un país entero mirando el contador: el access es lo último que la tele en abierto hace en masa.',
       ],
       quote: '«16,5% contra 12,1%: el access prime time es el último campo de batalla de la tele en abierto.»',
     },
     en: {
       title: 'El Hormiguero vs La Revuelta: the access-slot war is now told live',
-      deck: 'Marc Márquez drives Antena 3 to 16.5% on Thursday the 3rd; Broncano answers with a page torn from an agenda and November\'s numbers. Access prime time is free-to-air TV\'s last battlefield.',
+      deck: 'Karlos Arguiñano takes El Hormiguero to 15.2% on Thursday the 10th and Marc Márquez set the season\'s ceiling (16.5%) on the 3rd; opposite, La Revuelta answers with Supersubmarina and a page torn from an agenda. Access prime time is free-to-air TV\'s last battlefield.',
       body: [
-        'On Thursday, December 3, El Hormiguero posted a 16.5% share and 1,997,000 viewers with Marc Márquez, in his first interview after announcing his retirement following his eighth MotoGP title. It was the season\'s third most-watched broadcast and a third consecutive nightly win, closing the show\'s best week of the course —and since February. Opposite, La Revuelta settled for 12.1% and 1,461,000 with Carmen Machi, while Horizonte (Cuatro) held third with 11.1% and 1,377,000.',
-        'The week had started the other way round: on Monday, November 30, La Revuelta won with Broncano\'s reaction to the November 29 elections, and on Tuesday the 1st El Hormiguero answered with 15.5% and 1,896,000 (Pablo Chiapella and Salva Reina). The season\'s ceilings remain political: Feijóo on November 11 (19%, 2,455,000) and Ayuso on December 2 (17.3%, 2,246,000). Politics sets the record; entertainment fights for the floor every night.',
+        'Access prime time keeps the counter running. On Thursday, December 10, El Hormiguero posted a 15.2% share and 1,818,000 viewers with Karlos Arguiñano, well ahead of La Revuelta, which with Supersubmarina settled for 11.9% and 1,410,000. A week earlier, on Thursday the 3rd, Pablo Motos\'s show had hit its best figure of the course with Marc Márquez, in his first interview after announcing his retirement: 16.5% and 1,997,000, its third most-watched broadcast of the season. Two nights, one same trend: Motos wins the head-to-head and Broncano turns every defeat into content.',
+        'The week of the 3rd had started the other way round: on Monday, November 30, La Revuelta won with Broncano\'s reaction to the November 29 elections, and on Tuesday the 1st El Hormiguero answered with 15.5% and 1,896,000 (Pablo Chiapella and Salva Reina). The season\'s ceilings remain political: Feijóo on November 11 (19%, 2,455,000) and Ayuso on December 2 (17.3%, 2,246,000). Politics sets the record; entertainment fights for the floor every night.',
         'On Friday the 4th Broncano turned defeat into content: he denied on air that El Hormiguero had been November\'s most-watched show and pulled a page torn from an agenda to "debunk" it. "I\'ll give you the real number. \'El Hormiguero\' had a 12.6% share and over 1,700,000 viewers, a very good audience. But we had 16% and 2 million viewers. We\'re ending the year on a high," he said, after the quip: "They win every month, and the two times they don\'t..." The ratings war is now part of the show.',
-        'Under the headline, the grid creaks: Entre tierras (Antena 3) hit its historic low at 8.1% and 584,000 viewers, and the day\'s golden minute went to Pasapalabra at 21:04 (2,601,100, 22.7%). Across the whole day Antena 3 led with 14.1% against La 1\'s 12.1%. Two studios, two microphones and a whole country watching the counter: access is the last thing free-to-air television still does en masse.',
+        'Under the headline, the grid creaks: on the night of the 10th, El perro andaluz (La 1) led with 14% against GH VIP\'s 12.5%. On December 3 the day\'s golden minute had gone to Pasapalabra at 21:04 (2,601,100, 22.7%), and that day Antena 3 led with 14.1% against La 1\'s 12.1%; on the 10th, Antena 3 led the day again with 13.4%. Two studios, two microphones and a whole country watching the counter: access is the last thing free-to-air television still does en masse.',
       ],
       quote: '"16.5% against 12.1%: access prime time is free-to-air TV\'s last battlefield."',
     },
@@ -1010,6 +1112,13 @@ export const CULTURA_AGENDA: AgendaEvent[] = [
     url: 'https://www.premiosgoya.com/41-edicion/',
   },
   {
+    name: 'Harry Potter · Serie HBO Max',
+    kanji: '杖',
+    place: 'HBO Max · España',
+    window: { es: '25 DIC 2026 · confirmado', en: 'DEC 25, 2026 · confirmed' },
+    url: 'https://www.hbomax.com/es/es',
+  },
+  {
     name: 'La bola negra · Movistar Plus+',
     kanji: '黒',
     place: 'España · Netflix internacional',
@@ -1080,11 +1189,25 @@ export const CULTURA_AGENDA: AgendaEvent[] = [
     url: 'https://www.ticketmaster.es/artist/la-cura-fest-entradas/1414064',
   },
   {
+    name: 'Sónar 2027',
+    kanji: '音',
+    place: 'Barcelona · Fira Gran Via',
+    window: { es: '17–19 JUN 2027 · confirmado', en: 'JUN 17–19, 2027 · confirmed' },
+    url: 'https://sonar.es/es',
+  },
+  {
     name: 'Resurrection Fest 2027',
     kanji: '蘇',
     place: 'Viveiro · A Mariña lucense',
     window: { es: '30 JUN–3 JUL 2027 · confirmado', en: 'JUN 30–JUL 3, 2027 · confirmed' },
     url: 'https://www.resurrectionfest.es/',
+  },
+  {
+    name: 'Mad Cool 2027',
+    kanji: '都',
+    place: 'Madrid',
+    window: { es: '7–10 JUL 2027 · confirmado', en: 'JUL 7–10, 2027 · confirmed' },
+    url: 'https://madcoolfestival.es/',
   },
   {
     name: 'Bilbao BBK Live 2027',
@@ -1117,6 +1240,8 @@ export const CULTURA_UI = {
     heroVertical: 'シネマ・ドラマ・テレビ',
     ticker: [
       'Cine español · récord: 133 M€',
+      'Salen las lobas · debut con premio en Seminci',
+      '50 años de Iron Maiden · ya en Movistar+',
       'En nombre de otro · ya en Netflix',
       'El caballero de los Siete Reinos · 22 feb',
       'Bilbao BBK Live · The xx y Pixies',
@@ -1129,7 +1254,7 @@ export const CULTURA_UI = {
       'Little Barrie · Madrid sold out',
       'Caldas · noir vigués en Disney+',
       'Marusía · la Armada en Telecinco',
-      'El Hormiguero · 16,5% con Márquez',
+      'El Hormiguero · 15,2% con Arguiñano',
       'Broncano · el papel de la agenda',
       'GH VIP 9 · primera expulsión',
       'Benidorm Fest · 18 candidatos',
@@ -1182,6 +1307,8 @@ export const CULTURA_UI = {
     heroVertical: 'シネマ・ドラマ・テレビ',
     ticker: [
       'Spanish cinema · record: €133m',
+      'Salen las lobas · award-winning debut',
+      'Iron Maiden at 50 · now on Movistar+',
       'En nombre de otro · now on Netflix',
       'The Knight of the Seven Kingdoms · Feb 22',
       'Bilbao BBK Live · The xx & Pixies',
@@ -1194,7 +1321,7 @@ export const CULTURA_UI = {
       'Little Barrie · Madrid sold out',
       'Caldas · Vigo noir on Disney+',
       'Marusía · the Navy on Telecinco',
-      'El Hormiguero · 16.5% with Márquez',
+      'El Hormiguero · 15.2% with Arguiñano',
       'Broncano · the agenda paper',
       'GH VIP 9 · first eviction',
       'Benidorm Fest · 18 contenders',
