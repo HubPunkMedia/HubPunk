@@ -18,12 +18,12 @@ en MAYÚSCULAS con tildes correctas.
 ## Pendientes
 
 
-- [ ] **Festival: el grupo japonés.** P1: IndiXoXo señala el cartel del festival: «HOY TOCA UN GRUPO JAPONÉS.» P2: HombrePlaneta: «SI NO ES GRANADA, NO VOY.» P3: IndiXoXo, ojos en blanco, tirándole de la manga: «…PERO VOY CONTIGO.» (6 palabras máx. por globo; el remate es su frustración resignada con cariño.)
-- [ ] **La playlist de dos grupos.** P1: IndiXoXo mira el móvil de él: «TU PLAYLIST: DOS GRUPOS.» P2: HombrePlaneta, orgulloso: «DOS GRUPOS, DOS CIUDADES.» P3: IndiXoXo, facepalm: «QUÉ VIDA MÁS AMPLIA.» (Ironía: la amplitud musical es la de ella, no la de él.)
+- [ ] **Festival: el grupo japonés.** P1: IndiXoXo señala el cartel del festival: «HOY TOCA UN GRUPO JAPONÉS.» P2: HombrePlaneta: «LOS PLANETAS O NADA.» P3: IndiXoXo, ojos en blanco, tirándole de la manga: «…PERO VOY CONTIGO.» (6 palabras máx. por globo; el remate es su frustración resignada con cariño.)
+- [ ] **La playlist de dos grupos.** P1: IndiXoXo mira el móvil de él: «TU PLAYLIST: DOS GRUPOS.» P2: HombrePlaneta, orgulloso: «DOS GRUPOS. MÁS ES RUIDO.» P3: IndiXoXo, facepalm: «QUÉ VIDA MÁS AMPLIA.» (Ironía: la amplitud musical es la de ella, no la de él.)
 - [ ] **El concierto sin nombre.** P1: IndiXoXo: «HAY UN GRUPO NUEVO EN MADRID.» P2: HombrePlaneta: «¿ALCALÁ NORTE? ENTONCES SÍ.» P3: IndiXoXo, brazos cruzados: «NI TE HE DICHO EL NOMBRE.» (Tildes: ALCALÁ lleva tilde en la Á y SÍ en la Í.)
 - [ ] **Feria de vinilos: el mismo disco otra vez.** P1: HombrePlaneta compra un vinilo: «LOS PLANETAS. OTRA VEZ.» P2: IndiXoXo: «YA TIENES ESE DISCO.» P3: Él, abrazando el vinilo: «PERO EN VINILO AZUL.» Ella, ojos en blanco, con corazoncito: «PURETA HASTA EN EL COLOR.» (Cuatro globos repartidos: P3 lleva el de él y el de ella.)
-- [ ] **Karaoke imposible.** P1: IndiXoXo le pasa el micro: «CANTA ALGO QUE NO SEA GRANADA.» P2: HombrePlaneta, micro colgando: «IMPOSIBLE.» P3: IndiXoXo, facepalm con corazoncito: «LO SABÍA.» (Globo de 6 palabras exactas en P1: CANTA-ALGO-QUE-NO-SEA-GRANADA.)
+- [ ] **Karaoke imposible.** P1: IndiXoXo le pasa el micro: «CANTA ALGO QUE NO SEA PLANETAS.» P2: HombrePlaneta, micro colgando: «IMPOSIBLE.» P3: IndiXoXo, facepalm con corazoncito: «LO SABÍA.» (Globo de 6 palabras exactas en P1: CANTA-ALGO-QUE-NO-SEA-PLANETAS.)
 
 ## Usadas
 
-- [x] 2026-12-13 — Tienda de discos: el grupo de Mali. (EN adaptado: P2 «ONLY LOS PLANETAS AND ALCALÁ.» porque el generador escribía mal «GRANADA» en EN.)
+- [x] 2026-12-13 — Tienda de discos: el grupo de Mali. (P2 final ES: «SOLO LOS PLANETAS Y ALCALÁ NORTE.»; EN: «ONLY LOS PLANETAS, ALCALÁ NORTE.» — siempre nombres de grupos, no ciudades.)

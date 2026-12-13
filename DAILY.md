@@ -80,8 +80,9 @@ No toca artículos de noticias ni entradas diarias anteriores.
   rojas). Diseño idéntico entre paneles y entre tiras; prohibido cambiar pelo, ropa o rasgos.
 - Dinámica FIJA: HombrePlaneta es fan ultra de **Los Planetas** y **Alcalá Norte** y un pureta
   musical; IndiXoXo tiene una visión mucho más amplia del panorama musical y le propone
-  grupos o estilos de cualquier parte; él responde con una salida pureta (Granada, Alcalá,
-  Los Planetas, Alcalá Norte, vinilo, «eso no es indie»…); ella termina SIEMPRE frustrada
+  grupos o estilos de cualquier parte; él responde con una salida pureta nombrando los
+  GRUPOS, no las ciudades (Los Planetas, Alcalá Norte, vinilo, «eso no es indie»…); ella
+  termina SIEMPRE frustrada
   (facepalm, ojos en blanco, brazos cruzados). En el fondo le gusta él: en la última viñeta
   puede aparecer un corazoncito o una mirada tierna, pero el remate del chiste es su
   frustración. Humor blanco.
