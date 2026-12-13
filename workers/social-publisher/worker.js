@@ -1,4 +1,5 @@
 const RSS_URL = 'https://hubpunk.com/es/rss.xml';
+const CULTURA_RSS_URL = 'https://hubpunk.com/es/cultura/rss.xml';
 const COMICS_URL = 'https://hubpunk.com/comics.json';
 const GRAPH = 'https://graph.facebook.com/v27.0';
 const MAX_AGE_MS = 36 * 60 * 60 * 1000;
@@ -227,22 +228,28 @@ export async function run(env, mode = 'run') {
     return report;
   }
   const igOn = Boolean(env.IG_USER_ID && env.IG_TOKEN);
-  const res = await fetch(RSS_URL);
+  const now = Date.now();
+  await runFeed(env, mode, igOn, now, report, RSS_URL, 'initialized');
+  await runFeed(env, mode, igOn, now, report, CULTURA_RSS_URL, 'cultura:initialized');
+  await runComics(env, mode, igOn, now, report);
+  return report;
+}
+
+async function runFeed(env, mode, igOn, now, report, url, initKey) {
+  const res = await fetch(url);
   if (!res.ok) {
-    report.errors.push({ step: 'rss', error: `HTTP ${res.status}` });
-    return report;
+    report.errors.push({ step: 'rss', url, error: `HTTP ${res.status}` });
+    return;
   }
   const items = parseItems(await res.text());
-  report.checked = items.length;
+  report.checked += items.length;
 
   // Primera pasada: marcar todo lo existente como publicado sin publicar nada,
   // para no soltar de golpe el historico del feed en las redes.
-  if (mode === 'run' && !(await env.SOCIAL_KV.get('initialized'))) {
+  if (mode === 'run' && !(await env.SOCIAL_KV.get(initKey))) {
     mode = 'seed';
     report.mode = 'auto-seed';
   }
-
-  const now = Date.now();
   for (const item of items) {
     if (!item.guid || Number.isNaN(item.pubDate.valueOf())) {
       report.errors.push({ step: 'parse', guid: item.guid, error: 'invalid item' });
@@ -295,9 +302,7 @@ export async function run(env, mode = 'run') {
       }
     }
   }
-  if (mode === 'seed') await env.SOCIAL_KV.put('initialized', String(now));
-  await runComics(env, mode, igOn, now, report);
-  return report;
+  if (mode === 'seed') await env.SOCIAL_KV.put(initKey, String(now));
 }
 
 export default {
