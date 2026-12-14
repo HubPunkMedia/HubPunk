@@ -744,6 +744,34 @@ const crowd = [62, 94, 126, 158, 190, 222, 254, 286, 318, 350];
     </g>
   )}
 
+  {motif === 'varita' && (
+    <g>
+      <circle cx="140" cy="118" r="84" fill="#ffb703" stroke="#1c1712" stroke-width="5" />
+      <circle cx="140" cy="118" r="84" fill={`url(#ht-${uid})`} opacity="0.45" />
+      <path
+        d="M74 172 L74 136 L84 136 L84 120 L92 120 L92 136 L100 136 L100 112 L106 100 L112 112 L112 136 L122 136 L122 124 L132 124 L132 136 L142 136 L142 116 L148 104 L154 116 L154 136 L164 136 L164 128 L172 128 L172 136 L186 136 L186 172 Z"
+        fill="#1c1712"
+        opacity="0.18"
+      />
+      <path d="M120 40 L106 64 L118 60 L110 82 L132 52 L120 56 Z" fill="#e8402a" stroke="#1c1712" stroke-width="3" />
+      <circle cx="116" cy="104" r="21" fill="none" stroke="#1c1712" stroke-width="6" />
+      <circle cx="160" cy="104" r="21" fill="none" stroke="#1c1712" stroke-width="6" />
+      <path d="M137 104 L139 104" stroke="#1c1712" stroke-width="6" />
+      <path d="M95 100 L80 96 M181 100 L196 96" stroke="#1c1712" stroke-width="5" stroke-linecap="round" />
+      <circle cx="120" cy="110" r="4" fill="#e8402a" />
+      <circle cx="156" cy="110" r="4" fill="#e8402a" />
+      <path d="M208 202 L306 88" stroke="#1c1712" stroke-width="10" stroke-linecap="round" />
+      <circle cx="206" cy="204" r="8" fill="#1c1712" />
+      <path d="M318 76 l6 14 l14 6 l-14 6 l-6 14 l-6 -14 l-14 -6 l14 -6 Z" fill="#ffb703" stroke="#1c1712" stroke-width="3" />
+      <path d="M286 70 l4 9 l9 4 l-9 4 l-4 9 l-4 -9 l-9 -4 l9 -4 Z" fill="#ff2e88" stroke="#1c1712" stroke-width="2" />
+      <g transform="rotate(-3 243 227)">
+        <rect x="168" y="214" width="150" height="26" fill="#2b44ff" stroke="#1c1712" stroke-width="4" />
+        <text x="243" y="232" text-anchor="middle" font-family="'Archivo Black', sans-serif" font-size="13" fill="#fbf5e6">25 DIC · HBO</text>
+      </g>
+      <text x="24" y="46" font-family="'Zen Kaku Gothic New', sans-serif" font-weight="900" font-size="26" fill="#1c1712">杖</text>
+    </g>
+  )}
+
   <g transform="translate(324,166) scale(0.3)">
     <MangaKid uid={`stamp-${uid}`} />
   </g>

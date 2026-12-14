@@ -36,6 +36,92 @@ export const CULTURA_CATEGORY_META: Record<
 
 export const CULTURA_ARTICLES: CulturaArticle[] = [
   {
+    slug: 'cine-2026-record-1134-estrenos-hechizo',
+    category: 'cine',
+    motif: 'taquilla',
+    kanji: '興',
+    date: '2026-12-14',
+    sources: [
+      {
+        title: 'No Solo Cine — Top 10 de la taquilla española de cines de ayer (sábado, 12 de diciembre de 2026)',
+        url: 'https://www.nosolocine.net/top-10-de-la-taquilla-espanola-de-cines-de-ayer-sabado-12-de-diciembre-de-2026/',
+      },
+      {
+        title: 'No Solo Cine — 27 estrenos esta semana en los cines españoles (7-13 de diciembre). En lo que llevamos de 2026 son ya 1.134, récord absoluto',
+        url: 'https://www.nosolocine.net/27-estrenos-esta-semana-en-los-cines-espanoles-7-13-de-diciembre-en-lo-que-llevamos-de-2026-son-ya-1-134-record-absoluto/',
+      },
+      {
+        title: 'eCartelera — Taquilla de cine en España: fin de semana del 4 al 6 de diciembre de 2026',
+        url: 'https://www.ecartelera.com/taquilla/espana/',
+      },
+    ],
+    es: {
+      title: "1.134 estrenos en 2026, récord absoluto: 'Hechizo' destrona a Los Juegos del Hambre en un sábado flojo",
+      deck: "La animación 'Hechizo: Bienvenidos a Hexe' se puso el sábado 12 de diciembre al frente de una taquilla española de venta floja, mientras el año alcanza los 1.134 estrenos —récord histórico— y la próxima semana espera el doble golpe de 'Vengadores: Doomsday' y 'Dune 3'.",
+      body: [
+        "El sábado 12 de diciembre, 'Hechizo: Bienvenidos a Hexe' arrebató la primera plaza a 'Los Juegos del Hambre: Amanecer en la cosecha' en una jornada de venta floja en los cines españoles, según el top 10 diario. La cinta de animación, estrenada el 27 de noviembre, aprovechó el fin de semana de compras navideñas para escalar hasta lo más alto, mientras la adaptación de Suzanne Collins, que llevaba tres fines de semana liderando, cedía a la segunda posición. El tercer puesto fue para 'Ahora los suegros son ellos', y en cuarto resistía 'La bola negra', todavía entre las más vistas once semanas después de su estreno.",
+        "La cifra que ordena el año no está en el podio, sino en la cartelera: 2026 acumula ya 1.134 estrenos, un récord histórico absoluto, con una media de 22,68 novedades por semana. Solo en la semana del 7 al 13 de diciembre han llegado 27 títulos, entre ellos 13 películas españolas —el acumulado del año sube a 471— y siete documentales, que dejan el total de no ficción en 348. La paradoja es de manual: nunca se había estrenado tanto cine en España y, al mismo tiempo, el fin de semana anterior cerró con 4,80 millones de euros en el top 25, un 4,0 % menos que la semana previa.",
+        "Entre esa avalancha, el cine de autor español se abre hueco con calzador. 'Cartas de Estado', el Oso de Oro de la Berlinale de İlker Çatak, llegó a 75 cines; 'Salen las lobas', debut premiado en la Seminci de Claudia Estrada Tarascó, a 26; la comedia 'Dos + Dos', de Gracia Querejeta, a 71. Y sobre todas ellas planea 'La bola negra', que con 41,39 millones de euros es ya la tercera película española más taquillera de la historia, por detrás de 'Ocho apellidos vascos' y 'Lo imposible', y que aspira a los Globos de Oro como la cinta nacional con más nominaciones de su historia.",
+        "El respiro durará poco. La próxima semana aterrizan 'Vengadores: Doomsday' y 'Dune 3', el doble estreno que la industria ya llama 'Dunesday' y que reordenará por completo la taquilla de diciembre. Hasta entonces, el dato del año queda fijado: 1.134 estrenos, una media de casi uno al día en documentales y un país que produce más cine del que puede verse. En este zine lo dibujamos con una entrada rasgada, un cubo de palomitas y un número enorme: porque el récord de 2026 no es de taquilla, es de catálogo.",
+      ],
+      quote: '«1.134 estrenos en un año: el problema ya no es que falte cine, sino que no se pueda ver todo.»',
+    },
+    en: {
+      title: "1,134 releases in 2026, an all-time record: 'Hechizo' unseats The Hunger Games on a slow Saturday",
+      deck: `The animated 'Hechizo: Bienvenidos a Hexe' climbed to the top of a slow-selling Spanish box office on Saturday, December 12, as the year reaches 1,134 releases —an all-time record— and next week braces for the double punch of 'Avengers: Doomsday' and 'Dune 3'.`,
+      body: [
+        `On Saturday, December 12, 'Hechizo: Bienvenidos a Hexe' took first place from 'The Hunger Games: Sunrise on the Reaping' on a slow-selling day at Spanish cinemas, according to the daily top 10. The animated film, released on November 27, used the Christmas shopping weekend to climb to the top, while Suzanne Collins's adaptation, which had led for three weekends, slipped to second. Third place went to 'Ahora los suegros son ellos', and in fourth 'La bola negra' held on, still among the most watched eleven weeks after opening.`,
+        `The figure that frames the year is not on the podium but in the release schedule: 2026 has already logged 1,134 releases, an all-time record, averaging 22.68 new titles per week. In the week of December 7–13 alone, 27 titles arrived, including 13 Spanish films —bringing the year's total to 471— and seven documentaries, taking non-fiction to 348. The paradox is textbook: Spain has never released so much cinema and, at the same time, the previous weekend closed with €4.80 million across the top 25, 4.0% down on the week before.`,
+        `Within that avalanche, Spanish auteur cinema elbows its way in. 'Cartas de Estado', İlker Çatak's Golden Bear winner at the Berlinale, opened in 75 cinemas; Claudia Estrada Tarascó's Seminci-awarded debut 'Salen las lobas' in 26; Gracia Querejeta's comedy 'Dos + Dos' in 71. And above them all hovers 'La bola negra', which with €41.39 million is already the third highest-grossing Spanish film in history, behind 'Ocho apellidos vascos' and 'Lo imposible', and is chasing the Golden Globes as the Spanish title with the most nominations in their history.`,
+        `The breather will not last. Next week brings 'Avengers: Doomsday' and 'Dune 3', the double release the industry already calls 'Dunesday' and which will completely reset December's box office. Until then, the number of the year stands: 1,134 releases, an average of nearly one documentary a day and a country producing more cinema than can be watched. In this zine we draw it with a torn ticket, a bucket of popcorn and an enormous number: because 2026's record is not about takings, it is about catalogue.`,
+      ],
+      quote: '"1,134 releases in a year: the problem is no longer a lack of cinema, but that no one can watch it all."',
+    },
+  },
+  {
+    slug: 'harry-potter-hbo-rowling-premiere-londres',
+    category: 'series',
+    motif: 'varita',
+    kanji: '杖',
+    date: '2026-12-14',
+    sources: [
+      {
+        title: 'FormulaTV — J.K. Rowling no acudirá a la premiere de la serie de Harry Potter de HBO en Londres',
+        url: 'https://www.formulatv.com/noticias/j-k-rowling-acudira-premiere-serie-harry-potter-138967/',
+      },
+      {
+        title: 'El Nuevo Día / EFE — J. K. Rowling no asistirá al estreno en Londres de la serie de Harry Potter',
+        url: 'https://www.elnuevodia.com/entretenimiento/peliculas-series/notas/j-k-rowling-no-asistira-al-estreno-en-londres-de-la-serie-de-harry-potter/',
+      },
+      {
+        title: 'Swissinfo / EFE — J. K. Rowling no asistirá al estreno en Londres de la muy esperada serie de Harry Potter',
+        url: 'https://www.swissinfo.ch/spa/j.-k.-rowling-no-asistir%C3%A1-al-estreno-en-londres-de-la-muy-esperada-serie-de-harry-potter/92534193',
+      },
+    ],
+    es: {
+      title: 'Harry Potter llega a HBO Max el 25 de diciembre: Rowling se queda fuera de la alfombra roja de Londres',
+      deck: 'La primera serie de la saga se presenta el 16 de diciembre en Leicester Square sin su autora, que ha alegado «asuntos de familia» y ha asegurado estar «encantada» con el resultado. Los dos primeros capítulos adaptan La piedra filosofal y el plan es llevar los siete libros a pantalla a lo largo de una década.',
+      body: [
+        'La primera serie de televisión de Harry Potter tendrá su gran presentación el miércoles 16 de diciembre en Leicester Square, en Londres, pero faltará la persona que empezó todo. J. K. Rowling no asistirá al preestreno, según ha confirmado HBO a The Hollywood Reporter, y la propia autora ha alegado «asuntos de familia» para justificar su ausencia. En un mensaje en X no ha ocultado que «para ser sincera, las alfombras rojas no son mi lugar favorito», y ha añadido: «Estoy encantada con la serie y espero que a los fans les guste tanto como a mí».',
+        "La serie, titulada sencillamente 'Harry Potter', se estrena el 25 de diciembre en HBO Max. La primera temporada consta de ocho episodios y sus dos primeros capítulos adaptan 'Harry Potter y la piedra filosofal', el libro con el que los lectores conocieron a Harry y a sus amigos en Hogwarts. La ficción la han desarrollado Francesca Gardiner y Mark Mylod, y Rowling figura como productora ejecutiva: sigue ligada a la franquicia y, según la cadena, el plan es adaptar los siete libros a lo largo de una década. El reparto, renovado por completo respecto a las películas, es uno de los grandes reclamos del proyecto.",
+        'La ausencia adquiere peso por el contexto. Desde 2020, las posiciones de Rowling sobre los derechos de las personas trans han marcado una distancia pública con el trío protagonista de las películas —Daniel Radcliffe, Emma Watson y Rupert Grint salieron en defensa de las personas trans—, y la autora llegó a decir en 2024 que no perdonaría a Radcliffe y Watson si se disculpasen. A ello se suman sus donaciones a organizaciones que han litigado por la definición legal de mujer y su propio fondo para financiar acciones judiciales, lo que ha alimentado llamamientos al boicot de la serie.',
+        'Más allá de la polémica, el 25 de diciembre será la prueba de fuego: la serie se medirá con la nostalgia de ocho películas y con la exigencia de una adaptación más fiel a los libros. Que su creadora vea el estreno desde casa es, en sí mismo, el primer titular del regreso a Hogwarts. En este zine lo dibujamos con una varita, unas gafas redondas y un rayo: porque la magia también se hereda, aunque quien la escribió prefiera no pisar la alfombra roja.',
+      ],
+      quote: '«Estoy encantada con la serie y espero que a los fans les guste tanto como a mí», escribió Rowling.',
+    },
+    en: {
+      title: 'Harry Potter arrives on HBO Max on December 25: Rowling stays off the London red carpet',
+      deck: `The saga's first series premieres on December 16 in Leicester Square without its author, who cited "family matters" and said she is "delighted" with the result. The first two episodes adapt The Philosopher's Stone, and the plan is to bring all seven books to screen over a decade.`,
+      body: [
+        `The first Harry Potter television series will have its big premiere on Wednesday, December 16 in Leicester Square, London, but the person who started it all will be missing. J. K. Rowling will not attend the launch, as HBO confirmed to The Hollywood Reporter, and the author herself cited "family matters" to explain her absence. In a message on X she did not hide that, "to be honest, red carpets aren't my favourite place," adding: "I'm thrilled with the series and hope the fans love it as much as I do."`,
+        `The series, simply titled 'Harry Potter', premieres on December 25 on HBO Max. The first season runs eight episodes and its first two chapters adapt 'Harry Potter and the Sorcerer's Stone', the book that introduced readers to Harry and his friends at Hogwarts. The show was developed by Francesca Gardiner and Mark Mylod, and Rowling serves as an executive producer: she remains tied to the franchise and, according to the network, the plan is to adapt all seven books over a decade. The cast, entirely renewed from the films, is one of the project's big draws.`,
+        `The absence carries weight because of the context. Since 2020, Rowling's positions on transgender rights have marked a public rift with the films' lead trio —Daniel Radcliffe, Emma Watson and Rupert Grint spoke up in defence of trans people— and in 2024 the author said she would not forgive Radcliffe and Watson if they apologised. On top of that are her donations to organisations that have litigated over the legal definition of woman and her own fund to finance legal action, which has fuelled calls to boycott the series.`,
+        `Beyond the controversy, December 25 will be the real test: the series will be measured against the nostalgia of eight films and the demand for a more faithful adaptation of the books. That its creator watches the premiere from home is, in itself, the first headline of the return to Hogwarts. In this zine we draw it with a wand, round glasses and a lightning bolt: because magic is inherited too, even if the person who wrote it would rather not step on the red carpet.`,
+      ],
+      quote: `"I'm thrilled with the series and hope the fans love it as much as I do," Rowling wrote.`,
+    },
+  },
+  {
     slug: 'salen-las-lobas-trap-seminci',
     category: 'cine',
     motif: 'lobas',
@@ -1203,6 +1289,13 @@ export const CULTURA_AGENDA: AgendaEvent[] = [
     url: 'https://www.resurrectionfest.es/',
   },
   {
+    name: 'Hombres G · Gira Acojonante',
+    kanji: '恋',
+    place: 'Madrid · Riyadh Air Metropolitano',
+    window: { es: '3 JUL 2027 · confirmado', en: 'JUL 3, 2027 · confirmed' },
+    url: 'https://los40.com/2026/12/09/hombres-g-anuncia-un-unico-concierto-para-2027-con-su-gira-acojonante-cuando-es-y-cuando-salen-las-entradas-a-la-venta/',
+  },
+  {
     name: 'Mad Cool 2027',
     kanji: '都',
     place: 'Madrid',
@@ -1239,6 +1332,9 @@ export const CULTURA_UI = {
     heroCta2: 'La temporada',
     heroVertical: 'シネマ・ドラマ・テレビ',
     ticker: [
+      '2026 · 1.134 estrenos, récord absoluto',
+      'Harry Potter · HBO Max 25 dic, sin Rowling en Londres',
+      'Hombres G · 3 jul en el Metropolitano',
       'Cine español · récord: 133 M€',
       'Salen las lobas · debut con premio en Seminci',
       '50 años de Iron Maiden · ya en Movistar+',
@@ -1309,6 +1405,9 @@ export const CULTURA_UI = {
     heroCta2: 'The season',
     heroVertical: 'シネマ・ドラマ・テレビ',
     ticker: [
+      '2026 · 1,134 releases, all-time record',
+      'Harry Potter · HBO Max Dec 25, Rowling absent',
+      'Hombres G · Jul 3 at the Metropolitano',
       'Spanish cinema · record: €133m',
       'Salen las lobas · award-winning debut',
       'Iron Maiden at 50 · now on Movistar+',
