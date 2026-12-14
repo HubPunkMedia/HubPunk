@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-14",
+  "quote": {
+    "es": "Una nueva verdad científica no triunfa porque se convenza a sus opositores y hagan ver la luz, sino porque sus opositores eventualmente mueren y crece una nueva generación que está familiarizada con ella.",
+    "en": "A new scientific truth does not triumph by convincing its opponents and making them see the light, but rather because its opponents eventually die, and a new generation grows up that is familiar with it.",
+    "author": "Max Planck",
+    "source": "https://en.wikiquote.org/wiki/Max_Planck"
+  },
+  "events": [
+    {
+      "year": 1546,
+      "es": "Nace en Knudstrup (Escania, entonces parte de Dinamarca) el astrónomo Tycho Brahe, cuyas observaciones sistemáticas y a simple vista de los astros fueron las más precisas de la era pretelescópica y permitieron a Kepler deducir las leyes del movimiento planetario.",
+      "en": "Astronomer Tycho Brahe is born in Knudstrup (Scania, then part of Denmark); his systematic naked-eye observations of the heavens were the most precise of the pre-telescopic era and allowed Kepler to derive the laws of planetary motion.",
+      "source": "https://en.wikipedia.org/wiki/Tycho_Brahe"
+    },
+    {
+      "year": 1900,
+      "es": "Max Planck presenta ante la Sociedad Alemana de Física en Berlín su derivación de la ley de radiación del cuerpo negro, introduciendo la constante que hoy lleva su nombre y la hipótesis del cuanto de energía: se considera la fecha de nacimiento de la teoría cuántica.",
+      "en": "Max Planck presents his derivation of the black-body radiation law to the German Physical Society in Berlin, introducing the constant that now bears his name and the hypothesis of the energy quantum: the date is regarded as the birth of quantum theory.",
+      "source": "https://en.wikipedia.org/wiki/Max_Planck"
+    },
+    {
+      "year": 1962,
+      "es": "La sonda Mariner 2 de la NASA sobrevuela Venus a unos 34.800 km: es la primera nave que completa con éxito un encuentro planetario y confirma que la superficie del planeta es extremadamente caliente.",
+      "en": "NASA's Mariner 2 probe flies past Venus at about 34,800 km: the first spacecraft to complete a successful planetary encounter, confirming that the planet's surface is extremely hot.",
+      "source": "https://en.wikipedia.org/wiki/Mariner_2"
+    },
+    {
+      "year": 1972,
+      "es": "Eugene Cernan y Harrison Schmitt, tripulantes del Apollo 17, despegan de la superficie lunar en la etapa de ascenso: son los últimos seres humanos que han pisado la Luna hasta la fecha.",
+      "en": "Apollo 17 astronauts Eugene Cernan and Harrison Schmitt lift off from the lunar surface in the ascent stage: they remain the last human beings to have walked on the Moon to date.",
+      "source": "https://en.wikipedia.org/wiki/Apollo_17"
+    }
+  ],
+  "comic": {
+    "es": [
+      "/images/comic/2026-12-14-es-1.png",
+      "/images/comic/2026-12-14-es-2.png",
+      "/images/comic/2026-12-14-es-3.png"
+    ],
+    "en": [
+      "/images/comic/2026-12-14-en-1.png",
+      "/images/comic/2026-12-14-en-2.png",
+      "/images/comic/2026-12-14-en-3.png"
+    ],
+    "altEs": "Viñeta de tres paneles en el AIT: en su despacho, bajo la placa del AIT, El Director ordena «Punkarra, haga una IA para reuniones.» y Dr. Punkarra pregunta «¿Para qué exactamente?»; en la sala de servidores, Punkarra anuncia «Ya entrené el modelo.» y El Director pregunta «¿Y qué concluye?»; en el tercer panel, ante un monitor con un icono de sobre, Punkarra revela «Toda reunión pudo ser correo.» y El Director, sudando frío, sentencia «Ni lo piense. Borre el informe.»",
+    "altEn": "Three-panel strip at the AIT: in his office under the AIT plaque, the Director orders \"Punkarra, build an AI for meetings.\" and Dr. Punkarra asks \"For what, exactly?\"; in the server room, Punkarra announces \"The model is trained.\" and the Director asks \"And what does it conclude?\"; in the third panel, in front of a monitor showing an envelope icon, Punkarra reveals \"Every meeting could be email.\" and the Director, sweating, snaps \"Shut it down. Delete the report.\""
+  },
+  "comicCultura": {
+    "es": [
+      "/images/comic-cultura/2026-12-14-es-1.png",
+      "/images/comic-cultura/2026-12-14-es-2.png",
+      "/images/comic-cultura/2026-12-14-es-3.png"
+    ],
+    "en": [
+      "/images/comic-cultura/2026-12-14-en-1.png",
+      "/images/comic-cultura/2026-12-14-en-2.png",
+      "/images/comic-cultura/2026-12-14-en-3.png"
+    ],
+    "altEs": "Tira de tres paneles en el recinto del festival: IndiXoXo señala el cartel y anuncia «HOY TOCA UN GRUPO JAPONÉS.»; HombrePlaneta, brazos cruzados, responde «LOS PLANETAS O NADA.»; en el tercer panel IndiXoXo, ojos en blanco, le tira de la manga con un corazoncito flotando: «…PERO VOY CONTIGO.»",
+    "altEn": "Three-panel strip at the festival grounds: IndiXoXo points at the poster and announces \"A JAPANESE BAND PLAYS TODAY.\"; HombrePlaneta, arms crossed, answers \"LOS PLANETAS OR NOTHING.\"; in the third panel IndiXoXo, rolling her eyes, tugs his sleeve with a little heart floating: \"…BUT I'LL GO WITH YOU.\""
+  }
+}
