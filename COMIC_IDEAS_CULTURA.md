@@ -18,7 +18,6 @@ en MAYÚSCULAS con tildes correctas.
 ## Pendientes
 
 
-- [ ] **La playlist de dos grupos.** P1: IndiXoXo mira el móvil de él: «TU PLAYLIST: DOS GRUPOS.» P2: HombrePlaneta, orgulloso: «DOS GRUPOS. MÁS ES RUIDO.» P3: IndiXoXo, facepalm: «QUÉ VIDA MÁS AMPLIA.» (Ironía: la amplitud musical es la de ella, no la de él.)
 - [ ] **El concierto sin nombre.** P1: IndiXoXo: «HAY UN GRUPO NUEVO EN MADRID.» P2: HombrePlaneta: «¿ALCALÁ NORTE? ENTONCES SÍ.» P3: IndiXoXo, brazos cruzados: «NI TE HE DICHO EL NOMBRE.» (Tildes: ALCALÁ lleva tilde en la Á y SÍ en la Í.)
 - [ ] **Feria de vinilos: el mismo disco otra vez.** P1: HombrePlaneta compra un vinilo: «LOS PLANETAS. OTRA VEZ.» P2: IndiXoXo: «YA TIENES ESE DISCO.» P3: Él, abrazando el vinilo: «PERO EN VINILO AZUL.» Ella, ojos en blanco, con corazoncito: «PURETA HASTA EN EL COLOR.» (Cuatro globos repartidos: P3 lleva el de él y el de ella.)
 - [ ] **Karaoke imposible.** P1: IndiXoXo le pasa el micro: «CANTA ALGO QUE NO SEA PLANETAS.» P2: HombrePlaneta, micro colgando: «IMPOSIBLE.» P3: IndiXoXo, facepalm con corazoncito: «LO SABÍA.» (Globo de 6 palabras exactas en P1: CANTA-ALGO-QUE-NO-SEA-PLANETAS.)
@@ -27,3 +26,4 @@ en MAYÚSCULAS con tildes correctas.
 
 - [x] 2026-12-13 — Tienda de discos: el grupo de Mali. (P2 final ES: «SOLO LOS PLANETAS Y ALCALÁ NORTE.»; EN: «ONLY LOS PLANETAS, ALCALÁ NORTE.» — siempre nombres de grupos, no ciudades.)
 - [x] 2026-12-14 — Festival: el grupo japonés. (P3 final ES: «…PERO VOY CONTIGO.»; EN: «…BUT I'LL GO WITH YOU.»)
+- [x] 2026-12-15 — La playlist de dos grupos. (P1 ES: «TU PLAYLIST: DOS GRUPOS.»; P2 ES: «DOS GRUPOS. MÁS ES RUIDO.»; P3 ES: «QUÉ VIDA MÁS AMPLIA.»; EN: «YOUR PLAYLIST: TWO BANDS.» / «TWO BANDS. MORE IS NOISE.» / «WHAT A BROAD LIFE.»)

@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-15",
+  "quote": {
+    "es": "Unos pocos artículos de investigación de primer nivel son preferibles a un gran número de ellos mal concepcidos o a medio terminar. Estos últimos no honran a sus autores y son una pérdida de tiempo para sus lectores.",
+    "en": "A few first rate research papers are preferable to a large number that are poorly conceived or half-finished. The latter are no credit to their writers and a waste of time to their readers.",
+    "author": "Claude Shannon",
+    "source": "https://en.wikiquote.org/wiki/Claude_Elwood_Shannon"
+  },
+  "events": [
+    {
+      "year": 1906,
+      "es": "Se inaugura oficialmente el Great Northern, Piccadilly and Brompton Railway, el metro profundo de Londres que hoy forma parte de la línea Piccadilly: abre con 22 estaciones en 14,17 km entre Hammersmith y Finsbury Park.",
+      "en": "The Great Northern, Piccadilly and Brompton Railway, London's deep-level Tube that is now part of the Piccadilly line, officially opens with 22 stations over 14.17 km between Hammersmith and Finsbury Park.",
+      "source": "https://en.wikipedia.org/wiki/Great_Northern,_Piccadilly_and_Brompton_Railway"
+    },
+    {
+      "year": 1965,
+      "es": "Despega la misión Gemini 6A con Walter Schirra y Thomas Stafford a bordo; pocas horas después realiza el primer encuentro orbital de la historia, con la Gemini 7.",
+      "en": "Gemini 6A lifts off with Walter Schirra and Thomas Stafford aboard; hours later it carries out the first orbital rendezvous in history, with Gemini 7.",
+      "source": "https://en.wikipedia.org/wiki/Gemini_6A"
+    },
+    {
+      "year": 1970,
+      "es": "La sonda soviética Venera 7 se posa suavemente en Venus: es el primer aterrizaje suave en otro planeta y la primera transmisión de datos desde la superficie de otro planeta.",
+      "en": "The Soviet probe Venera 7 soft-lands on Venus: the first soft landing on another planet and the first transmission of data from the surface of another planet.",
+      "source": "https://en.wikipedia.org/wiki/Venera_7"
+    },
+    {
+      "year": 1973,
+      "es": "La junta de trustees de la Asociación Estadounidense de Psiquiatría vota por unanimidad (13-0) retirar la homosexualidad del DSM-II, el manual diagnóstico de referencia de la época.",
+      "en": "The Board of Trustees of the American Psychiatric Association votes unanimously (13–0) to remove homosexuality from the DSM-II, the diagnostic manual of reference at the time.",
+      "source": "https://en.wikipedia.org/wiki/Homosexuality_in_the_DSM"
+    },
+    {
+      "year": 2015,
+      "es": "Despega desde Baikonur la Soyuz TMA-19M con Yuri Malenchenko, Timothy Kopra y Timothy Peake, en la misión Principia: Peake se convierte en el primer astronauta británico de la ESA.",
+      "en": "Soyuz TMA-19M launches from Baikonur with Yuri Malenchenko, Timothy Kopra and Timothy Peake on the Principia mission: Peake becomes the first British ESA astronaut.",
+      "source": "https://en.wikipedia.org/wiki/Soyuz_TMA-19M"
+    }
+  ],
+  "comic": {
+    "es": [
+      "/images/comic/2026-12-15-es-1.png",
+      "/images/comic/2026-12-15-es-2.png",
+      "/images/comic/2026-12-15-es-3.png"
+    ],
+    "en": [
+      "/images/comic/2026-12-15-en-1.png",
+      "/images/comic/2026-12-15-en-2.png",
+      "/images/comic/2026-12-15-en-3.png"
+    ],
+    "altEs": "Viñeta de tres paneles en el AIT: en el laboratorio, El Director pregunta «Punkarra, ¿cómo va su artículo?» y Dr. Punkarra responde «El revisor 2 pide más citas.»; en el segundo panel, Punkarra añade «Añadí treinta citas suyas.» y El Director pregunta «¿Y qué dijo?»; en el tercero, Punkarra concluye «Ahora quiere ser coautor.» y El Director, con su taza, sentencia «¡Perfecto! Menos trabajo para usted.»",
+    "altEn": "Three-panel strip at the AIT: in the lab, the Director asks \"Punkarra, how's your paper?\" and Dr. Punkarra answers \"Reviewer 2 wants more citations.\"; in the second panel, Punkarra adds \"I added thirty of his.\" and the Director asks \"And what did he say?\"; in the third, Punkarra concludes \"Now he wants co-authorship.\" and the Director, holding his mug, rules \"Perfect. Less work for you.\""
+  },
+  "comicCultura": {
+    "es": [
+      "/images/comic-cultura/2026-12-15-es-1.png",
+      "/images/comic-cultura/2026-12-15-es-2.png",
+      "/images/comic-cultura/2026-12-15-es-3.png"
+    ],
+    "en": [
+      "/images/comic-cultura/2026-12-15-en-1.png",
+      "/images/comic-cultura/2026-12-15-en-2.png",
+      "/images/comic-cultura/2026-12-15-en-3.png"
+    ],
+    "altEs": "Tira de tres paneles en el salón: IndiXoXo mira el móvil de HombrePlaneta y suelta «TU PLAYLIST: DOS GRUPOS.»; él, orgulloso, responde «DOS GRUPOS. MÁS ES RUIDO.»; en el tercer panel IndiXoXo, facepalm con un corazoncito flotando, sentencia «QUÉ VIDA MÁS AMPLIA.»",
+    "altEn": "Three-panel strip in the living room: IndiXoXo looks at HombrePlaneta's phone and says \"YOUR PLAYLIST: TWO BANDS.\"; he, proud, answers \"TWO BANDS. MORE IS NOISE.\"; in the third panel IndiXoXo, facepalm with a little heart floating, declares \"WHAT A BROAD LIFE.\""
+  }
+}
