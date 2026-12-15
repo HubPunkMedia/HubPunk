@@ -36,6 +36,96 @@ export const CULTURA_CATEGORY_META: Record<
 
 export const CULTURA_ARTICLES: CulturaArticle[] = [
   {
+    slug: 'dunesday-vengadores-doomsday-dune-parte-tres',
+    category: 'cine',
+    motif: 'dunes',
+    kanji: '砂',
+    date: '2026-12-15',
+    sources: [
+      {
+        title: "El Informador — 'Avengers Doomsday' y 'Dune 3' rompen récord en taquilla antes de su estreno",
+        url: 'https://www.informador.mx/entretenimiento/avengers-doomsday-y-dune-3-rompen-record-en-taquilla-antes-de-su-estreno-20261214-0136.html',
+      },
+      {
+        title: "El País — 'Vengadores: Doomsday' contra 'Dune: parte 3' y otros esperados estrenos de cine en diciembre",
+        url: 'https://elpais.com/cultura/cine/2026-12-04/vengadores-doomsday-contra-dune-parte-3-y-otros-esperados-estrenos-de-cine-en-diciembre.html',
+      },
+      {
+        title: 'Diario Qué! — Vengadores: Doomsday roza las 375.000 entradas vendidas en preventa en España',
+        url: 'https://www.que.es/2026/12/12/vengadores-doomsday-preventa-entradas-2/',
+      },
+      {
+        title: "Espinof — Las entradas para ver 'Vengadores Doomsday' y 'Dune 3' serán más caras que las del resto de películas",
+        url: 'https://www.espinof.com/estrenos/entradas-para-ver-vengadores-doomsday-dune-3-seran-caras-que-resto-peliculas-precios-dinamicos-llegan-a-cines-estados-unidos',
+      },
+    ],
+    es: {
+      title: "'Dunesday': Vengadores: Doomsday abre el 17 y Dune: Parte Tres llega el 18 para reventar la taquilla",
+      deck: "Las dos superproducciones se citan en la cartelera española en días consecutivos —Doomsday el jueves 17, Dune el viernes 18— con 375.000 entradas de preventa para Marvel, una proyección de 1.070 millones de dólares en el debut global conjunto y precios dinámicos en EE. UU.",
+      body: [
+        "'Dunesday' ya tiene fechas en España. Vengadores: Doomsday, la nueva película de Anthony y Joe Russo, llega a las salas españolas el jueves 17 de diciembre, un día antes que en Estados Unidos, y Dune: Parte Tres, el cierre de la trilogía de Denis Villeneuve, hace lo propio el viernes 18. El choque de calendario, bautizado por las redes a partir de una broma entre Robert Downey Jr. y Timothée Chalamet, recuerda al 'Barbenheimer' de 2023: dos películas gigantes compitiendo por las mismas pantallas y el mismo fin de semana navideño.",
+        "Los números de la preventa alimentan la expectativa. Según los datos que maneja Disney, Vengadores: Doomsday supera las 375.000 entradas vendidas en España cinco días antes del estreno: arrancó con 90.000 en las primeras 48 horas —récord para un lanzamiento del estudio en el país— y siguió subiendo hasta rebasar las 160.000 a comienzos de noviembre. La cinta reúne a Downey Jr. como Doctor Doom, Chris Evans, Chris Hemsworth, Pedro Pascal, Vanessa Kirby, Anthony Mackie, Florence Pugh, Tom Hiddleston, Ian McKellen y Patrick Stewart, y funciona como antesala de Vengadores: Secret Wars, prevista para diciembre de 2027.",
+        "En el otro lado del ring, Villeneuve cierra la historia de Paul Atreides diecinueve años después de los hechos de la primera entrega, con Chalamet como emperador y un reparto que suma a Zendaya, Florence Pugh, Robert Pattinson y Javier Bardem. Las estimaciones recogidas por El Informador apuntan a un debut global conjunto de 1.070 millones de dólares para el fin de semana, con especial tensión en mercados como Estados Unidos, Reino Unido, Francia, Alemania, Italia, China y Corea del Sur. El País cifra en más de 200 millones las preventas de la película de Marvel, y el presidente de AMC, Adam Aron, recuerda que las ventas anticipadas suelen ser solo una fracción de la taquilla final.",
+        "También hay una historia de precios. Un informe de Bloomberg recogido por Espinof señala que las cadenas estadounidenses están probando tarifas dinámicas: de media, las entradas de ambas películas cuestan un dólar más que el resto, con un promedio de 14,70 dólares para Doomsday y 13,54 para Dune; en salas premium, Dune alcanza los 20,46 dólares por su exclusividad en IMAX y Marvel se queda en 19,24 con su formato Infinity Vision. En España, Cinesa ya probó un sistema de precios por butaca que recibió un rechazo rotundo. En este zine lo dibujamos con arena, un sol gigante, una chapa de héroe y dos fechas: porque el último pulso de la taquilla de 2026 se juega entre el 17 y el 18 de diciembre.",
+      ],
+      quote: '«Vengadores abre el 17, Dune cierra el 18: el Dunesday ya no es una broma de redes, es el último gran pulso de la taquilla de 2026.»',
+    },
+    en: {
+      title: "'Dunesday': Avengers: Doomsday opens on the 17th and Dune: Part Three lands on the 18th to blow up the box office",
+      deck: "The two blockbusters hit Spanish cinemas on consecutive days —Doomsday on Thursday the 17th, Dune on Friday the 18th— with 375,000 presale tickets for Marvel, a projected $1.07 billion combined global opening and dynamic pricing in the US.",
+      body: [
+        "'Dunesday' now has dates in Spain. Avengers: Doomsday, the new film from Anthony and Joe Russo, reaches Spanish theatres on Thursday, December 17, one day before the US, and Dune: Part Three, the finale of Denis Villeneuve's trilogy, follows on Friday the 18th. The calendar collision, named online after a joke between Robert Downey Jr. and Timothée Chalamet, echoes 2023's 'Barbenheimer': two giant films fighting for the same screens on the same Christmas weekend.",
+        "Presale numbers are fuelling the hype. According to figures handled by Disney, Avengers: Doomsday has sold more than 375,000 tickets in Spain five days before release: it opened with 90,000 in the first 48 hours —a record for the studio in the country— and kept climbing past 160,000 in early November. The film brings together Downey Jr. as Doctor Doom, Chris Evans, Chris Hemsworth, Pedro Pascal, Vanessa Kirby, Anthony Mackie, Florence Pugh, Tom Hiddleston, Ian McKellen and Patrick Stewart, and serves as the run-up to Avengers: Secret Wars, due in December 2027.",
+        "On the other side of the ring, Villeneuve closes Paul Atreides's story nineteen years after the events of the first film, with Chalamet as emperor and a cast that adds Zendaya, Florence Pugh, Robert Pattinson and Javier Bardem. Estimates reported by El Informador point to a combined global opening of $1.07 billion for the weekend, with particular tension in markets such as the US, UK, France, Germany, Italy, China and South Korea. El País puts Marvel's presales above $200 million, and AMC chief Adam Aron reminds that advance sales are usually only a fraction of the final box office.",
+        "There is also a pricing story. A Bloomberg report covered by Espinof notes that US chains are testing dynamic rates: on average, tickets for both films cost one dollar more than the rest, averaging $14.70 for Doomsday and $13.54 for Dune; in premium rooms, Dune reaches $20.46 thanks to its IMAX exclusivity while Marvel sits at $19.24 with its Infinity Vision format. In Spain, Cinesa already tried seat-based pricing and drew a flat rejection. In this zine we draw it with sand, a giant sun, a hero badge and two dates: because 2026's last box-office fight happens between December 17 and 18.",
+      ],
+      quote: '"Avengers opens on the 17th, Dune closes on the 18th: Dunesday is no longer an internet joke, it is 2026\'s last great box-office pulse."',
+    },
+  },
+  {
+    slug: 'tierra-desacostumbrada-netflix-jhumpa-lahiri',
+    category: 'series',
+    motif: 'tierra',
+    kanji: '土',
+    date: '2026-12-15',
+    sources: [
+      {
+        title: 'Cinerama — Tierra desacostumbrada: reparto, temporadas y dónde ver la serie',
+        url: 'https://cinerama.es/series/tierra-desacostumbrada/',
+      },
+      {
+        title: 'Cinco Días — Estos son los estrenos para la semana del 14 de diciembre en Netflix, Prime Video y más…',
+        url: 'https://cincodias.elpais.com/smartlife/smart-tv/2026-12-14/estrenos-semana-14-diciembre-plataformas.html',
+      },
+      {
+        title: 'El País — Tierra desacostumbrada (ficha de la serie)',
+        url: 'https://elpais.com/television/series/tierra-desacostumbrada/',
+      },
+    ],
+    es: {
+      title: "'Tierra desacostumbrada': Netflix lleva a Jhumpa Lahiri a la pantalla con Freida Pinto",
+      deck: "La serie de ocho episodios, creada por Madhuri Shekar y dirigida por Ritesh Batra, llega el 17 de diciembre: una madre bengalí vuelve a Cambridge y reabre las grietas de varias generaciones de inmigrantes.",
+      body: [
+        "Netflix estrena el próximo jueves 17 de diciembre Tierra desacostumbrada (Unaccustomed Earth), la adaptación en ocho episodios del libro de relatos que Jhumpa Lahiri publicó en 2008. La ficción está creada por Madhuri Shekar, dirigida por Ritesh Batra —responsable de The Lunchbox— y protagonizada por Freida Pinto, que también ejerce como productora ejecutiva. El reparto lo completan Siddharth, Sarayu Blue, Indraneil Sengupta, Parveen Kaur, Justin Bartha y Jayant Kripalani, con John Wells entre los productores.",
+        "La historia arranca con una crisis sanitaria que obliga a Parul, una madre volcada en su familia, a regresar con los suyos a Estados Unidos. De vuelta en la comunidad bengalí de Cambridge, en Massachusetts, la llegada de Amit despierta en ella deseos que llevaba mucho tiempo guardando y que acaban sacudiendo a su familia y a todo su entorno. Es un relato que cruza varias generaciones de inmigrantes indios y que mantiene el tono íntimo y doméstico de la prosa de Lahiri, donde las distancias familiares pesan tanto como las geográficas.",
+        "La serie aterriza en una semana de diciembre cargada de plataformas: Cinco Días la incluye entre los estrenos del 14 al 20, junto a la película Dulce destino (Netflix, 16 de diciembre), la segunda temporada de La jaula y Quiztopía (16 y 17 de diciembre), la llegada de las cuatro películas de Los juegos del hambre a HBO Max el 15 y la cuarta temporada de Blue Lights en Movistar Plus+ el 16. En ese catálogo, la adaptación de Lahiri ocupa un lugar distinto: no busca el evento, sino la historia de personajes.",
+        "Que una serie sobre la diáspora india, con reparto y equipo integrados por varias generaciones de intérpretes, se estrene en plena temporada de Harry Potter, Dune y Vengadores dice mucho de cómo se reparte hoy el público. Tierra desacostumbrada no necesita un despliegue de marketing enorme: le basta el nombre de Lahiri, el oficio de Batra y la presencia de Freida Pinto. En este zine la dibujamos con dos casas, un avión y una taza de té: porque volver a casa también puede ser una forma de partir.",
+      ],
+      quote: '«Volver a casa no es cerrar un capítulo: es descubrir que seguía abierto.»',
+    },
+    en: {
+      title: "'Unaccustomed Earth': Netflix brings Jhumpa Lahiri to the screen with Freida Pinto",
+      deck: "The eight-episode series, created by Madhuri Shekar and directed by Ritesh Batra, arrives on December 17: a Bengali mother returns to Cambridge and reopens the fault lines across generations of immigrants.",
+      body: [
+        "Netflix premieres on Thursday, December 17 Unaccustomed Earth (Tierra desacostumbrada), an eight-episode adaptation of the short-story collection Jhumpa Lahiri published in 2008. The series is created by Madhuri Shekar, directed by Ritesh Batra —the filmmaker behind The Lunchbox— and stars Freida Pinto, who also serves as executive producer. The cast is completed by Siddharth, Sarayu Blue, Indraneil Sengupta, Parveen Kaur, Justin Bartha and Jayant Kripalani, with John Wells among the producers.",
+        "The story begins when a health crisis forces Parul, a mother devoted to her family, to return with her own to the United States. Back in the Bengali community of Cambridge, Massachusetts, the arrival of Amit awakens long-buried desires that end up shaking her family and their whole circle. It is a tale that crosses several generations of Indian immigrants and keeps the intimate, domestic tone of Lahiri's prose, where family distances weigh as much as geographical ones.",
+        "The series lands in a busy December week for platforms: Cinco Días lists it among the releases of December 14–20, alongside the film Dulce destino (Netflix, December 16), season two of La jaula and Quiztopía (December 16 and 17), all four Hunger Games films arriving on HBO Max on the 15th and season four of Blue Lights on Movistar Plus+ on the 16th. In that catalogue, the Lahiri adaptation occupies a different place: it is not chasing an event, but a character story.",
+        "That a series about the Indian diaspora, with a cast and crew spanning several generations, opens in the middle of Harry Potter, Dune and Avengers season says a lot about how audiences are divided today. Unaccustomed Earth does not need a huge marketing push: Lahiri's name, Batra's craft and Freida Pinto's presence are enough. In this zine we draw it with two houses, a plane and a cup of tea: because coming home can also be a way of leaving.",
+      ],
+      quote: '"Coming home is not closing a chapter: it is discovering that it was still open."',
+    },
+  },
+  {
     slug: 'cine-2026-record-1134-estrenos-hechizo',
     category: 'cine',
     motif: 'taquilla',
@@ -576,8 +666,12 @@ export const CULTURA_ARTICLES: CulturaArticle[] = [
     category: 'cine',
     motif: 'goya',
     kanji: '賞',
-    date: '2026-12-09',
+    date: '2026-12-15',
     sources: [
+      {
+        title: 'Heraldo — La bola negra, El ser querido y Amarga Navidad, favoritas en las nominaciones de los Goya 2027',
+        url: 'https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/15/bola-negra-ser-querido-amarga-navidad-favoritas-las-nominaciones-los-goya-2027-2077264.html',
+      },
       {
         title: 'Academia de Cine — 232 largometrajes españoles aspiran a los Goya 2027',
         url: 'https://www.academiadecine.com/2026/11/24/232-largometrajes-espanoles-aspiran-a-los-premios-goya-2027/',
@@ -605,7 +699,7 @@ export const CULTURA_ARTICLES: CulturaArticle[] = [
       body: [
         'La Academia de Cine ha confirmado que 232 largometrajes españoles aspiran a los Goya 2027: 139 de ficción, 85 documentales y 8 de animación. Son catorce más que el año pasado, y entre ellos hay 75 óperas primas: casi un tercio de la carrera lo firman cineastas que van a por su primer cabezón.',
         'El desglose completo da la medida del año: 145 guiones originales y 44 adaptados, 19 películas europeas y 19 iberoamericanas compitiendo en sus categorías, y 45 cortometrajes repartidos a partes iguales entre ficción, documental y animación. En la lista larga conviven los nombres esperados —La bola negra, Amarga Navidad, Karateka— con debuts que nadie tenía apuntados.',
-        'Las nominaciones se anunciarán el martes 15 de diciembre a las 11:00, leídas por Irene Escolar y Ricardo Gómez y retransmitidas en directo por el canal de YouTube de los Goya. Es la primera gran cita del calendario: a partir de esa mañana, cada tertulia de cine del país tendrá la misma lista en la mano.',
+        'Las nominaciones a los Goya 2027 se conocen hoy, martes 15 de diciembre, a partir de las 11:00 en la Academia de Cine: Irene Escolar y Ricardo Gómez leen una lista en la que La bola negra (Javier Ambrossi y Javier Calvo), El ser querido (Rodrigo Sorogoyen) y Amarga Navidad (Pedro Almodóvar) llegan como grandes favoritas. Las dos primeras presentaron candidaturas en 21 categorías, y la expectativa está en si alguna supera el récord de 20 nominaciones de El buen patrón; en la misma jornada se conoce la lista corta de los Oscar. También suenan Yo no moriré de amor, de Marta Matute, 5 minutos más, de Javier Ruiz Caldera, Tres adioses, de Isabel Coixet y Ruega por nosotras, de Daniel Monzón.',
         'La gala ya tiene presentadora con nombre propio: Carmen Machi conducirá la 41ª edición el sábado 6 de febrero de 2027 en el Navarra Arena de Pamplona, con guion de Félix Sabroso y dirección de Ángel Custodio y Tinet Rubira. La actriz vuelve al escenario de los Goya dieciocho años después de presentarlos en 2009 y llega con un mensaje de celebración: «Estamos viviendo un año de cine español esplendoroso». Con Bardem, Carmen Maura, Almodóvar y Sorogoyen sonando en todas las quinielas, diciembre y enero van a ser un serial en sí mismos: nominaciones, Feroz, campaña y alfombra roja.',
       ],
       quote: '«75 óperas primas en la carrera: el cine español no está en transición, está en eclosión.»',
@@ -616,7 +710,7 @@ export const CULTURA_ARTICLES: CulturaArticle[] = [
       body: [
         'Spain\'s Film Academy has confirmed 232 Spanish features in the race for the 2027 Goya Awards: 139 fiction films, 85 documentaries and 8 animated works. That is fourteen more than last year, and 75 of them are first features: nearly a third of the field is chasing a first-ever bust of Goya.',
         'The full breakdown measures the year: 145 original screenplays and 44 adapted, 19 European and 19 Ibero-American films competing in their categories, and 45 shorts split evenly between fiction, documentary and animation. The longlist mixes the expected names —La bola negra, Amarga Navidad, Karateka— with debuts nobody had pencilled in.',
-        'Nominations will be announced on Tuesday, December 15 at 11:00, read by Irene Escolar and Ricardo Gómez and streamed live on the Goya YouTube channel. It is the season\'s first big date: from that morning on, every film conversation in the country will hold the same list.',
+        'The 2027 Goya nominations are announced today, Tuesday, December 15 from 11:00 at the Film Academy: Irene Escolar and Ricardo Gómez read a list in which La bola negra (Javier Ambrossi and Javier Calvo), El ser querido (Rodrigo Sorogoyen) and Amarga Navidad (Pedro Almodóvar) arrive as the big favourites. The first two submitted candidacies in 21 categories, and the question is whether either can beat El buen patrón\'s record of 20 nominations; the Oscars shortlist is also revealed the same day. Also in the conversation: Yo no moriré de amor by Marta Matute, 5 minutos más by Javier Ruiz Caldera, Tres adioses by Isabel Coixet and Ruega por nosotras by Daniel Monzón.',
         'The gala now has a host with a name: Carmen Machi will emcee the 41st edition on Saturday, February 6, 2027 at Navarra Arena in Pamplona, with a script by Félix Sabroso and direction by Ángel Custodio and Tinet Rubira. The actress returns to the Goya stage eighteen years after hosting in 2009, carrying a message of celebration: "We are living a splendid year for Spanish cinema." With Bardem, Carmen Maura, Almodóvar and Sorogoyen in every prediction pool, December and January will be a serial in themselves: nominations, Feroz awards, campaign trail and red carpet.',
       ],
       quote: '"75 first features in the race: Spanish cinema isn\'t in transition — it\'s in bloom."',
@@ -1198,6 +1292,20 @@ export const CULTURA_AGENDA: AgendaEvent[] = [
     url: 'https://www.premiosgoya.com/41-edicion/',
   },
   {
+    name: 'Dunesday · Vengadores: Doomsday + Dune: Parte Tres',
+    kanji: '砂',
+    place: 'Cines · España',
+    window: { es: '17–18 DIC 2026 · confirmado', en: 'DEC 17–18, 2026 · confirmed' },
+    url: 'https://www.warnerbros.es/peliculas/dune-parte-tres',
+  },
+  {
+    name: 'Tierra desacostumbrada · Netflix',
+    kanji: '土',
+    place: 'Netflix · España',
+    window: { es: '17 DIC 2026 · confirmado', en: 'DEC 17, 2026 · confirmed' },
+    url: 'https://cinerama.es/series/tierra-desacostumbrada/',
+  },
+  {
     name: 'Harry Potter · Serie HBO Max',
     kanji: '杖',
     place: 'HBO Max · España',
@@ -1310,6 +1418,13 @@ export const CULTURA_AGENDA: AgendaEvent[] = [
     url: 'https://bilbaobbklive.com/',
   },
   {
+    name: 'Leyendas del Rock 2027 · Unbreakable',
+    kanji: '雷',
+    place: 'Villena · Alicante',
+    window: { es: '11–14 AGO 2027 · confirmado', en: 'AUG 11–14, 2027 · confirmed' },
+    url: 'https://www.leyendasdelrockfestival.com/cartel-completo-leyendas-del-rock-2027/',
+  },
+  {
     name: 'Canela Party 2027 · 20 aniversario',
     kanji: '祝',
     place: 'Torremolinos · Recinto Ferial',
@@ -1333,6 +1448,9 @@ export const CULTURA_UI = {
     heroVertical: 'シネマ・ドラマ・テレビ',
     ticker: [
       '2026 · 1.134 estrenos, récord absoluto',
+      'Dunesday · Vengadores 17 dic, Dune 18 dic',
+      'Tierra desacostumbrada · Netflix 17 dic',
+      'Goya 2027 · nominaciones hoy',
       'Harry Potter · HBO Max 25 dic, sin Rowling en Londres',
       'Hombres G · 3 jul en el Metropolitano',
       'Cine español · récord: 133 M€',
@@ -1341,6 +1459,7 @@ export const CULTURA_UI = {
       'En nombre de otro · ya en Netflix',
       'El caballero de los Siete Reinos · 22 feb',
       'Bilbao BBK Live · The xx y Pixies',
+      'Leyendas del Rock 2027 · Saxon y Mercyful Fate',
       'Cartas de Estado · Oso de Oro en salas',
       'Supersubmarina · 2 mar en Madrid',
       'Canela Party · 20 aniversario',
@@ -1406,6 +1525,9 @@ export const CULTURA_UI = {
     heroVertical: 'シネマ・ドラマ・テレビ',
     ticker: [
       '2026 · 1,134 releases, all-time record',
+      'Dunesday · Avengers Dec 17, Dune Dec 18',
+      'Unaccustomed Earth · Netflix Dec 17',
+      'Goya 2027 · nominees today',
       'Harry Potter · HBO Max Dec 25, Rowling absent',
       'Hombres G · Jul 3 at the Metropolitano',
       'Spanish cinema · record: €133m',
@@ -1414,6 +1536,7 @@ export const CULTURA_UI = {
       'En nombre de otro · now on Netflix',
       'The Knight of the Seven Kingdoms · Feb 22',
       'Bilbao BBK Live · The xx & Pixies',
+      'Leyendas del Rock 2027 · Saxon & Mercyful Fate',
       'Cartas de Estado · Golden Bear in cinemas',
       'Supersubmarina · Mar 2 in Madrid',
       'Canela Party · 20th anniversary',
