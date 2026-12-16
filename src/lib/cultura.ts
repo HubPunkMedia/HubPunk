@@ -36,11 +36,109 @@ export const CULTURA_CATEGORY_META: Record<
 
 export const CULTURA_ARTICLES: CulturaArticle[] = [
   {
+    slug: 'las-chicas-de-valley-high-netflix',
+    category: 'series',
+    motif: 'valley',
+    kanji: '学',
+    date: '2026-12-16',
+    sources: [
+      {
+        title: 'El País — Las chicas de Valley High (ficha de la serie)',
+        url: 'https://elpais.com/television/series/las-chicas-de-valley-high/',
+      },
+      {
+        title: 'elDiario.es Vertele — 10 series que llegan esta semana a las plataformas y un llamativo estreno de ficción en abierto en Mediaset',
+        url: 'https://www.eldiario.es/vertele/series/10-series-llegan-semana-plataformas-llamativo-estreno-ficcion-abierto-mediaset_1_13734895.html',
+      },
+      {
+        title: 'SensaCine — Las chicas de Valley High (ficha de la serie)',
+        url: 'https://www.sensacine.com/series/serie-1000003563/',
+      },
+      {
+        title: 'Netflix — Sunshine Girls (ficha oficial)',
+        url: 'https://www.netflix.com/es/title/82010399',
+      },
+      {
+        title: "The Hollywood Reporter — 'Sunshine Girls' Review: Generic Netflix Teen Microdrama",
+        url: 'https://www.hollywoodreporter.com/tv/tv-reviews/sunshine-girls-review-netflix-1236776613/',
+      },
+    ],
+    es: {
+      title: "'Las chicas de Valley High': Netflix estrena este 15 de diciembre su microdrama adolescente",
+      deck: 'Diez episodios de entre 13 y 18 minutos, creados por Rob Fishman y Nuria Anson y protagonizados por Alma Marian, Erin Rose Park e Isabella Fowler: una neoyorquina, una amante de los caballos y una influencer en un instituto de California.',
+      body: [
+        'Netflix estrenó este martes 15 de diciembre Las chicas de Valley High, titulada Sunshine Girls en inglés, una serie juvenil de diez episodios que sigue a Olivia (Alma Marian), una chica ambiciosa de Nueva York que se muda a Valley Hills, un tranquilo suburbio de California, después del divorcio de sus padres. En el instituto Valley High conoce a Taylor (Isabella Fowler), apasionada de los caballos, y a Riley (Erin Rose Park), una influencer local. Juntas afrontan el primer año de preparatoria entre dramas familiares, primeros besos y comienzos difíciles. La serie está creada por Rob Fishman y Nuria Anson y dirigida por Allex Tarr; el reparto lo completan Dylan Kate, Cal Tolentino, Richard Flippo, Andrew Ozuna y Trevor Van Uden.',
+        'El formato es parte de la propuesta: diez capítulos de entre 13 y 18 minutos —el primero dura 18, los demás suelen quedarse en 14—, pensados para un consumo rápido y móvil. Vertele la incluye en la lista de series que llegan esta semana a las plataformas, del 14 al 20 de diciembre, junto a la española Tierra desacostumbrada (Netflix, 17), Quiztopía (Netflix, 17), La isla misteriosa (Disney+, 16), la cuarta temporada de Blue Lights (Movistar Plus+, 16) y el preestreno de CIA en Cuatro (16). Es, de hecho, una de las pocas ficciones juveniles de una semana dominada por estrenos grandes y franquicias.',
+        'Las tramas de la temporada pasan por el equipo de debate, la fiebre por los caballos, las fiestas de instituto y el mundo de los influencers: Riley intenta colarse en el circuito de una creadora de contenido llamada Alfie en el episodio cinco, y en el noveno un rodaje en la playa le enseña otra cara del oficio. Netflix la etiqueta como drama adolescente estadounidense de formato corto, con la amistad femenina y el instituto como ejes, y la propia plataforma la clasifica entre lo feel-good, lo juvenil y lo de instituto: ningún capítulo pasa de 18 minutos y la temporada entera se ve como un trimestre partido en diez piezas.',
+        'La recepción crítica no ha sido entusiasta. The Hollywood Reporter titula su crítica «un microdrama adolescente genérico de Netflix» y TheWrap la resume como «ficción juvenil derivativa», aunque ambas reconocen que el público adolescente puede encontrar cosas que amar en su ligereza. En una semana de Goya, Oscar y taquillas millonarias, Las chicas de Valley High hace ruido por lo contrario: diez episodios breves, tres amigas y ningún intento de ser una saga. En este zine lo dibujamos con taquillas, un teléfono con corazón y tres chicas: porque el instituto también cabe en quince minutos.',
+      ],
+      quote: '«Diez episodios de quince minutos: Netflix no busca una saga, busca tu recreo.»',
+    },
+    en: {
+      title: "'Sunshine Girls': Netflix launches its teen microdrama on December 15",
+      deck: 'Ten episodes of 13 to 18 minutes, created by Rob Fishman and Nuria Anson and starring Alma Marian, Erin Rose Park and Isabella Fowler: a New Yorker, a horse lover and an influencer at a California high school.',
+      body: [
+        'Netflix released Las chicas de Valley High —Sunshine Girls in English— on Tuesday, December 15, a ten-episode teen series following Olivia (Alma Marian), a go-getting New York girl who moves to Valley Hills, a quiet California suburb, after her parents\' divorce. At Valley High she meets Taylor (Isabella Fowler), who is devoted to horses, and Riley (Erin Rose Park), a local influencer. Together they face freshman year between family drama, first kisses and difficult starts. The series is created by Rob Fishman and Nuria Anson and directed by Allex Tarr; the cast also includes Dylan Kate, Cal Tolentino, Richard Flippo, Andrew Ozuna and Trevor Van Uden.',
+        'The format is part of the pitch: ten episodes running 13 to 18 minutes —the first runs 18, the rest mostly settle around 14—, built for quick, phone-friendly viewing. Vertele lists it among the series arriving this week on platforms, December 14–20, alongside the Spanish Unaccustomed Earth (Netflix, 17), Quiztopía (Netflix, 17), The Mysterious Island (Disney+, 16), season four of Blue Lights (Movistar Plus+, 16) and the CIA preview on Cuatro (16). It is, in fact, one of the few teen fictions in a week dominated by big launches and franchises.',
+        'The season\'s stories run through the debate team, horse fever, high-school parties and influencer culture: Riley angles for an invite to meet creator Alfie in episode five, and in episode nine a beach shoot shows her another side of the job. Netflix tags it as a US short-form teen drama, with female friendship and school as its axes, and the platform itself files it under feel-good, youth and high school: no episode runs past 18 minutes and the whole season plays like one long school term cut into ten pieces.',
+        'Critical reception has been lukewarm. The Hollywood Reporter calls it a \'generic Netflix teen microdrama\' and TheWrap sums it up as \'derivative YA fluff\', though both concede that teen audiences may find plenty to love in its lightness. In a week of Goya, Oscar and million-dollar box office, Las chicas de Valley High makes noise for the opposite reason: ten short episodes, three friends and no ambition to be a saga. In this zine we draw it with lockers, a phone with a heart and three girls: because high school also fits in fifteen minutes.',
+      ],
+      quote: '"Ten fifteen-minute episodes: Netflix isn\'t chasing a saga, it\'s chasing your lunch break."',
+    },
+  },
+  {
+    slug: 'cia-spin-off-fbi-cuatro-energy',
+    category: 'tv',
+    motif: 'cia',
+    kanji: '密',
+    date: '2026-12-16',
+    sources: [
+      {
+        title: "FormulaTV — Cuatro preestrena 'CIA', el spin-off de 'FBI' con Tom Ellis, antes de trasladarla a Energy",
+        url: 'https://www.formulatv.com/noticias/cuatro-preestrena-cia-spin-off-fbi-tom-ellis-138979/',
+      },
+      {
+        title: 'elDiario.es Vertele — 10 series que llegan esta semana a las plataformas y un llamativo estreno de ficción en abierto en Mediaset',
+        url: 'https://www.eldiario.es/vertele/series/10-series-llegan-semana-plataformas-llamativo-estreno-ficcion-abierto-mediaset_1_13734895.html',
+      },
+      {
+        title: "El Periódico — Cuatro preestrena este miércoles 'CIA', el esperado spin-off de 'FBI' antes de...",
+        url: 'https://www.elperiodico.com/es/tele/yotele/20261214/cuatro-preestrena-miercoles-cia-esperado-spin-off-fbi-137479751',
+      },
+      {
+        title: "Mediaset — Cuatro preestrena 'CIA', spin-off de la serie 'FBI' protagonizado por Tom Ellis",
+        url: 'https://www.mediaset.es/comunicacion/television/cuatro/20261214/cuatro-preestrena-cia-serie-protagonizada-tom-ellis_18_020942832.html',
+      },
+    ],
+    es: {
+      title: "'CIA': el spin-off de 'FBI' con Tom Ellis se estrena esta noche en Cuatro antes de pasar a Energy",
+      deck: 'Mediaset preestrena este miércoles 16 a las 23:00 los dos primeros capítulos de la ficción de Dick Wolf, con Tom Ellis (Lucifer) y Nick Gehlfuss (Chicago Med) como dos agentes incompatibles; la emisión semanal arranca en Energy el 23 de diciembre a las 22:45.',
+      body: [
+        'Cuatro emite este miércoles 16 de diciembre a partir de las 23:00 los dos primeros episodios de CIA, el último spin-off de FBI creado por Dick Wolf y David Hudgins. La serie llega a Mediaset España como preestreno antes de instalarse en Energy, donde su emisión semanal arrancará el miércoles 23 de diciembre a las 22:45. Tom Ellis —Lucifer— interpreta a Colin Glass, agente de la CIA, y Nick Gehlfuss —el doctor Will Halstead en Chicago Med— a Bill Goodman, veterano del FBI. Completan el reparto Natalee Linez y Necar Zadegan, y Jeremy Sisto recupera a Jubal Valentine, de FBI, en varios capítulos de la primera temporada.',
+        'El arranque marca la diferencia entre los dos protagonistas: Glass no tiene reparos en saltarse las normas y Goodman se ciñe al reglamento. Trabajan juntos desde las oficinas de la CIA en Nueva York para investigar amenazas en suelo estadounidense. El primer caso es el robo a plena luz del día de un arma ultrasecreta a un contratista de defensa; en el segundo episodio, que Cuatro emite la misma noche, recurren a un oficial de inteligencia extranjero que pretende desertar para localizar a un contrabandista interceptado en la frontera del estado de Nueva York con una carga sin identificar.',
+        'España la recibe con la segunda temporada ya en marcha en Estados Unidos. CBS estrenó CIA el 23 de febrero de 2026 y anunció su renovación apenas un mes después; el primer capítulo reunió a 8,4 millones de espectadores en sus primeros siete días entre televisión y streaming, según FormulaTV. La cadena amplió de doce a 22 los episodios previstos de la segunda temporada, que arrancó el 5 de octubre. La serie suma ya dos temporadas y 34 capítulos en su ficha estadounidense.',
+        'Mediaset usa Cuatro como escaparate y deja la continuidad en Energy, el canal temático, una estrategia habitual para probar ficción internacional en abierto. Vertele la destaca como el estreno de ficción en abierto más llamativo de la semana, en una parrilla del miércoles 16 que también incluye La isla misteriosa en Disney+ y la cuarta temporada de Blue Lights en Movistar Plus+. CIA no busca reinventar el procedimental: busca una pareja con química y un caso por episodio. En este zine lo dibujamos con una carpeta, una lupa y dos tarjetas de agente: porque el agente de la CIA también tiene que rellenar informes.',
+      ],
+      quote: '«Dos agentes, un caso por episodio y una carpeta por abrir: el procedimental de siempre, ahora en abierto.»',
+    },
+    en: {
+      title: "'CIA': the FBI spin-off with Tom Ellis premieres tonight on Cuatro before moving to Energy",
+      deck: "Mediaset previews the first two episodes of Dick Wolf's series this Wednesday the 16th at 23:00, with Tom Ellis (Lucifer) and Nick Gehlfuss (Chicago Med) as incompatible agents; the weekly run starts on Energy on December 23 at 22:45.",
+      body: [
+        'Cuatro airs the first two episodes of CIA, the latest FBI spin-off from Dick Wolf and David Hudgins, this Wednesday, December 16 from 23:00. The series arrives on Mediaset España as a preview before settling on Energy, where its weekly run begins on Wednesday, December 23 at 22:45. Tom Ellis —Lucifer— plays CIA agent Colin Glass and Nick Gehlfuss —Dr. Will Halstead in Chicago Med— plays FBI veteran Bill Goodman. The cast also includes Natalee Linez and Necar Zadegan, with Jeremy Sisto reprising his FBI role as Jubal Valentine across several first-season episodes.',
+        'The opening sets the two leads apart: Glass has no problem bending the rules, while Goodman sticks to the book. They work together from the CIA\'s New York offices to investigate threats on US soil. The first case is the daylight theft of an ultra-secret weapon from a defence contractor; in the second episode, airing the same night on Cuatro, they turn to a foreign intelligence officer who wants to defect in order to track down a smuggler intercepted on the New York state border with an unidentified cargo.',
+        'Spain gets it with the second season already under way in the US. CBS premiered CIA on February 23, 2026, and announced its renewal barely a month later; the first episode drew 8.4 million viewers over its first seven days across television and streaming, according to FormulaTV. The network expanded the second season from twelve to 22 planned episodes; it launched on October 5. The show\'s US listing already counts two seasons and 34 episodes.',
+        'Mediaset uses Cuatro as a showcase and leaves continuity to Energy, its thematic channel, a familiar way of testing international fiction on free-to-air. Vertele highlights it as the week\'s most notable free-to-air fiction launch, on a Wednesday the 16th schedule that also includes The Mysterious Island on Disney+ and season four of Blue Lights on Movistar Plus+. CIA is not trying to reinvent the procedural: it wants a pair with chemistry and one case per episode. In this zine we draw it with a folder, a magnifier and two agent badges: because the CIA agent still has paperwork to file.',
+      ],
+      quote: '"Two agents, one case per episode and a folder left to open: the same old procedural, now free-to-air."',
+    },
+  },
+  {
     slug: 'dunesday-vengadores-doomsday-dune-parte-tres',
     category: 'cine',
     motif: 'dunes',
     kanji: '砂',
-    date: '2026-12-15',
+    date: '2026-12-16',
     sources: [
       {
         title: "El Informador — 'Avengers Doomsday' y 'Dune 3' rompen récord en taquilla antes de su estreno",
@@ -58,28 +156,40 @@ export const CULTURA_ARTICLES: CulturaArticle[] = [
         title: "Espinof — Las entradas para ver 'Vengadores Doomsday' y 'Dune 3' serán más caras que las del resto de películas",
         url: 'https://www.espinof.com/estrenos/entradas-para-ver-vengadores-doomsday-dune-3-seran-caras-que-resto-peliculas-precios-dinamicos-llegan-a-cines-estados-unidos',
       },
+      {
+        title: "eCartelera — 'Vengadores: Doomsday' recibe reacciones mixtas en las primeras impresiones de la crítica",
+        url: 'https://www.ecartelera.com/noticias/vengadores-doomsday-reacciones-mixtas-primeras-impresiones-84159/',
+      },
+      {
+        title: "Swissinfo / EFE — 'Avengers: Doomsday' llega a China antes que a EE. UU. y anima su debilitada taquilla",
+        url: 'https://www.swissinfo.ch/spa/%27avengers%3A-doomsday%27-llega-a-china-antes-que-a-ee.uu.-y-anima-su-debilidada-taquilla/92549617',
+      },
+      {
+        title: "Bloomberg Línea — 'Avengers: Doomsday' y 'Dune 3' superan US$100 millones en preventas y rompen récord en AMC",
+        url: 'https://www.bloomberglinea.com/estilo-de-vida/avengers-doomsday-y-dune-3-superan-us100-millones-en-preventas-y-rompen-record-en-amc/',
+      },
     ],
     es: {
-      title: "'Dunesday': Vengadores: Doomsday abre el 17 y Dune: Parte Tres llega el 18 para reventar la taquilla",
-      deck: "Las dos superproducciones se citan en la cartelera española en días consecutivos —Doomsday el jueves 17, Dune el viernes 18— con 375.000 entradas de preventa para Marvel, una proyección de 1.070 millones de dólares en el debut global conjunto y precios dinámicos en EE. UU.",
+      title: "'Dunesday': Vengadores: Doomsday abre el 17 entre reacciones divididas y Dune: Parte Tres llega el 18",
+      deck: "Las dos superproducciones llegan a la cartelera española en días consecutivos —Doomsday el jueves 17, Dune el viernes 18— tras una premiere en Los Ángeles de opiniones enfrentadas y con Doomsday ya en cines de China desde hoy; 375.000 entradas de preventa en España y precios dinámicos en EE. UU.",
       body: [
-        "'Dunesday' ya tiene fechas en España. Vengadores: Doomsday, la nueva película de Anthony y Joe Russo, llega a las salas españolas el jueves 17 de diciembre, un día antes que en Estados Unidos, y Dune: Parte Tres, el cierre de la trilogía de Denis Villeneuve, hace lo propio el viernes 18. El choque de calendario, bautizado por las redes a partir de una broma entre Robert Downey Jr. y Timothée Chalamet, recuerda al 'Barbenheimer' de 2023: dos películas gigantes compitiendo por las mismas pantallas y el mismo fin de semana navideño.",
-        "Los números de la preventa alimentan la expectativa. Según los datos que maneja Disney, Vengadores: Doomsday supera las 375.000 entradas vendidas en España cinco días antes del estreno: arrancó con 90.000 en las primeras 48 horas —récord para un lanzamiento del estudio en el país— y siguió subiendo hasta rebasar las 160.000 a comienzos de noviembre. La cinta reúne a Downey Jr. como Doctor Doom, Chris Evans, Chris Hemsworth, Pedro Pascal, Vanessa Kirby, Anthony Mackie, Florence Pugh, Tom Hiddleston, Ian McKellen y Patrick Stewart, y funciona como antesala de Vengadores: Secret Wars, prevista para diciembre de 2027.",
+        "'Dunesday' ya tiene fechas en España. Vengadores: Doomsday, la nueva película de Anthony y Joe Russo, llega a las salas españolas el jueves 17 de diciembre, un día antes que en Estados Unidos, y Dune: Parte Tres, el cierre de la trilogía de Denis Villeneuve, hace lo propio el viernes 18. El choque de calendario, bautizado por las redes a partir de una broma entre Robert Downey Jr. y Timothée Chalamet, recuerda al 'Barbenheimer' de 2023: dos películas gigantes compitiendo por las mismas pantallas y el mismo fin de semana navideño. La premiere de Doomsday en Los Ángeles, el martes 15, dejó reacciones divididas: Variety habló de «el blockbuster con el que todo fan de los superhéroes haya soñado» y Wired se declaró «decepcionado» por una trama demasiado compleja; el único consenso es que exige conocer buena parte del universo Marvel y que el primer acto es lo mejor. Este miércoles 16 la película llega a China dos días antes que a Estados Unidos.",
+        "Los números de la preventa alimentan la expectativa. Según los datos que maneja Disney, Vengadores: Doomsday supera las 375.000 entradas vendidas en España cinco días antes del estreno: arrancó con 90.000 en las primeras 48 horas —récord para un lanzamiento del estudio en el país— y siguió subiendo hasta rebasar las 160.000 a comienzos de noviembre. Bloomberg Línea cifra en más de 100 millones de dólares las preventas conjuntas de Doomsday y Dune 3 y habla de récord en AMC. En China, EFE recoge que la película superó los 300 millones de yuanes (unos 45 millones de dólares) en venta anticipada; Maoyan registraba a primera hora del miércoles unos 175 millones de yuanes (26 millones de dólares) en entradas para el día, el 99% de la recaudación y tres cuartas partes de las sesiones. El estreno rompe una racha de 68 días sin alcanzar los 100 millones de yuanes diarios, aunque Dengta prevé unos 2.400 millones de yuanes (358 millones de dólares) frente a los 633 millones que Endgame hizo en el país. La cinta reúne a Downey Jr. como Doctor Doom, Chris Evans, Chris Hemsworth, Pedro Pascal, Vanessa Kirby, Anthony Mackie, Florence Pugh, Tom Hiddleston, Ian McKellen y Patrick Stewart, y funciona como antesala de Vengadores: Secret Wars, prevista para diciembre de 2027.",
         "En el otro lado del ring, Villeneuve cierra la historia de Paul Atreides diecinueve años después de los hechos de la primera entrega, con Chalamet como emperador y un reparto que suma a Zendaya, Florence Pugh, Robert Pattinson y Javier Bardem. Las estimaciones recogidas por El Informador apuntan a un debut global conjunto de 1.070 millones de dólares para el fin de semana, con especial tensión en mercados como Estados Unidos, Reino Unido, Francia, Alemania, Italia, China y Corea del Sur. El País cifra en más de 200 millones las preventas de la película de Marvel, y el presidente de AMC, Adam Aron, recuerda que las ventas anticipadas suelen ser solo una fracción de la taquilla final.",
         "También hay una historia de precios. Un informe de Bloomberg recogido por Espinof señala que las cadenas estadounidenses están probando tarifas dinámicas: de media, las entradas de ambas películas cuestan un dólar más que el resto, con un promedio de 14,70 dólares para Doomsday y 13,54 para Dune; en salas premium, Dune alcanza los 20,46 dólares por su exclusividad en IMAX y Marvel se queda en 19,24 con su formato Infinity Vision. En España, Cinesa ya probó un sistema de precios por butaca que recibió un rechazo rotundo. En este zine lo dibujamos con arena, un sol gigante, una chapa de héroe y dos fechas: porque el último pulso de la taquilla de 2026 se juega entre el 17 y el 18 de diciembre.",
       ],
-      quote: '«Vengadores abre el 17, Dune cierra el 18: el Dunesday ya no es una broma de redes, es el último gran pulso de la taquilla de 2026.»',
+      quote: '«Vengadores abre el 17, Dune cierra el 18: el Dunesday ya no es una broma de redes, y la crítica todavía no se ha puesto de acuerdo.»',
     },
     en: {
-      title: "'Dunesday': Avengers: Doomsday opens on the 17th and Dune: Part Three lands on the 18th to blow up the box office",
-      deck: "The two blockbusters hit Spanish cinemas on consecutive days —Doomsday on Thursday the 17th, Dune on Friday the 18th— with 375,000 presale tickets for Marvel, a projected $1.07 billion combined global opening and dynamic pricing in the US.",
+      title: "'Dunesday': Avengers: Doomsday opens on the 17th amid mixed reactions and Dune: Part Three lands on the 18th",
+      deck: "The two blockbusters reach Spanish cinemas on consecutive days —Doomsday on Thursday the 17th, Dune on Friday the 18th— after a Los Angeles premiere of divided opinions and with Doomsday already in Chinese cinemas from today; 375,000 presale tickets in Spain and dynamic pricing in the US.",
       body: [
-        "'Dunesday' now has dates in Spain. Avengers: Doomsday, the new film from Anthony and Joe Russo, reaches Spanish theatres on Thursday, December 17, one day before the US, and Dune: Part Three, the finale of Denis Villeneuve's trilogy, follows on Friday the 18th. The calendar collision, named online after a joke between Robert Downey Jr. and Timothée Chalamet, echoes 2023's 'Barbenheimer': two giant films fighting for the same screens on the same Christmas weekend.",
-        "Presale numbers are fuelling the hype. According to figures handled by Disney, Avengers: Doomsday has sold more than 375,000 tickets in Spain five days before release: it opened with 90,000 in the first 48 hours —a record for the studio in the country— and kept climbing past 160,000 in early November. The film brings together Downey Jr. as Doctor Doom, Chris Evans, Chris Hemsworth, Pedro Pascal, Vanessa Kirby, Anthony Mackie, Florence Pugh, Tom Hiddleston, Ian McKellen and Patrick Stewart, and serves as the run-up to Avengers: Secret Wars, due in December 2027.",
+        "'Dunesday' now has dates in Spain. Avengers: Doomsday, the new film from Anthony and Joe Russo, reaches Spanish theatres on Thursday, December 17, one day before the US, and Dune: Part Three, the finale of Denis Villeneuve's trilogy, follows on Friday the 18th. The calendar collision, named online after a joke between Robert Downey Jr. and Timothée Chalamet, echoes 2023's 'Barbenheimer': two giant films fighting for the same screens on the same Christmas weekend. The Los Angeles premiere on Tuesday the 15th brought divided reactions: Variety called it 'the blockbuster every superhero fan has dreamed of' while Wired admitted it was 'disappointed' by an overcomplicated plot; the only consensus is that it demands knowledge of much of the Marvel universe and that the first act is the best. This Wednesday the 16th the film opens in China, two days before the US.",
+        "Presale numbers are fuelling the hype. According to figures handled by Disney, Avengers: Doomsday has sold more than 375,000 tickets in Spain five days before release: it opened with 90,000 in the first 48 hours —a record for the studio in the country— and kept climbing past 160,000 in early November. Bloomberg Línea puts combined presales for Doomsday and Dune 3 above $100 million and reports a record at AMC. In China, EFE reports the film topped 300 million yuan (about $45 million) in advance sales; Maoyan logged some 175 million yuan ($26 million) in tickets for Wednesday early in the day, 99% of box-office takings and three quarters of scheduled screenings. The launch ends a 68-day streak without a 100-million-yuan day, though Dengta forecasts around 2.4 billion yuan ($358 million) against the $633 million Endgame made in the country. The film brings together Downey Jr. as Doctor Doom, Chris Evans, Chris Hemsworth, Pedro Pascal, Vanessa Kirby, Anthony Mackie, Florence Pugh, Tom Hiddleston, Ian McKellen and Patrick Stewart, and serves as the run-up to Avengers: Secret Wars, due in December 2027.",
         "On the other side of the ring, Villeneuve closes Paul Atreides's story nineteen years after the events of the first film, with Chalamet as emperor and a cast that adds Zendaya, Florence Pugh, Robert Pattinson and Javier Bardem. Estimates reported by El Informador point to a combined global opening of $1.07 billion for the weekend, with particular tension in markets such as the US, UK, France, Germany, Italy, China and South Korea. El País puts Marvel's presales above $200 million, and AMC chief Adam Aron reminds that advance sales are usually only a fraction of the final box office.",
         "There is also a pricing story. A Bloomberg report covered by Espinof notes that US chains are testing dynamic rates: on average, tickets for both films cost one dollar more than the rest, averaging $14.70 for Doomsday and $13.54 for Dune; in premium rooms, Dune reaches $20.46 thanks to its IMAX exclusivity while Marvel sits at $19.24 with its Infinity Vision format. In Spain, Cinesa already tried seat-based pricing and drew a flat rejection. In this zine we draw it with sand, a giant sun, a hero badge and two dates: because 2026's last box-office fight happens between December 17 and 18.",
       ],
-      quote: '"Avengers opens on the 17th, Dune closes on the 18th: Dunesday is no longer an internet joke, it is 2026\'s last great box-office pulse."',
+      quote: '"Avengers opens on the 17th, Dune closes on the 18th: Dunesday is no longer an internet joke, and critics still cannot agree."',
     },
   },
   {
@@ -666,11 +776,23 @@ export const CULTURA_ARTICLES: CulturaArticle[] = [
     category: 'cine',
     motif: 'goya',
     kanji: '賞',
-    date: '2026-12-15',
+    date: '2026-12-16',
     sources: [
       {
-        title: 'Heraldo — La bola negra, El ser querido y Amarga Navidad, favoritas en las nominaciones de los Goya 2027',
+        title: "Heraldo — La bola negra, El ser querido y Amarga Navidad, favoritas en las nominaciones de los Goya 2027",
         url: 'https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/15/bola-negra-ser-querido-amarga-navidad-favoritas-las-nominaciones-los-goya-2027-2077264.html',
+      },
+      {
+        title: "20minutos / Cinemanía — Premios Goya 2027: 'La bola negra' arrasa con 20 nominaciones por delante de 'El ser querido' y 'Amarga Navidad'",
+        url: 'https://www.20minutos.es/cinemania/noticias/premios-goya-2027-directo-nominaciones-mejor-cine-espanol_7073270_6.html',
+      },
+      {
+        title: "eCartelera — Nominaciones a los Goya 2027: 'La bola negra' iguala el récord de 'El buen patrón' con 20 candidaturas",
+        url: 'https://www.ecartelera.com/noticias/nominaciones-premios-goya-2027-84158/',
+      },
+      {
+        title: 'No Solo Cine — Lista completa de nominaciones de los premios Goya 2027',
+        url: 'https://www.nosolocine.net/lista-completa-de-nominaciones-de-los-premios-goya-2027-se-han-dado-a-conocer-hoy-martes-15-de-diciembre-de-2026/',
       },
       {
         title: 'Academia de Cine — 232 largometrajes españoles aspiran a los Goya 2027',
@@ -694,26 +816,26 @@ export const CULTURA_ARTICLES: CulturaArticle[] = [
       },
     ],
     es: {
-      title: 'Goya 2027: 232 películas, Pamplona y una cuenta atrás que empieza el 15 de diciembre',
-      deck: 'La 41ª edición bate su récord de aspirantes —75 óperas primas incluidas— y anunciará nominados con Irene Escolar y Ricardo Gómez antes de la gala del 6 de febrero en Navarra Arena.',
+      title: "Goya 2027: 'La bola negra' iguala el récord con 20 nominaciones y el 6 de febrero se juega en Pamplona",
+      deck: "La película de Los Javis lidera la carrera de la 41ª edición con 20 candidaturas —récord compartido con El buen patrón— por delante de El ser querido (14) y Amarga Navidad (9); 5 minutos más suma 7, Sacamantecas 6 y Yo no moriré de amor 5.",
       body: [
         'La Academia de Cine ha confirmado que 232 largometrajes españoles aspiran a los Goya 2027: 139 de ficción, 85 documentales y 8 de animación. Son catorce más que el año pasado, y entre ellos hay 75 óperas primas: casi un tercio de la carrera lo firman cineastas que van a por su primer cabezón.',
         'El desglose completo da la medida del año: 145 guiones originales y 44 adaptados, 19 películas europeas y 19 iberoamericanas compitiendo en sus categorías, y 45 cortometrajes repartidos a partes iguales entre ficción, documental y animación. En la lista larga conviven los nombres esperados —La bola negra, Amarga Navidad, Karateka— con debuts que nadie tenía apuntados.',
-        'Las nominaciones a los Goya 2027 se conocen hoy, martes 15 de diciembre, a partir de las 11:00 en la Academia de Cine: Irene Escolar y Ricardo Gómez leen una lista en la que La bola negra (Javier Ambrossi y Javier Calvo), El ser querido (Rodrigo Sorogoyen) y Amarga Navidad (Pedro Almodóvar) llegan como grandes favoritas. Las dos primeras presentaron candidaturas en 21 categorías, y la expectativa está en si alguna supera el récord de 20 nominaciones de El buen patrón; en la misma jornada se conoce la lista corta de los Oscar. También suenan Yo no moriré de amor, de Marta Matute, 5 minutos más, de Javier Ruiz Caldera, Tres adioses, de Isabel Coixet y Ruega por nosotras, de Daniel Monzón.',
-        'La gala ya tiene presentadora con nombre propio: Carmen Machi conducirá la 41ª edición el sábado 6 de febrero de 2027 en el Navarra Arena de Pamplona, con guion de Félix Sabroso y dirección de Ángel Custodio y Tinet Rubira. La actriz vuelve al escenario de los Goya dieciocho años después de presentarlos en 2009 y llega con un mensaje de celebración: «Estamos viviendo un año de cine español esplendoroso». Con Bardem, Carmen Maura, Almodóvar y Sorogoyen sonando en todas las quinielas, diciembre y enero van a ser un serial en sí mismos: nominaciones, Feroz, campaña y alfombra roja.',
+        'La lista que leyeron Irene Escolar y Ricardo Gómez el martes 15 de diciembre confirmó el favoritismo: La bola negra, de Javier Ambrossi y Javier Calvo, suma 20 nominaciones e iguala el récord que El buen patrón firmó en 2021. Le siguen El ser querido, de Rodrigo Sorogoyen, con 14; Amarga Navidad, de Pedro Almodóvar, con 9; 5 minutos más, de Javier Ruiz Caldera, con 7; Sacamantecas, con 6; y Yo no moriré de amor, de Marta Matute, con 5. Mejor película se decide entre 5 minutos más, El director, El ser querido, La bola negra y Tres adioses. En dirección compiten Ruiz Caldera, Almodóvar, Sorogoyen, Ambrossi y Calvo e Isabel Coixet. En interpretación, Bárbara Lennie, Carmen Maura, Victoria Luengo, Marina Salas y Aina Clotet; y Álvaro Cervantes, David Verdaguer, Eduard Fernández, Javier Bardem y Alberto San Juan. La bola negra coloca además a Lola Dueñas, Penélope Cruz, Carlos González, Miguel Bernardeau, Yenesi y Guitarricadelafuente entre sus candidatos.',
+        'Con la lista ya sobre la mesa, la gala mantiene presentadora con nombre propio: Carmen Machi conducirá la 41ª edición el sábado 6 de febrero de 2027 en el Navarra Arena de Pamplona, con guion de Félix Sabroso y dirección de Ángel Custodio y Tinet Rubira. La actriz vuelve al escenario de los Goya dieciocho años después de presentarlos en 2009 y llega con un mensaje de celebración: «Estamos viviendo un año de cine español esplendoroso». En la misma jornada del 15, La bola negra pasó el corte de los Oscar en cinco categorías —película internacional, casting, fotografía, banda sonora y canción original—, así que diciembre y enero van a ser un serial en sí mismos: Goya, shortlist, Feroz, campaña y alfombra roja.',
       ],
-      quote: '«75 óperas primas en la carrera: el cine español no está en transición, está en eclosión.»',
+      quote: '«20 nominaciones: La bola negra no rompe el récord de El buen patrón, lo comparte —y convierte los Goya en una carrera de tres.»',
     },
     en: {
-      title: 'Goya 2027: 232 films, Pamplona, and a countdown that starts on December 15',
-      deck: 'The 41st edition sets an entrant record —75 first features among them— and will name nominees with Irene Escolar and Ricardo Gómez before the February 6 gala at Navarra Arena.',
+      title: "Goya 2027: 'La bola negra' ties the record with 20 nominations, and the race is settled in Pamplona on February 6",
+      deck: "Los Javis' film leads the 41st edition with 20 nominations —a record shared with El buen patrón— ahead of El ser querido (14) and Amarga Navidad (9); 5 minutos más takes 7, Sacamantecas 6 and Yo no moriré de amor 5.",
       body: [
         'Spain\'s Film Academy has confirmed 232 Spanish features in the race for the 2027 Goya Awards: 139 fiction films, 85 documentaries and 8 animated works. That is fourteen more than last year, and 75 of them are first features: nearly a third of the field is chasing a first-ever bust of Goya.',
         'The full breakdown measures the year: 145 original screenplays and 44 adapted, 19 European and 19 Ibero-American films competing in their categories, and 45 shorts split evenly between fiction, documentary and animation. The longlist mixes the expected names —La bola negra, Amarga Navidad, Karateka— with debuts nobody had pencilled in.',
-        'The 2027 Goya nominations are announced today, Tuesday, December 15 from 11:00 at the Film Academy: Irene Escolar and Ricardo Gómez read a list in which La bola negra (Javier Ambrossi and Javier Calvo), El ser querido (Rodrigo Sorogoyen) and Amarga Navidad (Pedro Almodóvar) arrive as the big favourites. The first two submitted candidacies in 21 categories, and the question is whether either can beat El buen patrón\'s record of 20 nominations; the Oscars shortlist is also revealed the same day. Also in the conversation: Yo no moriré de amor by Marta Matute, 5 minutos más by Javier Ruiz Caldera, Tres adioses by Isabel Coixet and Ruega por nosotras by Daniel Monzón.',
-        'The gala now has a host with a name: Carmen Machi will emcee the 41st edition on Saturday, February 6, 2027 at Navarra Arena in Pamplona, with a script by Félix Sabroso and direction by Ángel Custodio and Tinet Rubira. The actress returns to the Goya stage eighteen years after hosting in 2009, carrying a message of celebration: "We are living a splendid year for Spanish cinema." With Bardem, Carmen Maura, Almodóvar and Sorogoyen in every prediction pool, December and January will be a serial in themselves: nominations, Feroz awards, campaign trail and red carpet.',
+        'The list read by Irene Escolar and Ricardo Gómez on Tuesday, December 15 confirmed the favourites: La bola negra, by Javier Ambrossi and Javier Calvo, takes 20 nominations and matches the record El buen patrón set in 2021. Behind come El ser querido, by Rodrigo Sorogoyen, with 14; Amarga Navidad, by Pedro Almodóvar, with 9; 5 minutos más, by Javier Ruiz Caldera, with 7; Sacamantecas, with 6; and Yo no moriré de amor, by Marta Matute, with 5. Best picture is between 5 minutos más, El director, El ser querido, La bola negra and Tres adioses. Directing nominees are Ruiz Caldera, Almodóvar, Sorogoyen, Ambrossi and Calvo, and Isabel Coixet. In acting: Bárbara Lennie, Carmen Maura, Victoria Luengo, Marina Salas and Aina Clotet; and Álvaro Cervantes, David Verdaguer, Eduard Fernández, Javier Bardem and Alberto San Juan. La bola negra also places Lola Dueñas, Penélope Cruz, Carlos González, Miguel Bernardeau, Yenesi and Guitarricadelafuente among its nominees.',
+        'With the list now on the table, the gala still has a host with a name: Carmen Machi will emcee the 41st edition on Saturday, February 6, 2027 at Navarra Arena in Pamplona, with a script by Félix Sabroso and direction by Ángel Custodio and Tinet Rubira. The actress returns to the Goya stage eighteen years after hosting in 2009, carrying a message of celebration: "We are living a splendid year for Spanish cinema." On the same day, December 15, La bola negra cleared the Oscars shortlist in five categories —international feature, casting, cinematography, score and original song—, so December and January will be a serial in themselves: Goya, shortlist, Feroz, campaign trail and red carpet.',
       ],
-      quote: '"75 first features in the race: Spanish cinema isn\'t in transition — it\'s in bloom."',
+      quote: '"20 nominations: La bola negra does not break El buen patrón\'s record, it shares it — and turns the Goyas into a three-way race."',
     },
   },
   {
@@ -1008,11 +1130,13 @@ export const CULTURA_ARTICLES: CulturaArticle[] = [
     category: 'cine',
     motif: 'bola',
     kanji: 'クロダマ',
-    date: '2026-12-08',
+    date: '2026-12-16',
     sources: [
       { title: 'La bola negra (película) — Wikipedia', url: 'https://es.wikipedia.org/wiki/La_bola_negra_(pel%C3%ADcula)' },
       { title: 'Los Javis desvelan qué dijo Almodóvar al leer el guion — Elle España', url: 'https://www.elle.com/es/living/ocio-cultura/a73880888/javis-pedro-almodovar-la-bola-negra/' },
       { title: 'Movistar Plus+ anuncia fecha de estreno de La bola negra — elDiario.es Vertele', url: 'https://www.eldiario.es/vertele/noticias/movistar-plus-anuncia-fecha-estreno-la-bola-negra-javis-historia-cines_1_13721162.html' },
+      { title: 'Nominaciones Premios Goya 2027: La bola negra suma 20 — 20minutos / Cinemanía', url: 'https://www.20minutos.es/cinemania/noticias/premios-goya-2027-directo-nominaciones-mejor-cine-espanol_7073270_6.html' },
+      { title: 'Shortlist Óscar 2027: La bola negra pasa en cinco categorías — eCartelera', url: 'https://www.ecartelera.com/noticias/shortlist-oscar-2027-la-bola-negra-84160/' },
     ],
     es: {
       title: 'La bola negra: Lorca inacabado, tres épocas y un siglo de deseo',
@@ -1021,7 +1145,7 @@ export const CULTURA_ARTICLES: CulturaArticle[] = [
         'Federico García Lorca dejó inacabada La bola negra, un proyecto teatral que nunca llegó a estrenarse. Ochenta y tantos años después, Javier Ambrossi y Javier Calvo lo han terminado por él: su segundo largometraje como directores toma ese título y esa deuda y los convierte en una película de tres historias ambientadas en 1932, 1937 y 2017, tres hombres y un mismo país aprendiendo, a golpes, cuánto cuesta ser uno mismo.',
         'La estructura es la tesis: cortar un siglo en tres tajadas y dejar que el eco entre ellas haga el trabajo. La España que ensayaba la libertad, la España que la fusiló y la España que la volvió a nombrar no se explican con voz en off; se riman. Por eso la película funciona como memoria histórica sin ponerse el uniforme de la memoria histórica: es deseo, es miedo y es una canción.',
         'El reparto musical es parte del guion: Guitarricadelafuente actúa y firma La nieve junto a Lucas Durán y Raül Refree, que también compone la banda sonora. Esa doble presencia —cuerpo y canción— le ha dado a la película dos de sus siete nominaciones a los Globos de Oro, algo que casi nunca ocurre: que el mismo título compita por interpretar y por sonar.',
-        'En mayo, Cannes le dio el premio de dirección, compartido con Pawel Pawlikowski; en septiembre, la Academia española la eligió para el Oscar internacional; en diciembre, los Globos la colocaron en drama y en habla no inglesa a la vez. El 4 de diciembre sumó 11 nominaciones a los Critics Choice Awards 2027, segunda película más nominada de la 32ª edición y la primera española que lidera las categorías grandes. Movistar Plus+ la estrenará en España el 1 de enero de 2027 y Netflix se ha quedado los derechos internacionales. Lorca escribió sobre una bola negra que nadie sabía qué era. La película responde: era todo lo que este país no se atrevió a decir durante un siglo.',
+        'En mayo, Cannes le dio el premio de dirección, compartido con Pawel Pawlikowski; en septiembre, la Academia española la eligió para el Oscar internacional; en diciembre, los Globos la colocaron en drama y en habla no inglesa a la vez. El 15 de diciembre llegaron dos golpes el mismo día: la Academia española la nominó 20 veces a los Goya 2027 —récord igualado con El buen patrón— y la shortlist del Oscar la dejó pasar en cinco categorías, entre ellas mejor película internacional, fotografía, banda sonora y canción original por La nieve, solo por detrás de las siete de La Odisea de Nolan. Se une así a los 11 Critics Choice del 4 de diciembre. Movistar Plus+ la estrenará en España el 1 de enero de 2027 y Netflix se ha quedado los derechos internacionales. Lorca escribió sobre una bola negra que nadie sabía qué era. La película responde: era todo lo que este país no se atrevió a decir durante un siglo.',
       ],
       quote: 'Tres épocas —1932, 1937 y 2017— y una misma pregunta: cuánto cuesta ser uno mismo.',
     },
@@ -1032,7 +1156,7 @@ export const CULTURA_ARTICLES: CulturaArticle[] = [
         'Federico García Lorca left La bola negra unfinished, a theatre project that never reached a stage. Eighty-odd years later, Javier Ambrossi and Javier Calvo have finished it for him: their second feature as directors takes that title and that debt and turns them into a film of three stories set in 1932, 1937 and 2017 \u2014 three men and one country learning, the hard way, what it costs to be yourself.',
         'The structure is the thesis: cut a century into three slices and let the echo between them do the work. The Spain rehearsing freedom, the Spain that shot it and the Spain that named it again are not explained by voice-over; they rhyme. That is why the film works as historical memory without putting on historical memory\u2019s uniform: it is desire, it is fear and it is a song.',
         'The musical cast is part of the screenplay: Guitarricadelafuente acts and signs La nieve with Lucas Durán and Raül Refree, who also composes the score. That double presence \u2014 body and song \u2014 has earned the film two of its seven Golden Globe nominations, something that almost never happens: the same title competing for performing and for sounding.',
-        'In May, Cannes gave it the directing prize, shared with Pawel Pawlikowski; in September, the Spanish Academy chose it for the international Oscar; in December, the Globes placed it in drama and non-English language at once. On December 4 it added 11 Critics Choice Awards 2027 nominations, the second most-nominated film of the 32nd edition and the first Spanish film to lead the major categories. Movistar Plus+ will release it in Spain on January 1, 2027, and Netflix has taken the international rights. Lorca wrote about a black ball nobody knew what it was. The film answers: it was everything this country did not dare to say for a century.',
+        'In May, Cannes gave it the directing prize, shared with Pawel Pawlikowski; in September, the Spanish Academy chose it for the international Oscar; in December, the Globes placed it in drama and non-English language at once. On December 15 two blows landed on the same day: the Spanish Academy nominated it 20 times for the 2027 Goyas \u2014 a record tied with El buen patrón \u2014 and the Oscar shortlist advanced it in five categories, including best international film, cinematography, score and original song for La nieve, behind only the seven for Nolan\u2019s La Odisea. It thus joins the 11 Critics Choice nods of December 4. Movistar Plus+ will release it in Spain on January 1, 2027, and Netflix has taken the international rights. Lorca wrote about a black ball nobody knew what it was. The film answers: it was everything this country did not dare to say for a century.',
       ],
       quote: 'Three eras \u2014 1932, 1937 and 2017 \u2014 and one same question: what does it cost to be yourself.',
     },
@@ -1285,11 +1409,11 @@ export interface AgendaEvent {
 
 export const CULTURA_AGENDA: AgendaEvent[] = [
   {
-    name: 'Goya 2027 · Anuncio de nominados',
-    kanji: '賞',
-    place: 'YouTube Goya · Escolar + Gómez',
-    window: { es: '15 DIC 2026 · 11:00', en: 'DEC 15, 2026 · 11:00' },
-    url: 'https://www.premiosgoya.com/41-edicion/',
+    name: 'CIA · Spin-off de FBI',
+    kanji: '密',
+    place: 'Cuatro → Energy · España',
+    window: { es: '16 DIC 2026 · 23:00', en: 'DEC 16, 2026 · 23:00' },
+    url: 'https://www.formulatv.com/noticias/cuatro-preestrena-cia-spin-off-fbi-tom-ellis-138979/',
   },
   {
     name: 'Dunesday · Vengadores: Doomsday + Dune: Parte Tres',
@@ -1318,6 +1442,13 @@ export const CULTURA_AGENDA: AgendaEvent[] = [
     place: 'España · Netflix internacional',
     window: { es: '1 ENE 2027 · anunciado', en: 'JAN 1, 2027 · announced' },
     url: 'https://www.eldiario.es/vertele/noticias/movistar-plus-anuncia-fecha-estreno-la-bola-negra-javis-historia-cines_1_13721162.html',
+  },
+  {
+    name: 'Oscar 2027 · 99ª edición: nominaciones y gala',
+    kanji: '金',
+    place: 'Los Ángeles · Dolby Theatre',
+    window: { es: '21 ENE · 14 MAR 2027', en: 'JAN 21 · MAR 14, 2027' },
+    url: 'https://www.ecartelera.com/noticias/shortlist-oscar-2027-la-bola-negra-84160/',
   },
   {
     name: 'Benidorm Fest 2027 · Galas',
@@ -1436,7 +1567,7 @@ export const CULTURA_AGENDA: AgendaEvent[] = [
 export const CULTURA_UI = {
   es: {
     nav: 'Cultura',
-    issue: 'Nº 06 · Diciembre 2026',
+    issue: 'Nº 07 · Diciembre 2026',
     price: 'Gratis · open source',
     heroKicker: 'HubPunk presenta',
     heroTitle: 'CULTURA',
@@ -1448,9 +1579,11 @@ export const CULTURA_UI = {
     heroVertical: 'シネマ・ドラマ・テレビ',
     ticker: [
       '2026 · 1.134 estrenos, récord absoluto',
-      'Dunesday · Vengadores 17 dic, Dune 18 dic',
+      'Dunesday · Doomsday reacciones divididas, 17 dic',
       'Tierra desacostumbrada · Netflix 17 dic',
-      'Goya 2027 · nominaciones hoy',
+      'CIA · preestreno en Cuatro 16 dic',
+      'Valley High · Netflix, 10 capítulos de 15 min',
+      'Goya 2027 · La bola negra suma 20 nominaciones',
       'Harry Potter · HBO Max 25 dic, sin Rowling en Londres',
       'Hombres G · 3 jul en el Metropolitano',
       'Cine español · récord: 133 M€',
@@ -1464,7 +1597,7 @@ export const CULTURA_UI = {
       'Supersubmarina · 2 mar en Madrid',
       'Canela Party · 20 aniversario',
       'Goya 2027 · Carmen Machi presentará',
-      'La bola negra · 11 Critics Choice',
+      'La bola negra · 20 Goya y shortlist Oscar en 5',
       'Matar a un oso · ya disponible',
       'Little Barrie · Madrid sold out',
       'Caldas · noir vigués en Disney+',
@@ -1513,7 +1646,7 @@ export const CULTURA_UI = {
   },
   en: {
     nav: 'Culture',
-    issue: 'No. 06 · December 2026',
+    issue: 'No. 07 · December 2026',
     price: 'Free · open source',
     heroKicker: 'HubPunk presents',
     heroTitle: 'CULTURE',
@@ -1525,9 +1658,11 @@ export const CULTURA_UI = {
     heroVertical: 'シネマ・ドラマ・テレビ',
     ticker: [
       '2026 · 1,134 releases, all-time record',
-      'Dunesday · Avengers Dec 17, Dune Dec 18',
+      'Dunesday · Doomsday mixed reviews, Dec 17',
       'Unaccustomed Earth · Netflix Dec 17',
-      'Goya 2027 · nominees today',
+      'CIA · Cuatro preview Dec 16',
+      'Valley High · Netflix, ten 15-min episodes',
+      'Goya 2027 · La bola negra takes 20 nominations',
       'Harry Potter · HBO Max Dec 25, Rowling absent',
       'Hombres G · Jul 3 at the Metropolitano',
       'Spanish cinema · record: €133m',
@@ -1541,7 +1676,7 @@ export const CULTURA_UI = {
       'Supersubmarina · Mar 2 in Madrid',
       'Canela Party · 20th anniversary',
       'Goya 2027 · Carmen Machi to host',
-      'La bola negra · 11 Critics Choice',
+      'La bola negra · 20 Goyas and Oscar shortlist in 5',
       'Matar a un oso · streaming now',
       'Little Barrie · Madrid sold out',
       'Caldas · Vigo noir on Disney+',
