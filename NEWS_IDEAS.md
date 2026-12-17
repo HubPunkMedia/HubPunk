@@ -13,6 +13,6 @@ Sin pendientes, elige tema como siempre. No borres ni reordenes el resto.
 
 ## Pendientes
 
-- [ ] Los esfuerzos de las comunidades Ethereum y Bitcoin por hacer sus blockchains post-quantum (criptografía resistente a computación cuántica: propuestas, planes y plazos). Sin fuente concreta: el redactor debe buscar y citar 2 fuentes fiables y comprobar que el desarrollo es reciente (≤ 7 días); si no lo es, saltar a la siguiente idea.
-
 ## Usadas
+
+- [x] 2026-12-17 — Los esfuerzos de las comunidades Ethereum y Bitcoin por hacer sus blockchains post-quantum (criptografía resistente a computación cuántica: propuestas, planes y plazos)
