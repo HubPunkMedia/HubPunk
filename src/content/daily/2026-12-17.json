@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-17",
+  "quote": {
+    "es": "Cualquiera que considere métodos aritméticos para producir dígitos aleatorios está, por supuesto, en un estado de pecado.",
+    "en": "Any one who considers arithmetical methods of producing random digits is, of course, in a state of sin.",
+    "author": "John von Neumann",
+    "source": "https://en.wikiquote.org/wiki/John_von_Neumann"
+  },
+  "events": [
+    {
+      "year": 1903,
+      "es": "Los hermanos Wright realizan en Kitty Hawk (Carolina del Norte) el primer vuelo sostenido, controlado y propulsado de una aeronave más pesada que el aire. El Wright Flyer vuela cuatro veces ese día y el cuarto vuelo, el más largo, recorre 852 pies (260 m) en 59 segundos.",
+      "en": "The Wright brothers make the first sustained, controlled, powered flight of a heavier-than-air aircraft at Kitty Hawk, North Carolina. The Wright Flyer flies four times that day and the fourth and longest flight covers 852 ft (260 m) in 59 seconds.",
+      "source": "https://en.wikipedia.org/wiki/Wright_Flyer"
+    },
+    {
+      "year": 1935,
+      "es": "Realiza su primer vuelo desde Santa Mónica el Douglas DC-3, el bimotor de hélice que tuvo un efecto duradero en la industria de las aerolíneas: fue uno de los primeros aviones capaces de transportar solo pasajeros de forma rentable.",
+      "en": "The Douglas DC-3, the twin-engine propeller airliner that had a lasting effect on the airline industry, makes its first flight from Santa Monica: it was one of the first aircraft able to carry only passengers profitably.",
+      "source": "https://en.wikipedia.org/wiki/Douglas_DC-3"
+    },
+    {
+      "year": 1938,
+      "es": "Entre el 16 y el 17 de diciembre de 1938, Otto Hahn y Fritz Strassmann observan en Berlín que los isótopos obtenidos al bombardear uranio con neutrones se comportan como bario: es el experimento decisivo que conduce al descubrimiento de la fisión nuclear.",
+      "en": "On 16–17 December 1938, Otto Hahn and Fritz Strassmann observe in Berlin that the isotopes produced by bombarding uranium with neutrons behave like barium: the decisive experiment that leads to the discovery of nuclear fission.",
+      "source": "https://en.wikipedia.org/wiki/Otto_Hahn"
+    },
+    {
+      "year": 1947,
+      "es": "Realiza su primer vuelo el prototipo XB-47 Stratojet, el bombardero a reacción de ala en flecha de Boeing: 27 minutos desde Boeing Field, en Seattle, justo en el 44.º aniversario del primer vuelo de los hermanos Wright.",
+      "en": "The XB-47 Stratojet prototype, Boeing's swept-wing jet bomber, makes its first flight: 27 minutes from Boeing Field in Seattle, exactly on the 44th anniversary of the Wright brothers' first flight.",
+      "source": "https://en.wikipedia.org/wiki/Boeing_B-47_Stratojet"
+    },
+    {
+      "year": 1969,
+      "es": "La Fuerza Aérea de EE UU cierra el Proyecto Blue Book, su estudio sistemático de los ovnis iniciado en marzo de 1952: de los 12.618 avistamientos investigados, 701 quedaron sin identificar.",
+      "en": "The US Air Force closes Project Blue Book, its systematic study of UFOs begun in March 1952: of the 12,618 sightings investigated, 701 remained unidentified.",
+      "source": "https://en.wikipedia.org/wiki/Project_Blue_Book"
+    }
+  ],
+  "comic": {
+    "es": [
+      "/images/comic/2026-12-17-es-1.png",
+      "/images/comic/2026-12-17-es-2.png",
+      "/images/comic/2026-12-17-es-3.png"
+    ],
+    "en": [
+      "/images/comic/2026-12-17-en-1.png",
+      "/images/comic/2026-12-17-en-2.png",
+      "/images/comic/2026-12-17-en-3.png"
+    ],
+    "altEs": "Viñeta de tres paneles en el laboratorio del AIT: El Director pregunta «Punkarra, ¿lista la demo?» y Dr. Punkarra responde «Casi. Falta un detalle.»; en el segundo panel, El Director pregunta «¿Cuál?» y Punkarra contesta «Funcionar.»; en el tercero, El Director, levantando su taza, sentencia «¡Perfecto! Empiece sin eso.»",
+    "altEn": "Three-panel strip in the AIT lab: the Director asks \"Punkarra, is the demo ready?\" and Dr. Punkarra answers \"Almost. One detail missing.\"; in the second panel the Director asks \"Which one?\" and Punkarra replies \"Working.\"; in the third, the Director, raising his mug, rules \"Perfect! Start without it.\""
+  },
+  "comicCultura": {
+    "es": [
+      "/images/comic-cultura/2026-12-17-es-1.png",
+      "/images/comic-cultura/2026-12-17-es-2.png",
+      "/images/comic-cultura/2026-12-17-es-3.png"
+    ],
+    "en": [
+      "/images/comic-cultura/2026-12-17-en-1.png",
+      "/images/comic-cultura/2026-12-17-en-2.png",
+      "/images/comic-cultura/2026-12-17-en-3.png"
+    ],
+    "altEs": "Tira de tres paneles en un bar de conciertos: IndiXoXo señala un cartel y dice «HAY UN GRUPO NUEVO EN MADRID.»; HombrePlaneta, levantando el dedo, responde «¿ALCALÁ NORTE? ENTONCES SÍ.»; en el tercer panel IndiXoXo, brazos cruzados y con un corazoncito flotando, replica «NI TE HE DICHO EL NOMBRE.»",
+    "altEn": "Three-panel strip in a concert bar: IndiXoXo points at a poster and says \"THERE'S A NEW BAND IN MADRID.\"; HombrePlaneta, raising his finger, answers \"ALCALÁ NORTE? THEN YES.\"; in the third panel IndiXoXo, arms crossed with a little heart floating, replies \"I HAVEN'T TOLD YOU THE NAME.\""
+  }
+}
