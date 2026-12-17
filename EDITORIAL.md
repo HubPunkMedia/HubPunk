@@ -5,6 +5,11 @@ Cada ejecución produce **un par de artículos nuevo (ES + EN)** con una imagen 
 ## 1. Tema y fuentes
 - Elige un desarrollo verificable y reciente (≤ 7 días) en una de las secciones: `networks`, `quantum`, `computing`, `ai`, `gadgets`, `crypto`, `science`. Prioriza networks (~40% de las ejecuciones); rota el resto.
 - Comprueba los `translationKey` existentes en `src/content/articles/` y no repitas tema ni clave.
+- Ideas propuestas: lee `NEWS_IDEAS.md` en la raíz del repo. Si hay líneas `- [ ]` en
+  «Pendientes», usa la PRIMERA como tema de esta ejecución solo si sigue siendo un desarrollo
+  verificable y reciente (≤ 7 días); si ya no lo es, sáltala y pasa a la siguiente. En el mismo
+  commit muévela a «Usadas» como `- [x] <YYYY-MM-DD> — <tema>`. Si no hay pendientes, elige
+  tema como siempre. No borres ni reordenes el resto.
 - Busca en la web y cita **2 fuentes reales y fiables** (blog oficial, paper, regulador, medio reputado) con URL comprobada. Prohibido inventar fuentes, cifras o citas.
 - Tono: riguroso y escéptico con el hype; explica el mecanismo, no solo el titular; cierra con qué métrica vigilar.
 
