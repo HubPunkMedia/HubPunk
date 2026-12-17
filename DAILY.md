@@ -18,6 +18,11 @@ No toca artículos de noticias ni entradas diarias anteriores.
   (URL de Wikiquote, biblioteca nacional, museo o publicación fiable).
 - Prohibido inventar frases o atribuciones dudosas; si no hay fuente, cambia de frase.
 - Rota de autor respecto a las entradas diarias anteriores del repo.
+- Ideas propuestas: lee `FRASE_IDEAS.md` en la raíz del repo. Si hay líneas `- [ ]` en
+  «Pendientes», usa la PRIMERA como frase de hoy (ES y EN) solo si la atribución y la fuente
+  son verificables; si no lo son, descártala y pasa a la siguiente. En el mismo commit muévela
+  a «Usadas» como `- [x] <YYYY-MM-DD> — <autor>`. Si no hay pendientes, elige frase como
+  siempre. No borres ni reordenes el resto.
 
 ## 3. Efemérides (`events`)
 
