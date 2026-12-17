@@ -893,6 +893,76 @@ const crowd = [62, 94, 126, 158, 190, 222, 254, 286, 318, 350];
     </g>
   )}
 
+  {motif === 'gordo' && (
+    <g>
+      <path d="M0 190 C60 162 120 198 180 180 C240 162 320 192 400 174 L400 250 L0 250 Z" fill="#2b44ff" stroke="#1c1712" stroke-width="5" />
+      <path d="M0 190 C60 162 120 198 180 180 C240 162 320 192 400 174 L400 250 L0 250 Z" fill={`url(#htw-${uid})`} opacity="0.35" />
+      {[34, 88, 142].map((x, i) => (
+        <g>
+          <rect x={x} y={156 - i * 10} width="42" height="44" fill="#fbf5e6" stroke="#1c1712" stroke-width="4" />
+          <path d={`M${x - 6} ${156 - i * 10} L${x + 21} ${130 - i * 10} L${x + 48} ${156 - i * 10} Z`} fill="#e8402a" stroke="#1c1712" stroke-width="4" />
+          <rect x={x + 15} y={174 - i * 10} width="12" height="26" fill="#1c1712" />
+        </g>
+      ))}
+      <g transform="rotate(-6 136 104)">
+        <rect x="44" y="70" width="184" height="68" fill="#fbf5e6" stroke="#1c1712" stroke-width="5" />
+        <path d="M44 88 L228 88" stroke="#1c1712" stroke-width="3" />
+        <text x="136" y="112" text-anchor="middle" font-family="'Archivo Black', sans-serif" font-size="18" fill="#1c1712">VILLAMANÍN</text>
+        <text x="136" y="130" text-anchor="middle" font-family="'Zen Kaku Gothic New', sans-serif" font-weight="700" font-size="11" fill="#e8402a">50 PAPELETAS · 4 M€</text>
+      </g>
+      <circle cx="286" cy="104" r="58" fill="#ffb703" stroke="#1c1712" stroke-width="6" />
+      <circle cx="286" cy="104" r="58" fill={`url(#ht-${uid})`} opacity="0.25" />
+      <circle cx="286" cy="104" r="44" fill="none" stroke="#1c1712" stroke-width="3" opacity="0.45" />
+      <text x="286" y="96" text-anchor="middle" font-family="'Archivo Black', sans-serif" font-size="19" fill="#1c1712">79432</text>
+      <text x="286" y="118" text-anchor="middle" font-family="'Archivo Black', sans-serif" font-size="12" fill="#e8402a">GORDO</text>
+      <circle cx="356" cy="48" r="14" fill="#ff2e88" stroke="#1c1712" stroke-width="4" />
+      <path d="M356 40 L356 56 M348 48 L364 48" stroke="#fbf5e6" stroke-width="2.5" />
+      <path d="M338 176 l5 12 l12 5 l-12 5 l-5 12 l-5 -12 l-12 -5 l12 -5 Z" fill="#ffb703" stroke="#1c1712" stroke-width="3" />
+      <g transform="rotate(-2 236 224)">
+        <rect x="164" y="210" width="144" height="26" fill="#1c1712" stroke="#1c1712" stroke-width="4" />
+        <text x="236" y="229" text-anchor="middle" font-family="'Archivo Black', sans-serif" font-size="12" fill="#fbf5e6">17 DIC · MOVISTAR+</text>
+      </g>
+      <text x="24" y="46" font-family="'Zen Kaku Gothic New', sans-serif" font-weight="900" font-size="26" fill="#1c1712">宝</text>
+    </g>
+  )}
+
+  {motif === 'cielo' && (
+    <g>
+      <rect x="0" y="0" width="400" height="250" fill="#2b44ff" />
+      <rect x="0" y="0" width="400" height="250" fill={`url(#htw-${uid})`} opacity="0.35" />
+      <circle cx="334" cy="52" r="30" fill="#ffb703" stroke="#1c1712" stroke-width="5" />
+      {[0, 1, 2].map((i) => (
+        <path
+          d={`M${58 + i * 44} ${66 + i * 10} C${72 + i * 44} ${48 + i * 10} ${104 + i * 44} ${48 + i * 10} ${118 + i * 44} ${66 + i * 10} C${136 + i * 44} ${64 + i * 10} ${142 + i * 44} ${88 + i * 10} ${122 + i * 44} ${88 + i * 10} L${62 + i * 44} ${88 + i * 10} C${42 + i * 44} ${88 + i * 10} ${44 + i * 44} ${64 + i * 10} ${58 + i * 44} ${66 + i * 10} Z`}
+          fill="#fbf5e6"
+          stroke="#1c1712"
+          stroke-width="4"
+          opacity={0.95 - i * 0.12}
+        />
+      ))}
+      {[0, 1, 2, 3, 4, 5].map((i) => (
+        <path d={`M${22 + i * 72} 110 L${58 + i * 72} 142 L${94 + i * 72} 110`} fill="none" stroke="#ffb703" stroke-width="4" />
+      ))}
+      <rect x="0" y="204" width="400" height="46" fill="#1c1712" />
+      <rect x="74" y="148" width="252" height="20" fill="#fbf5e6" stroke="#1c1712" stroke-width="4" />
+      {[0, 1, 2, 3, 4, 5].map((i) => (
+        <path d={`M${88 + i * 42} 148 L${108 + i * 42} 168 M${108 + i * 42} 148 L${88 + i * 42} 168`} stroke="#1c1712" stroke-width="2.5" />
+      ))}
+      <path d="M116 204 L116 182 L284 182 L284 204 Z" fill="#e8402a" stroke="#1c1712" stroke-width="4" />
+      <rect x="150" y="188" width="100" height="12" fill="#fbf5e6" />
+      {[0, 1, 2, 3, 4, 5, 6, 7].map((i) => (
+        <path d={`M${28 + i * 48} 204 C${38 + i * 48} 176 ${68 + i * 48} 176 ${78 + i * 48} 204`} fill="#1c1712" stroke="#1c1712" stroke-width="3" />
+      ))}
+      <path d="M200 184 L184 156 L202 166 L206 138 L214 166 L232 156 L216 184 Z" fill="#ffb703" stroke="#1c1712" stroke-width="4" />
+      <path d="M40 28 l5 12 l12 5 l-12 5 l-5 12 l-5 -12 l-12 -5 l12 -5 Z" fill="#ff2e88" stroke="#1c1712" stroke-width="3" />
+      <g transform="rotate(-2 236 232)">
+        <rect x="158" y="218" width="156" height="24" fill="#fbf5e6" stroke="#1c1712" stroke-width="4" />
+        <text x="236" y="235" text-anchor="middle" font-family="'Archivo Black', sans-serif" font-size="12" fill="#1c1712">22 MAY · 4 SEP</text>
+      </g>
+      <text x="24" y="46" font-family="'Zen Kaku Gothic New', sans-serif" font-weight="900" font-size="26" fill="#fbf5e6">天</text>
+    </g>
+  )}
+
   <g transform="translate(324,166) scale(0.3)">
     <MangaKid uid={`stamp-${uid}`} />
   </g>

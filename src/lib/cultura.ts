@@ -36,6 +36,88 @@ export const CULTURA_CATEGORY_META: Record<
 
 export const CULTURA_ARTICLES: CulturaArticle[] = [
   {
+    slug: 'el-gordo-villamanin-movistar-plus',
+    category: 'series',
+    motif: 'gordo',
+    kanji: '宝',
+    date: '2026-12-17',
+    sources: [
+      {
+        title: 'El Independiente — «Lo peor que me pasó en la vida fue que me tocase El Gordo»: así es la docuserie sobre el escándalo de las 50 papeletas de Villamanín',
+        url: 'https://www.elindependiente.com/series-y-television/2026/12/16/gordo-villamanin-fecha-estreno-donde-ver/',
+      },
+      {
+        title: "LOS40 — Quiénes son los protagonistas de la docuserie de 'El gordo de Villamanín' de Movistar Plus+",
+        url: 'https://los40.com/2026/12/16/quienes-son-los-protagonistas-de-la-docuserie-de-el-gordo-de-villamanin-de-movistar-plus/',
+      },
+      {
+        title: 'Cinerama — El Gordo de Villamanín (ficha de la serie)',
+        url: 'https://cinerama.es/series/el-gordo-de-villamanin/',
+      },
+    ],
+    es: {
+      title: "'El gordo de Villamanín': Movistar Plus+ reconstruye el sorteo que dividió a un pueblo",
+      deck: 'La docuserie de Paula Palacios llega este 17 de diciembre: tres episodios de unos 45 minutos sobre las 50 papeletas de más del sorteo de 2025, cuatro millones de euros en el aire y un concierto de Carolina Durante como epílogo.',
+      body: [
+        'El 22 de diciembre de 2025, el número 79.432 cayó en Villamanín, un municipio de la montaña de León de apenas un millar de habitantes. La Comisión de Fiestas había vendido participaciones para repartir el premio entre los vecinos, como se hace en media España, pero pronto apareció el desfase: se habían comercializado 50 papeletas de más, por valor de cuatro millones de euros. Un talonario que no se entregó en la administración de loterías dejó esas participaciones sin el respaldo de los décimos. La alegría se convirtió en denuncias, culpas cruzadas y un pueblo partido en versiones.',
+        'Movistar Plus+ estrena este jueves 17 de diciembre El Gordo de Villamanín, serie documental de tres episodios de unos 45 minutos dirigida por Paula Palacios (Mi hermano Alí, Cartas mojadas), producida por Morada Films en coproducción con Colosé Producciones. La directora llegó al pueblo pocos días después del sorteo y siguió el caso desde dentro, con el testimonio de miembros de la comisión de fiestas, vecinos y testigos directos. No busca solo quién tuvo la culpa: quiere entender las motivaciones y los miedos de quienes se vieron atrapados en un conflicto que llegó a todos los informativos.',
+        'La historia tuvo un epílogo inesperado. El 1 de septiembre de 2026, Carolina Durante ofreció un concierto gratuito en Villamanín dentro de los actos de «El Día Gordo», en el campo de fútbol municipal, con apertura de puertas a las 19:00 y actuación a las 21:00. La banda había sido la promesa de la comisión si todo se resolvía, y el documental termina con ese final musical: un pueblo que vuelve a llenarse para celebrar música y no para discutir por dinero. El estreno llega, además, cinco días antes del sorteo de Navidad de 2026.',
+        'El caso funciona como radiografía de la España vaciada: unas montañas, un pueblo pequeño, una institución vecinal que de pronto maneja millones y una presión mediática que convierte a los vecinos en personajes. La serie no ofrece una sentencia única, sino varias versiones para que el espectador saque sus conclusiones. En este zine lo dibujamos con una bola del 79.432, un décimo de Villamanín y una fila de casas: porque una lotería también puede partir un pueblo por la mitad.',
+      ],
+      quote: '«Lo peor que me pasó en la vida fue que me tocase El Gordo.»',
+    },
+    en: {
+      title: "'El Gordo de Villamanín': Movistar Plus+ reconstructs the lottery draw that split a town",
+      deck: "Paula Palacios' docuseries arrives on December 17: three episodes of about 45 minutes on the 50 extra tickets from the 2025 draw, four million euros in limbo and a Carolina Durante concert as epilogue.",
+      body: [
+        'On December 22, 2025, number 79.432 landed in Villamanín, a mountain municipality in León with barely a thousand inhabitants. The festival committee had sold shares to spread the prize among neighbours, as half of Spain does, but a gap soon appeared: 50 extra tickets had been sold, worth four million euros. A booklet never delivered to the lottery office left those shares without backing tickets. The joy turned into accusations, crossed blame and a town split into competing versions.',
+        'Movistar Plus+ premieres this Thursday, December 17 El Gordo de Villamanín, a three-episode documentary series of about 45 minutes directed by Paula Palacios (Mi hermano Alí, Cartas mojadas), produced by Morada Films in co-production with Colosé Producciones. The director arrived in town days after the draw and followed the case from inside, with testimony from festival committee members, neighbours and direct witnesses. It does not chase only who was to blame: it wants to understand the motives and fears of those trapped in a conflict that reached every news bulletin.',
+        "The story had an unexpected epilogue. On September 1, 2026, Carolina Durante played a free concert in Villamanín as part of the 'El Día Gordo' events, at the municipal football field, with doors at 19:00 and the show at 21:00. The band had been the committee's promise if everything was resolved, and the documentary ends with that musical finale: a town filling up again to celebrate music rather than argue over money. The premiere also lands five days before the 2026 Christmas draw.",
+        'The case works as an X-ray of empty Spain: mountains, a small town, a neighbourhood body suddenly handling millions and media pressure that turns residents into characters. The series offers no single verdict, but several versions so viewers can draw their own conclusions. In this zine we draw it with a 79.432 ball, a Villamanín ticket and a row of houses: because a lottery can also split a town in two.',
+      ],
+      quote: '"The worst thing that ever happened to me was winning El Gordo."',
+    },
+  },
+  {
+    slug: 'carolina-durante-al-cielo-con-festival-2027',
+    category: 'festivales',
+    motif: 'cielo',
+    kanji: '天',
+    date: '2026-12-17',
+    sources: [
+      {
+        title: 'Corrientes Circulares — Carolina Durante montan su propio festival para presentar su cuarto disco',
+        url: 'https://corrientescirculares.es/al-cielo-con-carolina-durante-festival-2027/',
+      },
+      {
+        title: 'LOS40 — Carolina Durante anuncia dos festivales en Madrid y Barcelona: a qué hora y cómo conseguir las entradas',
+        url: 'https://los40.com/2026/12/16/carolina-durante-anuncia-dos-festivales-en-madrid-y-barcelona-a-que-hora-y-como-conseguir-las-entradas/',
+      },
+    ],
+    es: {
+      title: 'Carolina Durante monta su propio festival: «Al cielo con» en Barcelona y Fuenlabrada',
+      deck: 'La banda presentará su cuarto disco en 2027 con dos citas propias: el 22 de mayo en el Parc del Fòrum de Barcelona y el 4 de septiembre en Fuenlabrada, con Las Petunias, Man/Woman/Chainsaw, Triángulo de Amor Bizarro y Akriila. Entradas a la venta hoy a las 12:00.',
+      body: [
+        'Carolina Durante no se conforma con presentar su cuarto disco con un concierto y una lona grande detrás. La banda madrileña anunció este miércoles 16 de diciembre Al cielo con: Carolina Durante, un festival propio con dos ediciones en 2027: el 22 de mayo en el Parc del Fòrum de Barcelona y el 4 de septiembre en Fuenlabrada (Madrid). Las entradas salen a la venta este jueves 17 de diciembre a las 12:00 en la web oficial del evento, alcieloconcarolinadurante.com, y en Last Tour.',
+        'Cada ciudad tendrá su propio cartel, elegido por la banda y aún con nombres por anunciar. En Barcelona estarán Man/Woman/Chainsaw, Las Petunias, Prison Affair y Candelabro; en Fuenlabrada, Akriila, Triángulo de Amor Bizarro, Perfecto Miserable y Gazella. La mezcla lo dice todo: bandas jóvenes de Madrid y Barcelona, post-punk británico, hyperpop chileno y unos Triángulo de Amor Bizarro que llegan después de celebrar veinte años de ruido. No son teloneros: es una selección de su ecosistema.',
+        'El disco será el cuarto de Carolina Durante y sucede a Elige tu propia aventura (2024). Todavía no tiene título ni fecha, pero ya conoce tres adelantos: «Al Cielo, Devil May Cry», «Cuesta Arriba Sin Frenos» y «Mi Manera de Vivir». La banda lo explicó en redes: querían presentar el nuevo trabajo rodeados de artistas y bandas a los que admiran y que fueron referentes cuando montaron el grupo.',
+        'El movimiento encaja con una tendencia de la escena: el artista que se organiza su propia fiesta en lugar de esperar a que lo programen. Dos días, dos carteles, una banda al frente y una red de amigos como argumento. En un 2027 que ya tiene a Vetusta Morla, Primavera Sound y Resurrection Fest en el calendario, Carolina Durante se guarda dos fechas propias para empezar su nueva etapa. En este zine lo dibujamos con un cielo azul, nubes, banderines y un escenario: porque el cuarto disco empieza por arriba.',
+      ],
+      quote: '«Dos ciudades, dos carteles y un festival propio: el cuarto disco de Carolina Durante se presenta como una fiesta.»',
+    },
+    en: {
+      title: "Carolina Durante launch their own festival: 'Al cielo con' in Barcelona and Fuenlabrada",
+      deck: "The band will present their fourth album in 2027 with two own events: May 22 at Barcelona's Parc del Fòrum and September 4 in Fuenlabrada, with Las Petunias, Man/Woman/Chainsaw, Triángulo de Amor Bizarro and Akriila. Tickets on sale today at noon.",
+      body: [
+        "Carolina Durante are not settling for presenting their fourth album with a concert and a big banner behind them. The Madrid band announced on Wednesday, December 16 Al cielo con: Carolina Durante, their own festival with two 2027 editions: May 22 at Barcelona's Parc del Fòrum and September 4 in Fuenlabrada (Madrid). Tickets go on sale this Thursday, December 17 at 12:00 on the event's official website, alcieloconcarolinadurante.com, and via Last Tour.",
+        'Each city will have its own lineup, chosen by the band and still with names to be announced. Barcelona will host Man/Woman/Chainsaw, Las Petunias, Prison Affair and Candelabro; Fuenlabrada will bring Akriila, Triángulo de Amor Bizarro, Perfecto Miserable and Gazella. The mix says it all: young bands from Madrid and Barcelona, British post-punk, Chilean hyperpop and a Triángulo de Amor Bizarro arriving after celebrating twenty years of noise. They are not support acts: it is a selection from their ecosystem.',
+        "The record will be Carolina Durante's fourth and follows Elige tu propia aventura (2024). It has no title or release date yet, but three songs are already out: 'Al Cielo, Devil May Cry', 'Cuesta Arriba Sin Frenos' and 'Mi Manera de Vivir'. The band explained it on social media: they wanted to present the new work surrounded by artists and bands they admire and who were references when they formed the group.",
+        'The move fits a scene trend: the artist who organises their own party instead of waiting to be booked. Two days, two lineups, one band up front and a network of friends as the argument. In a 2027 that already has Vetusta Morla, Primavera Sound and Resurrection Fest on the calendar, Carolina Durante are keeping two dates of their own to start their new era. In this zine we draw it with a blue sky, clouds, bunting and a stage: because the fourth album starts up high.',
+      ],
+      quote: '"Two cities, two lineups and their own festival: Carolina Durante\'s fourth album arrives as a party."',
+    },
+  },
+  {
     slug: 'las-chicas-de-valley-high-netflix',
     category: 'series',
     motif: 'valley',
@@ -138,8 +220,12 @@ export const CULTURA_ARTICLES: CulturaArticle[] = [
     category: 'cine',
     motif: 'dunes',
     kanji: '砂',
-    date: '2026-12-16',
+    date: '2026-12-17',
     sources: [
+      {
+        title: 'Disney España — Vengadores: Doomsday se estrena este jueves 17 de diciembre solo en cines',
+        url: 'https://prensa.disney.es/noticias/vengadores:doomsdayseestrenaestejueves17dediciembresoloencines',
+      },
       {
         title: "El Informador — 'Avengers Doomsday' y 'Dune 3' rompen récord en taquilla antes de su estreno",
         url: 'https://www.informador.mx/entretenimiento/avengers-doomsday-y-dune-3-rompen-record-en-taquilla-antes-de-su-estreno-20261214-0136.html',
@@ -171,10 +257,10 @@ export const CULTURA_ARTICLES: CulturaArticle[] = [
     ],
     es: {
       title: "'Dunesday': Vengadores: Doomsday abre el 17 entre reacciones divididas y Dune: Parte Tres llega el 18",
-      deck: "Las dos superproducciones llegan a la cartelera española en días consecutivos —Doomsday el jueves 17, Dune el viernes 18— tras una premiere en Los Ángeles de opiniones enfrentadas y con Doomsday ya en cines de China desde hoy; 375.000 entradas de preventa en España y precios dinámicos en EE. UU.",
+      deck: "Las dos superproducciones llegan a la cartelera española en días consecutivos —Doomsday el jueves 17, Dune el viernes 18— tras una premiere en Los Ángeles de opiniones enfrentadas y con 600.000 entradas vendidas en España a 48 horas del estreno, 2.200 salas en 362 cines y Doomsday ya en cines de China desde ayer; precios dinámicos en EE. UU.",
       body: [
-        "'Dunesday' ya tiene fechas en España. Vengadores: Doomsday, la nueva película de Anthony y Joe Russo, llega a las salas españolas el jueves 17 de diciembre, un día antes que en Estados Unidos, y Dune: Parte Tres, el cierre de la trilogía de Denis Villeneuve, hace lo propio el viernes 18. El choque de calendario, bautizado por las redes a partir de una broma entre Robert Downey Jr. y Timothée Chalamet, recuerda al 'Barbenheimer' de 2023: dos películas gigantes compitiendo por las mismas pantallas y el mismo fin de semana navideño. La premiere de Doomsday en Los Ángeles, el martes 15, dejó reacciones divididas: Variety habló de «el blockbuster con el que todo fan de los superhéroes haya soñado» y Wired se declaró «decepcionado» por una trama demasiado compleja; el único consenso es que exige conocer buena parte del universo Marvel y que el primer acto es lo mejor. Este miércoles 16 la película llega a China dos días antes que a Estados Unidos.",
-        "Los números de la preventa alimentan la expectativa. Según los datos que maneja Disney, Vengadores: Doomsday supera las 375.000 entradas vendidas en España cinco días antes del estreno: arrancó con 90.000 en las primeras 48 horas —récord para un lanzamiento del estudio en el país— y siguió subiendo hasta rebasar las 160.000 a comienzos de noviembre. Bloomberg Línea cifra en más de 100 millones de dólares las preventas conjuntas de Doomsday y Dune 3 y habla de récord en AMC. En China, EFE recoge que la película superó los 300 millones de yuanes (unos 45 millones de dólares) en venta anticipada; Maoyan registraba a primera hora del miércoles unos 175 millones de yuanes (26 millones de dólares) en entradas para el día, el 99% de la recaudación y tres cuartas partes de las sesiones. El estreno rompe una racha de 68 días sin alcanzar los 100 millones de yuanes diarios, aunque Dengta prevé unos 2.400 millones de yuanes (358 millones de dólares) frente a los 633 millones que Endgame hizo en el país. La cinta reúne a Downey Jr. como Doctor Doom, Chris Evans, Chris Hemsworth, Pedro Pascal, Vanessa Kirby, Anthony Mackie, Florence Pugh, Tom Hiddleston, Ian McKellen y Patrick Stewart, y funciona como antesala de Vengadores: Secret Wars, prevista para diciembre de 2027.",
+        "'Dunesday' ya tiene fechas en España. Vengadores: Doomsday, la nueva película de Anthony y Joe Russo, llega a las salas españolas el jueves 17 de diciembre, un día antes que en Estados Unidos, y Dune: Parte Tres, el cierre de la trilogía de Denis Villeneuve, hace lo propio el viernes 18. El choque de calendario, bautizado por las redes a partir de una broma entre Robert Downey Jr. y Timothée Chalamet, recuerda al 'Barbenheimer' de 2023: dos películas gigantes compitiendo por las mismas pantallas y el mismo fin de semana navideño. La premiere de Doomsday en Los Ángeles, el martes 15, dejó reacciones divididas: Variety habló de «el blockbuster con el que todo fan de los superhéroes haya soñado» y Wired se declaró «decepcionado» por una trama demasiado compleja; el único consenso es que exige conocer buena parte del universo Marvel y que el primer acto es lo mejor. Ayer miércoles 16 la película llegó a China dos días antes que a Estados Unidos.",
+        "Los números de la preventa alimentan la expectativa. Disney informó el 15 de diciembre de que Vengadores: Doomsday supera ya las 600.000 entradas vendidas en España a menos de 48 horas del estreno, frente a las 375.000 de cinco días antes: arrancó con 90.000 en las primeras 48 horas —récord para un lanzamiento del estudio en el país—. Este jueves la película se estrena en 2.200 salas de 362 cines españoles, con 334 salas Infinity Vision, 130 en 3D, 14 en 4DX, 11 en CINITY y 8 en ScreenX. La premiere mundial en el Intuit Dome de Los Ángeles iluminó el recinto de verde y Disney+ la emitió en directo; en Madrid, cerca de 500 fans se reunieron en el Invernadero de Las Ventas para un adelanto exclusivo. Bloomberg Línea cifra en más de 100 millones de dólares las preventas conjuntas de Doomsday y Dune 3 y habla de récord en AMC. En China, EFE recoge que la película superó los 300 millones de yuanes (unos 45 millones de dólares) en venta anticipada; Maoyan registraba a primera hora del miércoles unos 175 millones de yuanes (26 millones de dólares) en entradas para el día, el 99% de la recaudación y tres cuartas partes de las sesiones. El estreno rompe una racha de 68 días sin alcanzar los 100 millones de yuanes diarios, aunque Dengta prevé unos 2.400 millones de yuanes (358 millones de dólares) frente a los 633 millones que Endgame hizo en el país. La cinta reúne a Downey Jr. como Doctor Doom, Chris Evans, Chris Hemsworth, Pedro Pascal, Vanessa Kirby, Anthony Mackie, Florence Pugh, Tom Hiddleston, Ian McKellen y Patrick Stewart, y funciona como antesala de Vengadores: Secret Wars, prevista para diciembre de 2027.",
         "En el otro lado del ring, Villeneuve cierra la historia de Paul Atreides diecinueve años después de los hechos de la primera entrega, con Chalamet como emperador y un reparto que suma a Zendaya, Florence Pugh, Robert Pattinson y Javier Bardem. Las estimaciones recogidas por El Informador apuntan a un debut global conjunto de 1.070 millones de dólares para el fin de semana, con especial tensión en mercados como Estados Unidos, Reino Unido, Francia, Alemania, Italia, China y Corea del Sur. El País cifra en más de 200 millones las preventas de la película de Marvel, y el presidente de AMC, Adam Aron, recuerda que las ventas anticipadas suelen ser solo una fracción de la taquilla final.",
         "También hay una historia de precios. Un informe de Bloomberg recogido por Espinof señala que las cadenas estadounidenses están probando tarifas dinámicas: de media, las entradas de ambas películas cuestan un dólar más que el resto, con un promedio de 14,70 dólares para Doomsday y 13,54 para Dune; en salas premium, Dune alcanza los 20,46 dólares por su exclusividad en IMAX y Marvel se queda en 19,24 con su formato Infinity Vision. En España, Cinesa ya probó un sistema de precios por butaca que recibió un rechazo rotundo. En este zine lo dibujamos con arena, un sol gigante, una chapa de héroe y dos fechas: porque el último pulso de la taquilla de 2026 se juega entre el 17 y el 18 de diciembre.",
       ],
@@ -182,10 +268,10 @@ export const CULTURA_ARTICLES: CulturaArticle[] = [
     },
     en: {
       title: "'Dunesday': Avengers: Doomsday opens on the 17th amid mixed reactions and Dune: Part Three lands on the 18th",
-      deck: "The two blockbusters reach Spanish cinemas on consecutive days —Doomsday on Thursday the 17th, Dune on Friday the 18th— after a Los Angeles premiere of divided opinions and with Doomsday already in Chinese cinemas from today; 375,000 presale tickets in Spain and dynamic pricing in the US.",
+      deck: "The two blockbusters reach Spanish cinemas on consecutive days —Doomsday on Thursday the 17th, Dune on Friday the 18th— after a Los Angeles premiere of divided opinions and with 600,000 tickets sold in Spain 48 hours before release, 2,200 screens across 362 cinemas and Doomsday already in Chinese cinemas since yesterday; dynamic pricing in the US.",
       body: [
-        "'Dunesday' now has dates in Spain. Avengers: Doomsday, the new film from Anthony and Joe Russo, reaches Spanish theatres on Thursday, December 17, one day before the US, and Dune: Part Three, the finale of Denis Villeneuve's trilogy, follows on Friday the 18th. The calendar collision, named online after a joke between Robert Downey Jr. and Timothée Chalamet, echoes 2023's 'Barbenheimer': two giant films fighting for the same screens on the same Christmas weekend. The Los Angeles premiere on Tuesday the 15th brought divided reactions: Variety called it 'the blockbuster every superhero fan has dreamed of' while Wired admitted it was 'disappointed' by an overcomplicated plot; the only consensus is that it demands knowledge of much of the Marvel universe and that the first act is the best. This Wednesday the 16th the film opens in China, two days before the US.",
-        "Presale numbers are fuelling the hype. According to figures handled by Disney, Avengers: Doomsday has sold more than 375,000 tickets in Spain five days before release: it opened with 90,000 in the first 48 hours —a record for the studio in the country— and kept climbing past 160,000 in early November. Bloomberg Línea puts combined presales for Doomsday and Dune 3 above $100 million and reports a record at AMC. In China, EFE reports the film topped 300 million yuan (about $45 million) in advance sales; Maoyan logged some 175 million yuan ($26 million) in tickets for Wednesday early in the day, 99% of box-office takings and three quarters of scheduled screenings. The launch ends a 68-day streak without a 100-million-yuan day, though Dengta forecasts around 2.4 billion yuan ($358 million) against the $633 million Endgame made in the country. The film brings together Downey Jr. as Doctor Doom, Chris Evans, Chris Hemsworth, Pedro Pascal, Vanessa Kirby, Anthony Mackie, Florence Pugh, Tom Hiddleston, Ian McKellen and Patrick Stewart, and serves as the run-up to Avengers: Secret Wars, due in December 2027.",
+        "'Dunesday' now has dates in Spain. Avengers: Doomsday, the new film from Anthony and Joe Russo, reaches Spanish theatres on Thursday, December 17, one day before the US, and Dune: Part Three, the finale of Denis Villeneuve's trilogy, follows on Friday the 18th. The calendar collision, named online after a joke between Robert Downey Jr. and Timothée Chalamet, echoes 2023's 'Barbenheimer': two giant films fighting for the same screens on the same Christmas weekend. The Los Angeles premiere on Tuesday the 15th brought divided reactions: Variety called it 'the blockbuster every superhero fan has dreamed of' while Wired admitted it was 'disappointed' by an overcomplicated plot; the only consensus is that it demands knowledge of much of the Marvel universe and that the first act is the best. Yesterday, Wednesday the 16th, the film opened in China, two days before the US.",
+        "Presale numbers are fuelling the hype. On December 15 Disney reported that Avengers: Doomsday has already sold more than 600,000 tickets in Spain less than 48 hours before release, up from 375,000 five days earlier: it opened with 90,000 in the first 48 hours —a record for the studio in the country. This Thursday the film opens on 2,200 screens across 362 Spanish cinemas, including 334 Infinity Vision rooms, 130 in 3D, 14 in 4DX, 11 in CINITY and 8 in ScreenX. The world premiere at Los Angeles' Intuit Dome lit the venue green and Disney+ streamed it live; in Madrid, nearly 500 fans gathered at Las Ventas for an exclusive preview. Bloomberg Línea puts combined presales for Doomsday and Dune 3 above $100 million and reports a record at AMC. In China, EFE reports the film topped 300 million yuan (about $45 million) in advance sales; Maoyan logged some 175 million yuan ($26 million) in tickets for Wednesday early in the day, 99% of box-office takings and three quarters of scheduled screenings. The launch ends a 68-day streak without a 100-million-yuan day, though Dengta forecasts around 2.4 billion yuan ($358 million) against the $633 million Endgame made in the country. The film brings together Downey Jr. as Doctor Doom, Chris Evans, Chris Hemsworth, Pedro Pascal, Vanessa Kirby, Anthony Mackie, Florence Pugh, Tom Hiddleston, Ian McKellen and Patrick Stewart, and serves as the run-up to Avengers: Secret Wars, due in December 2027.",
         "On the other side of the ring, Villeneuve closes Paul Atreides's story nineteen years after the events of the first film, with Chalamet as emperor and a cast that adds Zendaya, Florence Pugh, Robert Pattinson and Javier Bardem. Estimates reported by El Informador point to a combined global opening of $1.07 billion for the weekend, with particular tension in markets such as the US, UK, France, Germany, Italy, China and South Korea. El País puts Marvel's presales above $200 million, and AMC chief Adam Aron reminds that advance sales are usually only a fraction of the final box office.",
         "There is also a pricing story. A Bloomberg report covered by Espinof notes that US chains are testing dynamic rates: on average, tickets for both films cost one dollar more than the rest, averaging $14.70 for Doomsday and $13.54 for Dune; in premium rooms, Dune reaches $20.46 thanks to its IMAX exclusivity while Marvel sits at $19.24 with its Infinity Vision format. In Spain, Cinesa already tried seat-based pricing and drew a flat rejection. In this zine we draw it with sand, a giant sun, a hero badge and two dates: because 2026's last box-office fight happens between December 17 and 18.",
       ],
@@ -467,8 +553,16 @@ export const CULTURA_ARTICLES: CulturaArticle[] = [
     category: 'conciertos',
     motif: 'submarino',
     kanji: '潜',
-    date: '2026-12-12',
+    date: '2026-12-17',
     sources: [
+      {
+        title: 'Europa FM — Así ha sido la venta de entradas para el concierto homenaje a Supersubmarina: caos inicial y entradas agotadas en menos de una hora',
+        url: 'https://www.europafm.com/noticias/musica/ultima-hora-venta-entradas-supersubmarina-madrid-que-hora-empieza-donde-comprarlas-fecha-concierto-mas_202612166b2242ed13cce313d6128076.html',
+      },
+      {
+        title: 'laSexta — Caos y retrasos en la venta de entradas para el único concierto de Supersubmarina por un fallo técnico en la web de compra',
+        url: 'https://www.lasexta.com/noticias/cultura/venta-entradas-unico-concierto-supersubmarina-retrasa-30-minutos-fallo-tecnico-web-compra_202612166b22570313cce313d6128c3b.html',
+      },
       {
         title: 'El País — Supersubmarina regresa solo para un concierto',
         url: 'https://elpais.com/cultura/2026-12-10/supersubmarina-regresa-para-un-unico-concierto.html',
@@ -484,25 +578,25 @@ export const CULTURA_ARTICLES: CulturaArticle[] = [
     ],
     es: {
       title: 'Supersubmarina vuelven a los escenarios: un solo concierto, diez años después',
-      deck: 'La banda de Baeza anuncia «El despertar de los bichos», un recital único el 2 de marzo de 2027 en el Movistar Arena de Madrid, con Viva Suecia, Lori Meyers, Arde Bogotá, Dani Martín y Zahara; entradas a la venta el 16 de diciembre.',
+      deck: 'La banda de Baeza anuncia «El despertar de los bichos», un recital único el 2 de marzo de 2027 en el Movistar Arena de Madrid, con Viva Suecia, Lori Meyers, Arde Bogotá, Dani Martín y Zahara; las 17.000 entradas se agotaron ayer en menos de una hora tras media hora de retraso y una cola virtual de 100.000 personas.',
       body: [
-        'Supersubmarina volverán a subirse a un escenario diez años después del accidente que truncó su carrera. La banda de Baeza anunció este jueves 10 de diciembre, en rueda de prensa en el Movistar Arena de Madrid, un concierto único titulado Supersubmarina: El despertar de los bichos, que se celebrará el 2 de marzo de 2027 en ese mismo recinto. Las entradas salen a la venta el miércoles 16 de diciembre a las 10:00 en baila.fm y en la web oficial del Movistar Arena. No es una gira: es una noche, y el grupo la ha presentado como un «broche final» a su historia.',
+        'Supersubmarina volverán a subirse a un escenario diez años después del accidente que truncó su carrera. La banda de Baeza anunció este jueves 10 de diciembre, en rueda de prensa en el Movistar Arena de Madrid, un concierto único titulado Supersubmarina: El despertar de los bichos, que se celebrará el 2 de marzo de 2027 en ese mismo recinto. Las 17.000 entradas salieron a la venta ayer miércoles 16 de diciembre a las 10:00 en baila.fm y en la web del Movistar Arena, con un máximo de seis por comprador y precios de 55 a 82,50 euros (77 la pista), y se agotaron en menos de una hora: las webs se cayeron, la venta se retrasó media hora y la cola virtual llegó a cerca de 100.000 personas. No es una gira: es una noche, y el grupo la ha presentado como un «broche final» a su historia.',
         'El formato sigue la lógica de The Last Waltz, el concierto de despedida de The Band que Martin Scorsese convirtió en película: sobre el escenario estarán los tres instrumentistas —Jaime Gandía en la guitarra, Antonio Cabrera «Pope» en el bajo y Juan Carlos Gómez «Juanca» en la batería— como banda residente, y por ahí irán desfilando invitados bajo la dirección musical de Ricky Falkner. La lista confirmada incluye a Viva Suecia, Lori Meyers, Arde Bogotá, Rufus T. Firefly, Dani Martín, Shinova, Morgan, Anni B. Sweet, Zahara, La M.O.D.A., La Habitación Roja, Sidecars, Ángeles Toledano e Iván Ferreiro. José Marín «Chino», el cantante, verá el concierto desde la primera fila, todavía recuperándose de las secuelas del accidente.',
         'El contexto pesa tanto como el cartel. La madrugada del 14 al 15 de agosto de 2016, al volver de una actuación en el festival Medusa de Cullera, la banda sufrió un accidente de tráfico cerca de Baeza: Juanca y Chino entraron en coma, Jaime pasó por más de treinta operaciones en la pierna y Pope se fracturó varias costillas. Diez años después, el regreso coincide con De las canciones infinitas, un disco de versiones que se publica el viernes 11 de diciembre con Love of Lesbian, Vetusta Morla, Rozalén, Dani Martín, Sidecars, Zahara y otros reinterpretando su repertorio. La misma semana, los músicos pasaron por La Revuelta para hablar de la vuelta.',
-        'Que tres de los cuatro miembros vuelvan a tocar juntos, y que lo hagan en un pabellón de más de 15.000 personas, mide el tamaño del afecto: el indie español que creció con ellos convierte una despedida en una celebración. El propio grupo ha insistido en que se trata de algo excepcional, sin prometer continuidad, y esa honestidad es parte del encanto. En un calendario lleno de macrofestivales y giras interminables, un único concierto, con entradas que salen a la venta el 16 de diciembre, recuerda que la música en directo también se mide en reencuentros. En este zine lo dibujamos con un submarino que emerge entre olas y focos: porque «los bichos» han despertado.',
+        'Que tres de los cuatro miembros vuelvan a tocar juntos, y que lo hagan en un pabellón de 17.000 personas que se agotó en menos de una hora, mide el tamaño del afecto: el indie español que creció con ellos convierte una despedida en una celebración. El propio grupo ha insistido en que se trata de algo excepcional, sin prometer continuidad, y tras el sold out escribió a quienes se quedaron fuera: «Nos fastidia enormemente que no todos podáis acompañarnos. Ojalá hubiera sitio para todos». En un calendario lleno de macrofestivales y giras interminables, un único concierto recuerda que la música en directo también se mide en reencuentros. En este zine lo dibujamos con un submarino que emerge entre olas y focos: porque «los bichos» han despertado.',
       ],
-      quote: '«Diez años después, tres de los cuatro vuelven al escenario: no es una gira, es un reencuentro.»',
+      quote: '«Diez años después, tres de los cuatro vuelven al escenario: entradas agotadas en menos de una hora.»',
     },
     en: {
       title: 'Supersubmarina return to the stage: one concert, ten years later',
-      deck: 'The Baeza band announces "El despertar de los bichos," a one-off show on March 2, 2027 at Madrid\'s Movistar Arena with Viva Suecia, Lori Meyers, Arde Bogotá, Dani Martín and Zahara; tickets on sale December 16.',
+      deck: 'The Baeza band announces "El despertar de los bichos," a one-off show on March 2, 2027 at Madrid\'s Movistar Arena with Viva Suecia, Lori Meyers, Arde Bogotá, Dani Martín and Zahara; all 17,000 tickets sold out yesterday in under an hour after a half-hour delay and a 100,000-person virtual queue.',
       body: [
-        'Supersubmarina will return to a stage ten years after the crash that cut their career short. The Baeza band announced on Thursday, December 10, at a press conference at Madrid\'s Movistar Arena, a one-off concert titled Supersubmarina: El despertar de los bichos, to take place on March 2, 2027 at the same venue. Tickets go on sale on Wednesday, December 16 at 10:00 via baila.fm and the Movistar Arena website. This is not a tour: it is one night, presented by the band as a "final bow" to their story.',
+        'Supersubmarina will return to a stage ten years after the crash that cut their career short. The Baeza band announced on Thursday, December 10, at a press conference at Madrid\'s Movistar Arena, a one-off concert titled Supersubmarina: El despertar de los bichos, to take place on March 2, 2027 at the same venue. The 17,000 tickets went on sale yesterday, Wednesday, December 16 at 10:00 via baila.fm and the Movistar Arena website, capped at six per buyer and priced from 55 to 82.50 euros (77 for standing), and sold out in under an hour: the websites crashed, the sale was delayed by half an hour and the virtual queue reached nearly 100,000 people. This is not a tour: it is one night, presented by the band as a "final bow" to their story.',
         'The format follows the logic of The Last Waltz, The Band\'s farewell concert that Martin Scorsese turned into a film: the three instrumentalists —Jaime Gandía on guitar, Antonio Cabrera "Pope" on bass and Juan Carlos Gómez "Juanca" on drums— will be the resident band while guests parade under the musical direction of Ricky Falkner. The confirmed list includes Viva Suecia, Lori Meyers, Arde Bogotá, Rufus T. Firefly, Dani Martín, Shinova, Morgan, Anni B. Sweet, Zahara, La M.O.D.A., La Habitación Roja, Sidecars, Ángeles Toledano and Iván Ferreiro. Singer José Marín "Chino" will watch from the front row, still recovering from the aftermath of the crash.',
         'The context weighs as much as the bill. In the early hours of August 14-15, 2016, on the way back from a show at the Medusa festival in Cullera, the band suffered a traffic accident near Baeza: Juanca and Chino fell into comas, Jaime underwent more than thirty leg operations and Pope broke several ribs. Ten years on, the return coincides with De las canciones infinitas, a tribute album out Friday, December 11, with Love of Lesbian, Vetusta Morla, Rozalén, Dani Martín, Sidecars, Zahara and others reworking their catalogue. That same week, the musicians appeared on La Revuelta to talk about coming back.',
-        'That three of the four members will play together again, and that they will do it in a venue of more than 15,000 people, measures the scale of the affection: the Spanish indie scene that grew up with them turns a farewell into a celebration. The band has insisted this is something exceptional, without promising more, and that honesty is part of the appeal. In a calendar packed with mega-festivals and endless tours, a single concert, with tickets going on sale on December 16, is a reminder that live music is also measured in reunions. In this zine we draw it with a submarine surfacing among waves and spotlights: because "the bugs" have woken up.',
+        'That three of the four members will play together again, and that they will do it in a 17,000-capacity venue that sold out in under an hour, measures the scale of the affection: the Spanish indie scene that grew up with them turns a farewell into a celebration. The band has insisted this is something exceptional, without promising more, and after the sellout they wrote to those left out: "We are enormously sorry that not all of you can join us. We wish there were room for everyone." In a calendar packed with mega-festivals and endless tours, a single concert is a reminder that live music is also measured in reunions. In this zine we draw it with a submarine surfacing among waves and spotlights: because "the bugs" have woken up.',
       ],
-      quote: '"Ten years on, three of the four return to the stage: this is not a tour, it\'s a reunion."',
+      quote: '"Ten years on, three of the four return to the stage: sold out in under an hour."',
     },
   },
   {
@@ -1409,13 +1503,6 @@ export interface AgendaEvent {
 
 export const CULTURA_AGENDA: AgendaEvent[] = [
   {
-    name: 'CIA · Spin-off de FBI',
-    kanji: '密',
-    place: 'Cuatro → Energy · España',
-    window: { es: '16 DIC 2026 · 23:00', en: 'DEC 16, 2026 · 23:00' },
-    url: 'https://www.formulatv.com/noticias/cuatro-preestrena-cia-spin-off-fbi-tom-ellis-138979/',
-  },
-  {
     name: 'Dunesday · Vengadores: Doomsday + Dune: Parte Tres',
     kanji: '砂',
     place: 'Cines · España',
@@ -1428,6 +1515,13 @@ export const CULTURA_AGENDA: AgendaEvent[] = [
     place: 'Netflix · España',
     window: { es: '17 DIC 2026 · confirmado', en: 'DEC 17, 2026 · confirmed' },
     url: 'https://cinerama.es/series/tierra-desacostumbrada/',
+  },
+  {
+    name: 'El Gordo de Villamanín · Movistar Plus+',
+    kanji: '宝',
+    place: 'Movistar Plus+ · España',
+    window: { es: '17 DIC 2026 · confirmado', en: 'DEC 17, 2026 · confirmed' },
+    url: 'https://cinerama.es/series/el-gordo-de-villamanin/',
   },
   {
     name: 'Harry Potter · Serie HBO Max',
@@ -1482,7 +1576,7 @@ export const CULTURA_AGENDA: AgendaEvent[] = [
     name: 'Supersubmarina · El despertar de los bichos',
     kanji: '潜',
     place: 'Madrid · Movistar Arena',
-    window: { es: '2 MAR 2027 · entradas 16 dic', en: 'MAR 2, 2027 · tickets Dec 16' },
+    window: { es: '2 MAR 2027 · agotado', en: 'MAR 2, 2027 · sold out' },
     url: 'https://www.movistararena.es/programacion/evento/supersubmarina-el-despertar-de-los-bichos',
   },
   {
@@ -1498,6 +1592,13 @@ export const CULTURA_AGENDA: AgendaEvent[] = [
     place: 'Cartagena → Sevilla · 11 ciudades',
     window: { es: '7 MAY–11 SEP 2027 · confirmado', en: 'MAY 7–SEP 11, 2027 · confirmed' },
     url: 'https://www.mondosonoro.com/noticias-actualidad-musical/arde-bogota-gira-como-construir-un-recuerdo/',
+  },
+  {
+    name: 'Al cielo con · Carolina Durante (Barcelona)',
+    kanji: '天',
+    place: 'Barcelona · Parc del Fòrum',
+    window: { es: '22 MAY 2027 · confirmado', en: 'MAY 22, 2027 · confirmed' },
+    url: 'https://alcieloconcarolinadurante.com/',
   },
   {
     name: 'Primavera Sound 2027',
@@ -1562,12 +1663,19 @@ export const CULTURA_AGENDA: AgendaEvent[] = [
     window: { es: '26–28 AGO 2027 · confirmado', en: 'AUG 26–28, 2027 · confirmed' },
     url: 'https://www.rockandrollarmy.com/magazine/2026/12/09/canela-party-2027-anuncia-segunda-tanda-de-confirmaciones/',
   },
+  {
+    name: 'Al cielo con · Carolina Durante (Fuenlabrada)',
+    kanji: '天',
+    place: 'Madrid · Fuenlabrada',
+    window: { es: '4 SEP 2027 · confirmado', en: 'SEP 4, 2027 · confirmed' },
+    url: 'https://alcieloconcarolinadurante.com/',
+  },
 ];
 
 export const CULTURA_UI = {
   es: {
     nav: 'Cultura',
-    issue: 'Nº 07 · Diciembre 2026',
+    issue: 'Nº 08 · Diciembre 2026',
     price: 'Gratis · open source',
     heroKicker: 'HubPunk presenta',
     heroTitle: 'CULTURA',
@@ -1579,9 +1687,9 @@ export const CULTURA_UI = {
     heroVertical: 'シネマ・ドラマ・テレビ',
     ticker: [
       '2026 · 1.134 estrenos, récord absoluto',
-      'Dunesday · Doomsday reacciones divididas, 17 dic',
+      'Doomsday · estreno hoy y 600.000 entradas en España',
       'Tierra desacostumbrada · Netflix 17 dic',
-      'CIA · preestreno en Cuatro 16 dic',
+      'El Gordo de Villamanín · Movistar Plus+ 17 dic',
       'Valley High · Netflix, 10 capítulos de 15 min',
       'Goya 2027 · La bola negra suma 20 nominaciones',
       'Harry Potter · HBO Max 25 dic, sin Rowling en Londres',
@@ -1594,8 +1702,9 @@ export const CULTURA_UI = {
       'Bilbao BBK Live · The xx y Pixies',
       'Leyendas del Rock 2027 · Saxon y Mercyful Fate',
       'Cartas de Estado · Oso de Oro en salas',
-      'Supersubmarina · 2 mar en Madrid',
+      'Supersubmarina · sold out en menos de una hora',
       'Canela Party · 20 aniversario',
+      'Carolina Durante · festival Al cielo con 2027',
       'Goya 2027 · Carmen Machi presentará',
       'La bola negra · 20 Goya y shortlist Oscar en 5',
       'Matar a un oso · ya disponible',
@@ -1646,7 +1755,7 @@ export const CULTURA_UI = {
   },
   en: {
     nav: 'Culture',
-    issue: 'No. 07 · December 2026',
+    issue: 'No. 08 · December 2026',
     price: 'Free · open source',
     heroKicker: 'HubPunk presents',
     heroTitle: 'CULTURE',
@@ -1658,9 +1767,9 @@ export const CULTURA_UI = {
     heroVertical: 'シネマ・ドラマ・テレビ',
     ticker: [
       '2026 · 1,134 releases, all-time record',
-      'Dunesday · Doomsday mixed reviews, Dec 17',
+      'Doomsday · opens today, 600,000 tickets sold',
       'Unaccustomed Earth · Netflix Dec 17',
-      'CIA · Cuatro preview Dec 16',
+      'El Gordo de Villamanín · Movistar Plus+ Dec 17',
       'Valley High · Netflix, ten 15-min episodes',
       'Goya 2027 · La bola negra takes 20 nominations',
       'Harry Potter · HBO Max Dec 25, Rowling absent',
@@ -1673,8 +1782,9 @@ export const CULTURA_UI = {
       'Bilbao BBK Live · The xx & Pixies',
       'Leyendas del Rock 2027 · Saxon & Mercyful Fate',
       'Cartas de Estado · Golden Bear in cinemas',
-      'Supersubmarina · Mar 2 in Madrid',
+      'Supersubmarina · sold out in under an hour',
       'Canela Party · 20th anniversary',
+      'Carolina Durante · Al cielo con festival 2027',
       'Goya 2027 · Carmen Machi to host',
       'La bola negra · 20 Goyas and Oscar shortlist in 5',
       'Matar a un oso · streaming now',
