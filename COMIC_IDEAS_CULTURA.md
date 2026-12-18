@@ -18,7 +18,6 @@ en MAYÚSCULAS con tildes correctas.
 ## Pendientes
 
 
-- [ ] **Feria de vinilos: el mismo disco otra vez.** P1: HombrePlaneta compra un vinilo: «LOS PLANETAS. OTRA VEZ.» P2: IndiXoXo: «YA TIENES ESE DISCO.» P3: Él, abrazando el vinilo: «PERO EN VINILO AZUL.» Ella, ojos en blanco, con corazoncito: «PURETA HASTA EN EL COLOR.» (Cuatro globos repartidos: P3 lleva el de él y el de ella.)
 - [ ] **Karaoke imposible.** P1: IndiXoXo le pasa el micro: «CANTA ALGO QUE NO SEA PLANETAS.» P2: HombrePlaneta, micro colgando: «IMPOSIBLE.» P3: IndiXoXo, facepalm con corazoncito: «LO SABÍA.» (Globo de 6 palabras exactas en P1: CANTA-ALGO-QUE-NO-SEA-PLANETAS.)
 
 ## Usadas
@@ -27,3 +26,4 @@ en MAYÚSCULAS con tildes correctas.
 - [x] 2026-12-14 — Festival: el grupo japonés. (P3 final ES: «…PERO VOY CONTIGO.»; EN: «…BUT I'LL GO WITH YOU.»)
 - [x] 2026-12-15 — La playlist de dos grupos. (P1 ES: «TU PLAYLIST: DOS GRUPOS.»; P2 ES: «DOS GRUPOS. MÁS ES RUIDO.»; P3 ES: «QUÉ VIDA MÁS AMPLIA.»; EN: «YOUR PLAYLIST: TWO BANDS.» / «TWO BANDS. MORE IS NOISE.» / «WHAT A BROAD LIFE.»)
 - [x] 2026-12-17 — El concierto sin nombre. (P1 ES: «HAY UN GRUPO NUEVO EN MADRID.»; P2 ES: «¿ALCALÁ NORTE? ENTONCES SÍ.»; P3 ES: «NI TE HE DICHO EL NOMBRE.»; EN: «THERE'S A NEW BAND IN MADRID.» / «ALCALÁ NORTE? THEN YES.» / «I HAVEN'T TOLD YOU THE NAME.»)
+- [x] 2026-12-18 — Feria de vinilos: el mismo disco otra vez. (P1 ES: «LOS PLANETAS. OTRA VEZ.»; P2 ES: «YA TIENES ESE DISCO.»; P3 ES: «PERO EN VINILO AZUL.» / «PURETA HASTA EN EL COLOR.»; EN: «LOS PLANETAS. AGAIN.» / «YOU ALREADY OWN THAT RECORD.» / «BUT IT'S ON BLUE VINYL.» / «A PURIST EVEN IN THE COLOR.»)

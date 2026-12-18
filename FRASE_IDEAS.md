@@ -12,6 +12,6 @@ verificable; si una idea no se puede verificar, el agente la descarta y pasa a l
 
 ## Pendientes
 
-- [ ] Charles Babbage — «Los errores cometidos usando datos inadecuados son mucho menores que los que se cometen no usando datos en absoluto». Fuente: Babbage, *On the Economy of Machinery and Manufactures* (1832), p. 156, cap. 17 «Of Price as Measured by Money» (https://en.wikiquote.org/wiki/Charles_Babbage). Original EN: «The errors which arise from the absence of facts are far more numerous and more durable than those which result from unsound reasoning respecting true data.» La formulación en español es la paráfrasis moderna que Wikiquote lista como atribuida (citada en W. K. Richmond, *The Education Industry*, 1969); para EN usa el texto literal del libro y para ES una traducción fiel.
-
 ## Usadas
+
+- [x] 2026-12-18 — Charles Babbage

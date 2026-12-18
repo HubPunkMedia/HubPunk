@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-18",
+  "quote": {
+    "es": "Los errores que nacen de la ausencia de hechos son mucho más numerosos y más duraderos que los que resultan de un razonamiento defectuoso sobre datos verdaderos.",
+    "en": "The errors which arise from the absence of facts are far more numerous and more durable than those which result from unsound reasoning respecting true data.",
+    "author": "Charles Babbage",
+    "source": "https://en.wikiquote.org/wiki/Charles_Babbage"
+  },
+  "events": [
+    {
+      "year": 1898,
+      "es": "Gaston de Chasseloup-Laubat fija en Achères (Yvelines) el primer récord oficial de velocidad en automóvil: recorre un kilómetro en 57 segundos, a unos 63 km/h, al volante de un coche eléctrico Jeantaud.",
+      "en": "Gaston de Chasseloup-Laubat sets the first officially recognised automobile land speed record at Achères, Yvelines: a single one-kilometre run in 57 seconds, about 63 km/h, driving a Jeantaud electric car.",
+      "source": "https://en.wikipedia.org/wiki/Gaston_de_Chasseloup-Laubat"
+    },
+    {
+      "year": 1958,
+      "es": "Estados Unidos lanza desde Cabo Cañaveral el satélite SCORE, el primer satélite de comunicaciones de la historia: su repetidor emite la primera voz humana desde el espacio, un mensaje grabado del presidente Eisenhower.",
+      "en": "The United States launches the SCORE satellite from Cape Canaveral, the world's first purpose-built communications satellite: its repeater broadcasts the first human voice from space, a recorded message by President Eisenhower.",
+      "source": "https://en.wikipedia.org/wiki/SCORE_(satellite)"
+    },
+    {
+      "year": 1966,
+      "es": "El astrónomo Richard Walker observa la luna interior de Saturno Epimetheus; su observación se considera el descubrimiento, aunque en 1978 Stephen Larson y John Fountain demostraron que en esa órbita hay dos cuerpos (Janus y Epimetheus) y comparten el crédito.",
+      "en": "The astronomer Richard Walker observes Saturn's inner moon Epimetheus; his observation is credited as the discovery, although in 1978 Stephen Larson and John Fountain showed that two bodies (Janus and Epimetheus) share that orbit and share the credit.",
+      "source": "https://en.wikipedia.org/wiki/Epimetheus_(moon)"
+    },
+    {
+      "year": 1973,
+      "es": "Despega desde Baikonur la Soyuz 13 con Piotr Klimuk y Valentín Lébedev: es la primera misión científica dedicada de la URSS, la primera dirigida desde el nuevo Centro de Control de Kaliningrado y lleva a bordo el observatorio espacial Orion 2.",
+      "en": "Soyuz 13 lifts off from Baikonur with Pyotr Klimuk and Valentin Lebedev: the Soviet Union's first dedicated science mission, the first controlled from the new Kaliningrad Mission Control Center, and it carries the Orion 2 space observatory.",
+      "source": "https://en.wikipedia.org/wiki/Soyuz_13"
+    },
+    {
+      "year": 1999,
+      "es": "La NASA lanza desde Vandenberg el satélite Terra (EOS AM-1), insignia del Earth Observing System: con cinco instrumentos (ASTER, CERES, MISR, MODIS y MOPITT) mide a la vez la atmósfera, la tierra y el agua de la Tierra desde una órbita polar heliosíncrona a 705 km.",
+      "en": "NASA launches the Terra satellite (EOS AM-1) from Vandenberg, flagship of the Earth Observing System: with five instruments (ASTER, CERES, MISR, MODIS and MOPITT) it measures Earth's atmosphere, land and water simultaneously from a 705 km sun-synchronous polar orbit.",
+      "source": "https://en.wikipedia.org/wiki/Terra_(satellite)"
+    }
+  ],
+  "comic": {
+    "es": [
+      "/images/comic/2026-12-18-es-1.png",
+      "/images/comic/2026-12-18-es-2.png",
+      "/images/comic/2026-12-18-es-3.png"
+    ],
+    "en": [
+      "/images/comic/2026-12-18-en-1.png",
+      "/images/comic/2026-12-18-en-2.png",
+      "/images/comic/2026-12-18-en-3.png"
+    ],
+    "altEs": "Viñeta de tres paneles en la sala de servidores del AIT: El Director pregunta «Punkarra, ¿cambió la contraseña?» y Dr. Punkarra responde «Sí. Ya está.»; en el segundo panel, El Director pregunta «¿Cuál es?» y Punkarra contesta «No puedo decírsela.»; en el tercero, El Director, levantando su taza, sentencia «¡Perfecto! ¿Me la manda por correo?»",
+    "altEn": "Three-panel strip in the AIT server room: the Director asks \"Punkarra, did you change the password?\" and Dr. Punkarra answers \"Yes. All done.\"; in the second panel the Director asks \"What is it?\" and Punkarra replies \"I can't tell you.\"; in the third, the Director, raising his mug, rules \"Perfect! Email it to me.\""
+  },
+  "comicCultura": {
+    "es": [
+      "/images/comic-cultura/2026-12-18-es-1.png",
+      "/images/comic-cultura/2026-12-18-es-2.png",
+      "/images/comic-cultura/2026-12-18-es-3.png"
+    ],
+    "en": [
+      "/images/comic-cultura/2026-12-18-en-1.png",
+      "/images/comic-cultura/2026-12-18-en-2.png",
+      "/images/comic-cultura/2026-12-18-en-3.png"
+    ],
+    "altEs": "Tira de tres paneles en una feria de vinilos: HombrePlaneta, enseñando el disco que acaba de comprar, dice «LOS PLANETAS. OTRA VEZ.»; IndiXoXo, brazos cruzados, replica «YA TIENES ESE DISCO.»; en el tercer panel él, abrazando un vinilo azul, responde «PERO EN VINILO AZUL.», y ella, con un facepalm y un corazoncito flotando, sentencia «PURETA HASTA EN EL COLOR.»",
+    "altEn": "Three-panel strip at a vinyl fair: HombrePlaneta, showing the record he just bought, says \"LOS PLANETAS. AGAIN.\"; IndiXoXo, arms crossed, replies \"YOU ALREADY OWN THAT RECORD.\"; in the third panel he, hugging a blue vinyl, answers \"BUT IT'S ON BLUE VINYL.\", and she, facepalm with a little heart floating, declares \"A PURIST EVEN IN THE COLOR.\""
+  }
+}
