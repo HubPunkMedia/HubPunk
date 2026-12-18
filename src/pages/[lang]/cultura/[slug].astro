@@ -4,6 +4,7 @@ import Masthead from '../../../components/Masthead.astro';
 import Footer from '../../../components/Footer.astro';
 import CoverArt from '../../../components/cultura/CoverArt.astro';
 import MangaKid from '../../../components/cultura/MangaKid.astro';
+import { existsSync } from 'node:fs';
 import { LOCALES, type Locale } from '../../../i18n';
 import { formatDate } from '../../../lib/articles';
 import {
@@ -36,6 +37,8 @@ const next = ordered[(idx + 1) % ordered.length];
 const related = ordered.filter((a) => a.category === article.category && a.slug !== article.slug).slice(0, 2);
 const minutes = culturaReadingMinutes(copy);
 const equivalents = Object.fromEntries(LOCALES.map((l) => [l, culturaArticlePath(l, article.slug)]));
+const cover = `/images/cultura-covers/${article.slug}.jpg`;
+const ogImage = existsSync(`public${cover}`) ? cover : undefined;
 ---
 
 <html lang={locale}>
@@ -45,6 +48,7 @@ const equivalents = Object.fromEntries(LOCALES.map((l) => [l, culturaArticlePath
     description={copy.deck}
     path={culturaArticlePath(locale, article.slug)}
     alternates={LOCALES.map((l) => ({ lang: l, path: culturaArticlePath(l, article.slug) }))}
+    ogImage={ogImage}
   />
   <link
     href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Zen+Kaku+Gothic+New:wght@500;700;900&display=swap"
