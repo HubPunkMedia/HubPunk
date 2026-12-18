@@ -16,6 +16,6 @@ No borres ni reordenes el resto.
 
 ## Pendientes
 
-- [ ] Vive Latino España 2027 (Zaragoza, Espacio Expo, 3 y 4 de septiembre): el festival anunció su cartel completo el jueves 17 de diciembre de 2026. Fuentes: https://www.elperiodicodearagon.com/cultura/2026/12/10/anunciara-cartel-vive-latino-zaragoza-137362575.html y https://www.enjoyzaragoza.es/vive-latino-espana/ (el redactor debe confirmar el cartel con la nota oficial del festival y una segunda fuente).
-
 ## Usadas
+
+- [x] 2026-12-18 — Vive Latino España 2027 (Zaragoza, Espacio Expo, 3 y 4 de septiembre): el festival anunció su cartel completo el jueves 17 de diciembre de 2026. Fuentes: https://www.elperiodicodearagon.com/cultura/2026/12/10/anunciara-cartel-vive-latino-zaragoza-137362575.html y https://www.enjoyzaragoza.es/vive-latino-espana/ (el redactor debe confirmar el cartel con la nota oficial del festival y una segunda fuente).

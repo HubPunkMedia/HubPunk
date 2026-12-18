@@ -36,6 +36,88 @@ export const CULTURA_CATEGORY_META: Record<
 
 export const CULTURA_ARTICLES: CulturaArticle[] = [
   {
+    slug: 'vive-latino-espana-2027-cartel-bunbury-zaragoza',
+    category: 'festivales',
+    motif: 'latino',
+    kanji: '祭',
+    date: '2026-12-18',
+    sources: [
+      {
+        title: 'Vive Latino España — web oficial (festival iberoamericano de cultura musical)',
+        url: 'https://vivelatino.es/',
+      },
+      {
+        title: 'Enjoy Zaragoza — Vive Latino Zaragoza 2027, cartel completo con Bunbury, Vetusta Morla, Jorge Drexler y Caifanes',
+        url: 'https://www.enjoyzaragoza.es/programacion-vive-latino-zaragoza/',
+      },
+      {
+        title: 'Aragón Musical — Festival Vive Latino Zaragoza 2027: este es el cartel completo y todo lo que debes saber',
+        url: 'https://www.aragonmusical.com/2026/12/festival-vive-latino-zaragoza-2026-este-es-el-cartel-completo-y-todo-lo-que-debes-saber/',
+      },
+    ],
+    es: {
+      title: "Vive Latino España 2027 anuncia su cartel completo: Bunbury, Vetusta Morla, Caifanes y La Oreja de Van Gogh",
+      deck: "El festival vuelve al Espacio Expo de Zaragoza el 3 y 4 de septiembre de 2027 con 32 artistas, el único concierto de Bunbury en España por sus 60 años y abonos a 124 euros más gastos; el reparto por días aún está por anunciar.",
+      body: [
+        "El Vive Latino España ya tiene cartel para su sexta edición. La organización presentó este jueves 17 de diciembre en Zaragoza los 32 artistas que subirán al Espacio Expo el viernes 3 y el sábado 4 de septiembre de 2027, con Enrique Bunbury, Vetusta Morla, La Oreja de Van Gogh, Caifanes, Jorge Drexler, El Festín de León Benavente, La La Love You y Carlos Ares como cabezas de cartel. El anuncio llega después de que la víspera se confirmara la presencia de Bunbury, que celebrará sus 60 años con solo dos conciertos en 2027 —uno en cada continente— y el único de ellos en España será este.",
+        "El cartel completo, en orden alfabético, lo forman Ácido Pantera, Bunbury, Caifanes, Carlos Ares, Carmen Sánchez Viamonte, Cora Yako, Delacueva, Edén Muñoz, El Festín de León Benavente, El Zar, Elefantes, Fobia, Jorge Drexler, Juanjo Bona, La Bien Querida, La Casa Azul, La La Love You, La Oreja de Van Gogh, La Paloma, La Texana, Los Zigarros, Moenia, Natalia Lacunza, Ona Mafalda, Pablo Estallo, Puño Dragón, R de Rumba & Porcel, Shego, Vega, Vetusta Morla, Yago y los Olvidados y Zaharave. La mezcla cruza clásicos del pop-rock español con nombres latinoamericanos como los mexicanos Caifanes, Fobia, Moenia y Edén Muñoz, el uruguayo Jorge Drexler, los argentinos El Zar y Carmen Sánchez Viamonte y los colombianos Ácido Pantera.",
+        "La representación aragonesa vuelve a ser amplia: además de Bunbury, estarán Juanjo Bona, R de Rumba & Porcel, Delacueva, Pablo Estallo, Cora Yako, Puño Dragón y Yago y los Olvidados. Los abonos para los dos días ya están a la venta en la web oficial y en Ticketmaster a 124 euros más gastos de gestión, y la organización todavía no ha repartido a los artistas por jornadas ni ha publicado horarios. La sexta edición llega después de la de 2026, en la que el festival reunió a 45.000 asistentes y agotó por primera vez abonos y entradas de día.",
+        "El festival nació en Ciudad de México en 1998 y desembarcó en Zaragoza en 2022 como su primera edición fuera de América; desde entonces acumula cerca de 200.000 asistentes y 176 artistas, según los datos de la organización. La cita se mantiene en el primer fin de semana de septiembre y vuelve a competir con el final del verano de festivales. En este zine lo dibujamos con una bandera, un escenario y un 32: porque el cartel ya está cerrado y falta saber qué día toca cada quien.",
+      ],
+      quote: "«Bunbury, Vetusta Morla, Caifanes y La Oreja de Van Gogh encabezan los 32 nombres del Vive Latino Zaragoza 2027.»",
+    },
+    en: {
+      title: "Vive Latino España 2027 unveils full lineup: Bunbury, Vetusta Morla, Caifanes and La Oreja de Van Gogh",
+      deck: "The festival returns to Zaragoza's Espacio Expo on September 3–4, 2027 with 32 artists, Bunbury's only Spanish show for his 60th birthday and two-day passes at €124 plus fees; the day-by-day split is still to be announced.",
+      body: [
+        "Vive Latino España now has its lineup for the sixth edition. The organisers presented in Zaragoza on Thursday, December 17 the 32 artists who will play Espacio Expo on Friday, September 3 and Saturday, September 4, 2027, led by Enrique Bunbury, Vetusta Morla, La Oreja de Van Gogh, Caifanes, Jorge Drexler, El Festín de León Benavente, La La Love You and Carlos Ares. The announcement follows the confirmation the day before of Bunbury, who will mark his 60th birthday with only two concerts in 2027 —one on each continent— and the only one in Spain will be this one.",
+        "The full lineup, in alphabetical order, is Ácido Pantera, Bunbury, Caifanes, Carlos Ares, Carmen Sánchez Viamonte, Cora Yako, Delacueva, Edén Muñoz, El Festín de León Benavente, El Zar, Elefantes, Fobia, Jorge Drexler, Juanjo Bona, La Bien Querida, La Casa Azul, La La Love You, La Oreja de Van Gogh, La Paloma, La Texana, Los Zigarros, Moenia, Natalia Lacunza, Ona Mafalda, Pablo Estallo, Puño Dragón, R de Rumba & Porcel, Shego, Vega, Vetusta Morla, Yago y los Olvidados and Zaharave. The mix crosses Spanish pop-rock classics with Latin American names such as Mexico's Caifanes, Fobia, Moenia and Edén Muñoz, Uruguay's Jorge Drexler, Argentina's El Zar and Carmen Sánchez Viamonte and Colombia's Ácido Pantera.",
+        "Aragonese representation is broad again: besides Bunbury, the bill includes Juanjo Bona, R de Rumba & Porcel, Delacueva, Pablo Estallo, Cora Yako, Puño Dragón and Yago y los Olvidados. Two-day passes are already on sale on the official website and via Ticketmaster at €124 plus fees, and the organisers have not yet assigned artists to each day or published set times. The sixth edition follows 2026, when the festival drew 45,000 attendees and sold out both passes and day tickets for the first time.",
+        "The festival was born in Mexico City in 1998 and landed in Zaragoza in 2022 as its first edition outside the Americas; since then it has drawn nearly 200,000 attendees and 176 artists, according to the organisers. It stays on the first weekend of September and once again competes with the tail end of the summer festival season. In this zine we draw it with a flag, a stage and a 32: because the lineup is set and all that remains is finding out who plays which day.",
+      ],
+      quote: '"Bunbury, Vetusta Morla, Caifanes and La Oreja de Van Gogh top the 32 names on the Vive Latino Zaragoza 2027 bill."',
+    },
+  },
+  {
+    slug: 'bayona-ataque-a-los-titanes-warner',
+    category: 'cine',
+    motif: 'titan',
+    kanji: '巨',
+    date: '2026-12-18',
+    sources: [
+      {
+        title: "Deadline — J.A. Bayona To Direct & Produce Feature Take Of Manga Series 'Attack On Titan' For Warner Bros",
+        url: 'https://deadline.com/2026/12/j-a-bayona-attack-on-titan-warner-bros-1237253450/',
+      },
+      {
+        title: "AS / MeriStation — J. A. Bayona dirigirá la película live action de 'Ataque a los Titanes'",
+        url: 'https://as.com/meristation/cine/j-a-bayona-dirigira-la-pelicula-live-action-de-ataque-a-los-titanes-f202612-n/',
+      },
+    ],
+    es: {
+      title: "J. A. Bayona dirigirá y producirá 'Ataque a los Titanes' para Warner Bros.",
+      deck: "El cineasta español, nominado al Oscar por 'La sociedad de la nieve', firma la adaptación live action del manga de Hajime Isayama con guion de Justin Kuritzkes y producción de David Heyman (Harry Potter); todavía sin reparto ni fecha.",
+      body: [
+        "Warner Bros. ha elegido a Juan Antonio Bayona para dirigir y producir la adaptación cinematográfica en imagen real de 'Ataque a los Titanes' (Shingeki no Kyojin), el manga de Hajime Isayama publicado por Kodansha, según adelantó Deadline en exclusiva este jueves 17 de diciembre. El estudio se ha hecho con los derechos de la obra, un fantasma distópico en el que la humanidad sobrevive encerrada tras murallas gigantes y lucha contra titanes devoradores de hombres, entre corrupción política, guerra y ciclos de odio. No hay fecha de estreno ni reparto anunciados.",
+        "El guion corre a cargo de Justin Kuritzkes, responsable de 'Challengers' y 'Queer', que reescribe un primer borrador de Jane Goldman. En la producción, Bayona estará acompañado por su socia habitual Belén Atienza y por David Heyman y Jeffrey Clifford, de Heyday Films, con Masi Oka y Sakiko Yamada; Rob Silva será productor ejecutivo. Heyman viene de la franquicia de Harry Potter, Gravity, Barbie y Paddington, una carta de presentación que apunta a una superproducción de gran escala.",
+        "Para Bayona es su primer proyecto tras 'La sociedad de la nieve', la película de Netflix que le dio dos nominaciones al Oscar —mejor película internacional y maquillaje y peluquería— y que ahora se amplía con el documental de tres episodios 'Más allá de la sociedad', estrenado en Netflix este 18 de diciembre. El realizador catalán tiene en su filmografía 'El orfanato', 'Lo imposible', 'Un monstruo viene a verme' y 'Jurassic World: El reino caído', que recaudó 1.300 millones de dólares en todo el mundo.",
+        "La adaptación live action ya tuvo dos intentos japoneses en 2015, dirigidos por Shinji Higuchi, y siempre ha dividido a los fans del manga y del anime. El reto de Bayona es mayúsculo: condensar una historia brutal y muy política en un largometraje sin perder la escala ni el horror de los titanes. En este zine lo dibujamos con una muralla, una silueta gigante y una capa verde: porque el manga ya cruzó el charco y ahora toca ver cuánto pesa en Hollywood.",
+      ],
+      quote: "«Bayona dirigirá y producirá 'Ataque a los Titanes' para Warner Bros., con guion de Justin Kuritzkes.»",
+    },
+    en: {
+      title: "J. A. Bayona to direct and produce 'Attack on Titan' for Warner Bros.",
+      deck: "The Spanish filmmaker, Oscar-nominated for 'Society of the Snow', will direct the live-action take on Hajime Isayama's manga from a script by Justin Kuritzkes, with David Heyman (Harry Potter) producing; no cast or release date yet.",
+      body: [
+        "Warner Bros. has chosen Juan Antonio Bayona to direct and produce the live-action feature adaptation of 'Attack on Titan' (Shingeki no Kyojin), Hajime Isayama's Kodansha-published manga, as Deadline exclusively reported on Thursday, December 17. The studio has optioned the material, a dystopian fantasy in which humanity survives walled in against giant man-eating Titans, amid political corruption, war and cycles of hatred. No release date or cast has been announced.",
+        "The screenplay is by Justin Kuritzkes, who wrote 'Challengers' and 'Queer', rewriting a first draft by Jane Goldman. Bayona will produce alongside his longtime partner Belén Atienza and with David Heyman and Jeffrey Clifford of Heyday Films, plus Masi Oka and Sakiko Yamada; Rob Silva will executive produce for Heyday. Heyman's credits include the Harry Potter franchise, Gravity, Barbie and Paddington, a calling card that points to a large-scale blockbuster.",
+        "For Bayona it is his first project since 'Society of the Snow', the Netflix film that earned him two Academy Award nominations —best international feature and makeup and hairstyling— and which is now extended by the three-episode documentary 'Beyond the Snow', released on Netflix on December 18. The Catalan director's filmography also includes 'The Orphanage', 'The Impossible', 'A Monster Calls' and 'Jurassic World: Fallen Kingdom', which grossed $1.3 billion worldwide.",
+        "The live-action adaptation already had two Japanese attempts in 2015, directed by Shinji Higuchi, and has always divided manga and anime fans. Bayona's challenge is enormous: condensing a brutal, deeply political story into a feature without losing the scale or the horror of the Titans. In this zine we draw it with a wall, a giant silhouette and a green cape: because the manga has already crossed the ocean and now we will see how much weight it carries in Hollywood.",
+      ],
+      quote: '"Bayona will direct and produce \'Attack on Titan\' for Warner Bros., with a script by Justin Kuritzkes."',
+    },
+  },
+  {
     slug: 'el-gordo-villamanin-movistar-plus',
     category: 'series',
     motif: 'gordo',
@@ -220,8 +302,16 @@ export const CULTURA_ARTICLES: CulturaArticle[] = [
     category: 'cine',
     motif: 'dunes',
     kanji: '砂',
-    date: '2026-12-17',
+    date: '2026-12-18',
     sources: [
+      {
+        title: 'Abandomoviez — “Vengadores: Doomsday” bate el récord de estreno en España con más de 3,4 millones en un día',
+        url: 'https://www.abandomoviez.net/noticia.php?film=47991',
+      },
+      {
+        title: "Deadline — 'Avengers: Doomsday' Conquers All-Time Preview Record With $72M+ U.S.; 'Dune 3' Rises To $19M+",
+        url: 'https://deadline.com/2026/12/box-office-avengers-doomsday-dune-3-1237254065/',
+      },
       {
         title: 'Disney España — Vengadores: Doomsday se estrena este jueves 17 de diciembre solo en cines',
         url: 'https://prensa.disney.es/noticias/vengadores:doomsdayseestrenaestejueves17dediciembresoloencines',
@@ -257,22 +347,22 @@ export const CULTURA_ARTICLES: CulturaArticle[] = [
     ],
     es: {
       title: "'Dunesday': Vengadores: Doomsday abre el 17 entre reacciones divididas y Dune: Parte Tres llega el 18",
-      deck: "Las dos superproducciones llegan a la cartelera española en días consecutivos —Doomsday el jueves 17, Dune el viernes 18— tras una premiere en Los Ángeles de opiniones enfrentadas y con 600.000 entradas vendidas en España a 48 horas del estreno, 2.200 salas en 362 cines y Doomsday ya en cines de China desde ayer; precios dinámicos en EE. UU.",
+      deck: "Las dos superproducciones llegan a la cartelera española en días consecutivos —Doomsday el jueves 17, Dune el viernes 18— tras una premiere en Los Ángeles de opiniones enfrentadas y con 600.000 entradas vendidas en España antes del estreno, 2.200 salas en 362 cines, un récord de 3,4 millones de euros el primer día y Doomsday ya en cines de China desde el miércoles; precios dinámicos en EE. UU.",
       body: [
         "'Dunesday' ya tiene fechas en España. Vengadores: Doomsday, la nueva película de Anthony y Joe Russo, llega a las salas españolas el jueves 17 de diciembre, un día antes que en Estados Unidos, y Dune: Parte Tres, el cierre de la trilogía de Denis Villeneuve, hace lo propio el viernes 18. El choque de calendario, bautizado por las redes a partir de una broma entre Robert Downey Jr. y Timothée Chalamet, recuerda al 'Barbenheimer' de 2023: dos películas gigantes compitiendo por las mismas pantallas y el mismo fin de semana navideño. La premiere de Doomsday en Los Ángeles, el martes 15, dejó reacciones divididas: Variety habló de «el blockbuster con el que todo fan de los superhéroes haya soñado» y Wired se declaró «decepcionado» por una trama demasiado compleja; el único consenso es que exige conocer buena parte del universo Marvel y que el primer acto es lo mejor. Ayer miércoles 16 la película llegó a China dos días antes que a Estados Unidos.",
         "Los números de la preventa alimentan la expectativa. Disney informó el 15 de diciembre de que Vengadores: Doomsday supera ya las 600.000 entradas vendidas en España a menos de 48 horas del estreno, frente a las 375.000 de cinco días antes: arrancó con 90.000 en las primeras 48 horas —récord para un lanzamiento del estudio en el país—. Este jueves la película se estrena en 2.200 salas de 362 cines españoles, con 334 salas Infinity Vision, 130 en 3D, 14 en 4DX, 11 en CINITY y 8 en ScreenX. La premiere mundial en el Intuit Dome de Los Ángeles iluminó el recinto de verde y Disney+ la emitió en directo; en Madrid, cerca de 500 fans se reunieron en el Invernadero de Las Ventas para un adelanto exclusivo. Bloomberg Línea cifra en más de 100 millones de dólares las preventas conjuntas de Doomsday y Dune 3 y habla de récord en AMC. En China, EFE recoge que la película superó los 300 millones de yuanes (unos 45 millones de dólares) en venta anticipada; Maoyan registraba a primera hora del miércoles unos 175 millones de yuanes (26 millones de dólares) en entradas para el día, el 99% de la recaudación y tres cuartas partes de las sesiones. El estreno rompe una racha de 68 días sin alcanzar los 100 millones de yuanes diarios, aunque Dengta prevé unos 2.400 millones de yuanes (358 millones de dólares) frente a los 633 millones que Endgame hizo en el país. La cinta reúne a Downey Jr. como Doctor Doom, Chris Evans, Chris Hemsworth, Pedro Pascal, Vanessa Kirby, Anthony Mackie, Florence Pugh, Tom Hiddleston, Ian McKellen y Patrick Stewart, y funciona como antesala de Vengadores: Secret Wars, prevista para diciembre de 2027.",
-        "En el otro lado del ring, Villeneuve cierra la historia de Paul Atreides diecinueve años después de los hechos de la primera entrega, con Chalamet como emperador y un reparto que suma a Zendaya, Florence Pugh, Robert Pattinson y Javier Bardem. Las estimaciones recogidas por El Informador apuntan a un debut global conjunto de 1.070 millones de dólares para el fin de semana, con especial tensión en mercados como Estados Unidos, Reino Unido, Francia, Alemania, Italia, China y Corea del Sur. El País cifra en más de 200 millones las preventas de la película de Marvel, y el presidente de AMC, Adam Aron, recuerda que las ventas anticipadas suelen ser solo una fracción de la taquilla final.",
+        "El viernes arranca la otra mitad del pulso. Dune: Parte Tres llega hoy a los cines españoles después de acumular más de 19 millones de dólares en pases anticipados en Norteamérica desde el lunes, según Deadline, mientras Vengadores: Doomsday ya ha hecho historia en España: Rentrak Spain cifra en más de 3,4 millones de euros su recaudación del jueves, el mejor primer día de estreno del mercado español, y Deadline sitúa sus pases previos en Estados Unidos por encima de 72 millones de dólares —también récord, frente a los 72 millones de Spider-Man: Brand New Day y los 60 de Endgame—. En el otro lado del ring, Villeneuve cierra la historia de Paul Atreides diecinueve años después de los hechos de la primera entrega, con Chalamet como emperador y un reparto que suma a Zendaya, Florence Pugh, Robert Pattinson y Javier Bardem. Las estimaciones recogidas por El Informador apuntan a un debut global conjunto de 1.070 millones de dólares para el fin de semana, con especial tensión en mercados como Estados Unidos, Reino Unido, Francia, Alemania, Italia, China y Corea del Sur. El País cifra en más de 200 millones las preventas de la película de Marvel, y el presidente de AMC, Adam Aron, recuerda que las ventas anticipadas suelen ser solo una fracción de la taquilla final.",
         "También hay una historia de precios. Un informe de Bloomberg recogido por Espinof señala que las cadenas estadounidenses están probando tarifas dinámicas: de media, las entradas de ambas películas cuestan un dólar más que el resto, con un promedio de 14,70 dólares para Doomsday y 13,54 para Dune; en salas premium, Dune alcanza los 20,46 dólares por su exclusividad en IMAX y Marvel se queda en 19,24 con su formato Infinity Vision. En España, Cinesa ya probó un sistema de precios por butaca que recibió un rechazo rotundo. En este zine lo dibujamos con arena, un sol gigante, una chapa de héroe y dos fechas: porque el último pulso de la taquilla de 2026 se juega entre el 17 y el 18 de diciembre.",
       ],
       quote: '«Vengadores abre el 17, Dune cierra el 18: el Dunesday ya no es una broma de redes, y la crítica todavía no se ha puesto de acuerdo.»',
     },
     en: {
       title: "'Dunesday': Avengers: Doomsday opens on the 17th amid mixed reactions and Dune: Part Three lands on the 18th",
-      deck: "The two blockbusters reach Spanish cinemas on consecutive days —Doomsday on Thursday the 17th, Dune on Friday the 18th— after a Los Angeles premiere of divided opinions and with 600,000 tickets sold in Spain 48 hours before release, 2,200 screens across 362 cinemas and Doomsday already in Chinese cinemas since yesterday; dynamic pricing in the US.",
+      deck: "The two blockbusters reach Spanish cinemas on consecutive days —Doomsday on Thursday the 17th, Dune on Friday the 18th— after a Los Angeles premiere of divided opinions and with 600,000 tickets sold in Spain before release, 2,200 screens across 362 cinemas, a record €3.4 million opening day and Doomsday already in Chinese cinemas since Wednesday; dynamic pricing in the US.",
       body: [
         "'Dunesday' now has dates in Spain. Avengers: Doomsday, the new film from Anthony and Joe Russo, reaches Spanish theatres on Thursday, December 17, one day before the US, and Dune: Part Three, the finale of Denis Villeneuve's trilogy, follows on Friday the 18th. The calendar collision, named online after a joke between Robert Downey Jr. and Timothée Chalamet, echoes 2023's 'Barbenheimer': two giant films fighting for the same screens on the same Christmas weekend. The Los Angeles premiere on Tuesday the 15th brought divided reactions: Variety called it 'the blockbuster every superhero fan has dreamed of' while Wired admitted it was 'disappointed' by an overcomplicated plot; the only consensus is that it demands knowledge of much of the Marvel universe and that the first act is the best. Yesterday, Wednesday the 16th, the film opened in China, two days before the US.",
         "Presale numbers are fuelling the hype. On December 15 Disney reported that Avengers: Doomsday has already sold more than 600,000 tickets in Spain less than 48 hours before release, up from 375,000 five days earlier: it opened with 90,000 in the first 48 hours —a record for the studio in the country. This Thursday the film opens on 2,200 screens across 362 Spanish cinemas, including 334 Infinity Vision rooms, 130 in 3D, 14 in 4DX, 11 in CINITY and 8 in ScreenX. The world premiere at Los Angeles' Intuit Dome lit the venue green and Disney+ streamed it live; in Madrid, nearly 500 fans gathered at Las Ventas for an exclusive preview. Bloomberg Línea puts combined presales for Doomsday and Dune 3 above $100 million and reports a record at AMC. In China, EFE reports the film topped 300 million yuan (about $45 million) in advance sales; Maoyan logged some 175 million yuan ($26 million) in tickets for Wednesday early in the day, 99% of box-office takings and three quarters of scheduled screenings. The launch ends a 68-day streak without a 100-million-yuan day, though Dengta forecasts around 2.4 billion yuan ($358 million) against the $633 million Endgame made in the country. The film brings together Downey Jr. as Doctor Doom, Chris Evans, Chris Hemsworth, Pedro Pascal, Vanessa Kirby, Anthony Mackie, Florence Pugh, Tom Hiddleston, Ian McKellen and Patrick Stewart, and serves as the run-up to Avengers: Secret Wars, due in December 2027.",
-        "On the other side of the ring, Villeneuve closes Paul Atreides's story nineteen years after the events of the first film, with Chalamet as emperor and a cast that adds Zendaya, Florence Pugh, Robert Pattinson and Javier Bardem. Estimates reported by El Informador point to a combined global opening of $1.07 billion for the weekend, with particular tension in markets such as the US, UK, France, Germany, Italy, China and South Korea. El País puts Marvel's presales above $200 million, and AMC chief Adam Aron reminds that advance sales are usually only a fraction of the final box office.",
+        "Friday brings the other half of the showdown. Dune: Part Three opens in Spanish cinemas today after piling up more than $19 million in North American previews since Monday, according to Deadline, while Avengers: Doomsday has already made history in Spain: Rentrak Spain puts its Thursday gross at more than €3.4 million, the best opening day in the Spanish market, and Deadline places its US previews above $72 million —also a record, against $72 million for Spider-Man: Brand New Day and $60 million for Endgame—. On the other side of the ring, Villeneuve closes Paul Atreides's story nineteen years after the events of the first film, with Chalamet as emperor and a cast that adds Zendaya, Florence Pugh, Robert Pattinson and Javier Bardem. Estimates reported by El Informador point to a combined global opening of $1.07 billion for the weekend, with particular tension in markets such as the US, UK, France, Germany, Italy, China and South Korea. El País puts Marvel's presales above $200 million, and AMC chief Adam Aron reminds that advance sales are usually only a fraction of the final box office.",
         "There is also a pricing story. A Bloomberg report covered by Espinof notes that US chains are testing dynamic rates: on average, tickets for both films cost one dollar more than the rest, averaging $14.70 for Doomsday and $13.54 for Dune; in premium rooms, Dune reaches $20.46 thanks to its IMAX exclusivity while Marvel sits at $19.24 with its Infinity Vision format. In Spain, Cinesa already tried seat-based pricing and drew a flat rejection. In this zine we draw it with sand, a giant sun, a hero badge and two dates: because 2026's last box-office fight happens between December 17 and 18.",
       ],
       quote: '"Avengers opens on the 17th, Dune closes on the 18th: Dunesday is no longer an internet joke, and critics still cannot agree."',
@@ -1510,20 +1600,6 @@ export const CULTURA_AGENDA: AgendaEvent[] = [
     url: 'https://www.warnerbros.es/peliculas/dune-parte-tres',
   },
   {
-    name: 'Tierra desacostumbrada · Netflix',
-    kanji: '土',
-    place: 'Netflix · España',
-    window: { es: '17 DIC 2026 · confirmado', en: 'DEC 17, 2026 · confirmed' },
-    url: 'https://cinerama.es/series/tierra-desacostumbrada/',
-  },
-  {
-    name: 'El Gordo de Villamanín · Movistar Plus+',
-    kanji: '宝',
-    place: 'Movistar Plus+ · España',
-    window: { es: '17 DIC 2026 · confirmado', en: 'DEC 17, 2026 · confirmed' },
-    url: 'https://cinerama.es/series/el-gordo-de-villamanin/',
-  },
-  {
     name: 'Harry Potter · Serie HBO Max',
     kanji: '杖',
     place: 'HBO Max · España',
@@ -1664,6 +1740,13 @@ export const CULTURA_AGENDA: AgendaEvent[] = [
     url: 'https://www.rockandrollarmy.com/magazine/2026/12/09/canela-party-2027-anuncia-segunda-tanda-de-confirmaciones/',
   },
   {
+    name: 'Vive Latino España 2027',
+    kanji: '祭',
+    place: 'Zaragoza · Espacio Expo',
+    window: { es: '3–4 SEP 2027 · confirmado', en: 'SEP 3–4, 2027 · confirmed' },
+    url: 'https://vivelatino.es/',
+  },
+  {
     name: 'Al cielo con · Carolina Durante (Fuenlabrada)',
     kanji: '天',
     place: 'Madrid · Fuenlabrada',
@@ -1675,7 +1758,7 @@ export const CULTURA_AGENDA: AgendaEvent[] = [
 export const CULTURA_UI = {
   es: {
     nav: 'Cultura',
-    issue: 'Nº 08 · Diciembre 2026',
+    issue: 'Nº 09 · Diciembre 2026',
     price: 'Gratis · open source',
     heroKicker: 'HubPunk presenta',
     heroTitle: 'CULTURA',
@@ -1687,9 +1770,9 @@ export const CULTURA_UI = {
     heroVertical: 'シネマ・ドラマ・テレビ',
     ticker: [
       '2026 · 1.134 estrenos, récord absoluto',
-      'Doomsday · estreno hoy y 600.000 entradas en España',
-      'Tierra desacostumbrada · Netflix 17 dic',
-      'El Gordo de Villamanín · Movistar Plus+ 17 dic',
+      'Doomsday · récord de estreno: 3,4 M€ en un día',
+      'Bayona dirigirá Ataque a los Titanes para Warner',
+      'Vive Latino 2027 · Bunbury, Vetusta Morla y Caifanes',
       'Valley High · Netflix, 10 capítulos de 15 min',
       'Goya 2027 · La bola negra suma 20 nominaciones',
       'Harry Potter · HBO Max 25 dic, sin Rowling en Londres',
@@ -1755,7 +1838,7 @@ export const CULTURA_UI = {
   },
   en: {
     nav: 'Culture',
-    issue: 'No. 08 · December 2026',
+    issue: 'No. 09 · December 2026',
     price: 'Free · open source',
     heroKicker: 'HubPunk presents',
     heroTitle: 'CULTURE',
@@ -1767,9 +1850,9 @@ export const CULTURA_UI = {
     heroVertical: 'シネマ・ドラマ・テレビ',
     ticker: [
       '2026 · 1,134 releases, all-time record',
-      'Doomsday · opens today, 600,000 tickets sold',
-      'Unaccustomed Earth · Netflix Dec 17',
-      'El Gordo de Villamanín · Movistar Plus+ Dec 17',
+      'Doomsday · record opening: €3.4m in one day',
+      'Bayona to direct Attack on Titan for Warner',
+      'Vive Latino 2027 · Bunbury, Vetusta Morla & Caifanes',
       'Valley High · Netflix, ten 15-min episodes',
       'Goya 2027 · La bola negra takes 20 nominations',
       'Harry Potter · HBO Max Dec 25, Rowling absent',
