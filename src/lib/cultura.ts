@@ -36,6 +36,84 @@ export const CULTURA_CATEGORY_META: Record<
 
 export const CULTURA_ARTICLES: CulturaArticle[] = [
   {
+    slug: 'el-perro-andaluz-gh-vip-9-audiencias-diciembre',
+    category: 'tv',
+    motif: 'perro',
+    kanji: '犬',
+    date: '2026-12-19',
+    sources: [
+      {
+        title: "El Confidencial — Audiencias TV | 'El perro andaluz' arrasa en TVE, mientras 'Horizonte', con Ayuso y Buxadé, se impone a 'GH VIP', que cae a otro mínimo en Telecinco",
+        url: 'https://www.elconfidencial.com/television/programas-tv/2026-12-18/audiencias-17-diciembre-2026-perro-andaluz-horizonte-gh-vip9_4487243/',
+      },
+      {
+        title: "El Plural — 'El Perro Andaluz' (15,2%) cierra 2026 en lo más alto mientras 'Horizonte' supera a un 'GH VIP 9' (11,4%) en mínimos",
+        url: 'https://www.elplural.com/extratele/perro-andaluz-152-cierra-2026-mas-alto-mientras-horizonte-supera-gh-vip-9-114-minimos_807621102',
+      },
+    ],
+    es: {
+      title: "'El perro andaluz' cierra 2026 en lo más alto y 'GH VIP 9' toca fondo con un 11,4%",
+      deck: "La 1 gana la noche del jueves con Manu Sánchez (15,2% y 924.000 espectadores) frente a 'Horizonte' (11,4% en su tramo principal) y una gala de 'GH VIP 9' que firma su peor dato histórico (667.000); Antena 3 lidera el día (12,8%) y 'Entre tierras' se despide con un 12,3%.",
+      body: [
+        "El perro andaluz cerró el jueves 17 de diciembre su última emisión de 2026 por todo lo alto. El programa de Manu Sánchez, producido por 16 Escalones para La 1, reunió a 924.000 espectadores y un 15,2% de cuota de pantalla, su cuarto mejor registro de la temporada y el tercero entre las emisiones de los jueves, según los datos de audiencia. Mejora 1,2 puntos respecto a su entrega anterior (14% y 957.000 seguidores), aunque pierde 33.000 televidentes, y vuelve a liderar con claridad su franja frente a la competencia. El formato, que combina humor, actualidad y mirada andaluza, se despide hasta 2027 como uno de los espacios revelación del año.",
+        "Telecinco vivió la otra cara de la noche. La quinta gala de GH VIP 9 cayó a un 11,4% y 667.000 espectadores, su peor cuota y su gala menos vista hasta la fecha, después de perder 1,1 puntos frente a la anterior (12,5% y 705.000). El reality de Jorge Javier Vázquez encadena cuatro semanas de descenso desde el 15,7% y 942.000 del estreno, y ni la entrada de Blanca Romero, Carlos Lozano, Chiqui e Ivana Icardi logró frenar la caída. Su bloque exprés, de unos 90 minutos, marcó un 6,8% y 807.000 espectadores. La cadena cerró la jornada con un 9%, por debajo del doble dígito.",
+        "En Cuatro, Horizonte (Iker Jiménez y Carmen Porter) se impuso a GH VIP y a los dos primeros capítulos de Entre tierras con su tramo principal (23:11-01:00), que firmó un 11,4% y 841.000 espectadores, impulsado por las entrevistas a Isabel Díaz Ayuso y Jorge Buxadé. Su edición exprés anotó un 4,7% (550.000), el access un 10,1% (1.213.000) y la entrevista a Ayuso un 10,4% (1.258.000). Por su parte, El hormiguero, con Luis Fonsi, fue líder del access con un 12,6% y 1,5 millones, aunque su registro más bajo de la semana; La revuelta, con Estopa, reunió a 1.369.000 (11,9%). Antena 3 ganó el día con un 12,8% y La 1 fue segunda con un 12,3%.",
+        "Antena 3 despidió además Entre tierras con un maratón de sus tres últimos capítulos. El primero cayó a su peor cuota histórica (6,8% y 540.000), el penúltimo subió al 8,6% (375.000) y el final anotó un 12,3% (274.000), la mejor cuota de la temporada pero el capítulo menos visto de su historia; la temporada completa ya está en Netflix desde el viernes 18. En el acumulado de diciembre, tras 17 jornadas, Antena 3 lidera con un 12,4%, seguida de La 1 (11,4%), la FORTA (8,8%), Telecinco (8,1%) y Cuatro (7,1%). En este zine lo dibujamos con un mando a distancia, una pantalla y una silueta de perro: porque el último jueves de 2026 también se decidió en el sofá.",
+      ],
+      quote: "«'El perro andaluz' cierra 2026 en lo más alto mientras 'GH VIP 9' cae a su mínimo histórico.»",
+    },
+    en: {
+      title: "'El perro andaluz' closes 2026 on top as 'GH VIP 9' hits a record low of 11.4%",
+      deck: "La 1 wins Thursday night with Manu Sánchez (15.2% and 924,000 viewers) against 'Horizonte' (11.4% in its main block) and a 'GH VIP 9' gala that signs its worst-ever figure (667,000); Antena 3 leads the day (12.8%) and 'Entre tierras' bows out with 12.3%.",
+      body: [
+        "'El perro andaluz' closed its last 2026 broadcast on Thursday, December 17 on a high. Manu Sánchez's show, produced by 16 Escalones for La 1, drew 924,000 viewers and a 15.2% share, its fourth-best result of the season and third among Thursday editions, according to audience data. It gains 1.2 points on its previous outing (14% and 957,000 viewers), though it loses 33,000 viewers, and again clearly leads its slot against the competition. The format, mixing humour, current affairs and an Andalusian lens, says goodbye until 2027 as one of the year's breakout shows.",
+        "Telecinco saw the other side of the night. The fifth gala of GH VIP 9 fell to 11.4% and 667,000 viewers, its worst share and least-watched gala to date, after losing 1.1 points on the previous one (12.5% and 705,000). Jorge Javier Vázquez's reality show has now spent four weeks falling from the 15.7% and 942,000 of its premiere, and even the arrival of Blanca Romero, Carlos Lozano, Chiqui and Ivana Icardi failed to stop the slide. Its express block, about 90 minutes long, scored 6.8% and 807,000 viewers. The network ended the day on 9%, below double digits.",
+        "On Cuatro, Horizonte (Iker Jiménez and Carmen Porter) beat GH VIP and the first two episodes of Entre tierras with its main block (23:11–01:00), scoring 11.4% and 841,000 viewers, lifted by interviews with Isabel Díaz Ayuso and Jorge Buxadé. Its express edition took 4.7% (550,000), the access 10.1% (1,213,000) and the Ayuso interview 10.4% (1,258,000). Meanwhile El hormiguero, with Luis Fonsi, led the access with 12.6% and 1.5 million viewers — its lowest figure of the week — while La revuelta, with Estopa, drew 1,369,000 (11.9%). Antena 3 won the day with 12.8% and La 1 was second with 12.3%.",
+        "Antena 3 also said goodbye to Entre tierras with a marathon of its final three episodes. The first fell to its worst-ever share (6.8% and 540,000), the penultimate rose to 8.6% (375,000) and the finale scored 12.3% (274,000), the season's best share but the least-watched episode in its history; the full season is already on Netflix since Friday the 18th. In the December cumulative after 17 days, Antena 3 leads with 12.4%, followed by La 1 (11.4%), FORTA (8.8%), Telecinco (8.1%) and Cuatro (7.1%). In this zine we draw it with a remote control, a screen and a dog silhouette: because the last Thursday of 2026 was also decided on the sofa.",
+      ],
+      quote: '"\'El perro andaluz\' closes 2026 on top as \'GH VIP 9\' hits a record low."',
+    },
+  },
+  {
+    slug: 'la-carboneria-del-galvan-2027-madrid',
+    category: 'festivales',
+    motif: 'galvan',
+    kanji: '炉',
+    date: '2026-12-19',
+    sources: [
+      {
+        title: 'ModoFestival — La Carbonería del Galván 2027 trae a Alice Cooper, Tom Morello, Lynyrd Skynyrd y Die Antwoord a Madrid: cuatro noches en julio',
+        url: 'https://modofestival.es/la-carboneria-del-galvan-2027-alice-cooper-tom-morello-lynyrd-skynyrd-die-antwoord-entradas/',
+      },
+      {
+        title: 'El Enano Rabioso — La Carbonería del Galván comienza a dar nombres para 2027',
+        url: 'https://www.elenanorabioso.com/2026/12/la-carboneria-del-galvan-comienza-a-dar-nombres-para-2027/',
+      },
+    ],
+    es: {
+      title: 'La Carbonería del Galván 2027 trae a Alice Cooper, Tom Morello y Lynyrd Skynyrd a Madrid',
+      deck: 'El ciclo madrileño anuncia su segunda edición del 26 de junio al 10 de julio en el Parque Enrique Tierno Galván con cuatro noches confirmadas —Die Antwoord el 1 de julio, Alice Cooper el 2, Tom Morello el 5 y Lynyrd Skynyrd el 10— y entradas ya a la venta por noches, desde 40 hasta 90 euros.',
+      body: [
+        'La Carbonería del Galván ya tiene los primeros nombres de su segunda edición. El ciclo de conciertos al aire libre del Parque Enrique Tierno Galván (Arganzuela, Madrid) regresará en 2027 con Alice Cooper, Tom Morello, Lynyrd Skynyrd y Die Antwoord como cabezas de cartel, según anunció la organización el viernes 18 de diciembre. La programación se extiende del 26 de junio al 10 de julio, aunque por ahora la agenda oficial solo detalla cuatro noches entre el 1 y el 10 de julio; habrá más nombres en los próximos meses, según las notas recogidas por los medios especializados. La edición de 2026 había combinado el folclore de Rodrigo Cuevas con las rumbas de Gipsy Kings y Kiko Veneno; el primer avance de 2027 mira claramente al rock.',
+        'El calendario confirmado reparte un cabeza de cartel por noche: Die Antwoord el jueves 1 de julio a las 21:30, con su sexto disco Zama Zama (2026); Alice Cooper el viernes 2 con Jayler como telonero y hora de inicio a las 20:00; Tom Morello, guitarrista fundador de Rage Against the Machine y Audioslave, el lunes 5 a las 21:30; y Lynyrd Skynyrd, con Johnny Van Zant y Rickey Medlocke, el sábado 10 a las 21:30. Las puertas abren a las 19:00 en las cuatro fechas. No es un festival de varios escenarios ni hay actuaciones solapadas: es un ciclo de conciertos junto al Planetario, en la calle Meneses 4, con metro en Méndez Álvaro, Arganzuela-Planetario y Delicias.',
+        'La venta abrió el viernes 18 de diciembre a las 10:00 en la web oficial, con entradas noche a noche y sin abono conjunto. Die Antwoord cuesta 40 euros en general y 60 en Front Stage; Alice Cooper, 65 y 90; Tom Morello, 45 euros solo en general; y Lynyrd Skynyrd, 65 y 90. Ir a las cuatro sale como mínimo 215 euros en general, y las entradas para personas con movilidad reducida cuestan lo mismo que la general. La organización ha avanzado también que habrá oferta gastronómica, zonas de descanso y sesiones de electrónica en las noches del ciclo.',
+        'Madrid no tendrá la exclusiva. Lynyrd Skynyrd toca la víspera, el 9 de julio, en el Poble Espanyol de Barcelona dentro de BARTS, que también recibe a Die Antwoord el 3 de julio; Alice Cooper suma fechas el 6 de julio en la plaza de toros de Murcia y el 8 en Starlite Marbella. El primer fin de semana de julio también coincide con Rock Imperium en Cartagena (del 1 al 4) y BBK Legends en Bilbao (2 y 3), así que conviene comparar antes de comprar. En este zine lo dibujamos con una carbonera encendida, un escenario de parque y cuatro tickets: porque la segunda edición de La Carbonería pasa del ecléctico al rock de colmillos.',
+      ],
+      quote: '«Cuatro noches, cuatro cabezas de cartel y ninguna entrada que sirva para las cuatro: La Carbonería se compra noche a noche.»',
+    },
+    en: {
+      title: 'La Carbonería del Galván 2027 brings Alice Cooper, Tom Morello and Lynyrd Skynyrd to Madrid',
+      deck: 'The Madrid concert cycle announces its second edition from June 26 to July 10 at Parque Enrique Tierno Galván with four confirmed nights —Die Antwoord on July 1, Alice Cooper on the 2nd, Tom Morello on the 5th and Lynyrd Skynyrd on the 10th— with per-night tickets on sale now, from €40 to €90.',
+      body: [
+        "La Carbonería del Galván has its first names for its second edition. The open-air concert cycle at Madrid's Parque Enrique Tierno Galván (Arganzuela) will return in 2027 with Alice Cooper, Tom Morello, Lynyrd Skynyrd and Die Antwoord topping the bill, the organisers announced on Friday, December 18. The programme runs from June 26 to July 10, though the official agenda currently details only four nights between July 1 and 10; more names will follow over the coming months, according to trade press. The 2026 edition had mixed Rodrigo Cuevas's folk with Gipsy Kings and Kiko Veneno's rumba; the first 2027 reveal looks squarely at rock.",
+        "The confirmed calendar gives one headliner per night: Die Antwoord on Thursday, July 1 at 21:30, touring sixth album Zama Zama (2026); Alice Cooper on Friday the 2nd with Jayler supporting and a 20:00 start; Tom Morello, founding guitarist of Rage Against the Machine and Audioslave, on Monday the 5th at 21:30; and Lynyrd Skynyrd, led by Johnny Van Zant and Rickey Medlocke, on Saturday the 10th at 21:30. Doors open at 19:00 on all four dates. It is not a multi-stage festival and no sets overlap: it is a concert cycle next to the Planetario, at Calle Meneses 4, with metro at Méndez Álvaro, Arganzuela-Planetario and Delicias.",
+        "Sales opened on Friday, December 18 at 10:00 on the official website, with tickets sold night by night and no joint pass. Die Antwoord costs €40 general or €60 Front Stage; Alice Cooper €65/€90; Tom Morello €45 general only; and Lynyrd Skynyrd €65/€90. All four nights come to at least €215 general, and reduced-mobility tickets cost the same as general admission. The organisers have also promised food, rest areas and electronic music sessions across the cycle's nights.",
+        "Madrid will not have the exclusivity. Lynyrd Skynyrd play the night before, July 9, at Barcelona's Poble Espanyol within BARTS, which also hosts Die Antwoord on July 3; Alice Cooper adds dates on July 6 at Murcia's bullring and July 8 at Starlite Marbella. The first weekend of July also clashes with Rock Imperium in Cartagena (July 1–4) and BBK Legends in Bilbao (July 2–3), so it pays to compare before buying. In this zine we draw it with a lit charcoal stove, a park stage and four tickets: because La Carbonería's second edition moves from eclectic to fanged rock.",
+      ],
+      quote: '"Four nights, four headliners and no ticket that covers all four: La Carbonería is bought night by night."',
+    },
+  },
+  {
     slug: 'vive-latino-espana-2027-cartel-bunbury-zaragoza',
     category: 'festivales',
     motif: 'latino',
@@ -302,7 +380,7 @@ export const CULTURA_ARTICLES: CulturaArticle[] = [
     category: 'cine',
     motif: 'dunes',
     kanji: '砂',
-    date: '2026-12-18',
+    date: '2026-12-19',
     sources: [
       {
         title: 'Abandomoviez — “Vengadores: Doomsday” bate el récord de estreno en España con más de 3,4 millones en un día',
@@ -344,28 +422,48 @@ export const CULTURA_ARTICLES: CulturaArticle[] = [
         title: "Bloomberg Línea — 'Avengers: Doomsday' y 'Dune 3' superan US$100 millones en preventas y rompen récord en AMC",
         url: 'https://www.bloomberglinea.com/estilo-de-vida/avengers-doomsday-y-dune-3-superan-us100-millones-en-preventas-y-rompen-record-en-amc/',
       },
+      {
+        title: "El Universo — 'Avengers: Doomsday' supera los 100 millones de dólares, pero recibe malas críticas",
+        url: 'https://www.eluniverso.com/entretenimiento/cine-y-television/avengers-doomsday-supera-los-100-millones-de-dolares-pero-recibe-malas-criticas-nota/',
+      },
+      {
+        title: "Swissinfo / EFE — 'Vengadores: Doomsday', récord de taquilla en EE.UU y Canadá con 75 millones de dólares",
+        url: 'https://www.swissinfo.ch/spa/%27vengadores%3A-doomsday%27%2C-r%C3%A9cord-de-taquilla-en-ee.uu-y-canad%C3%A1-con-75-millones-de-d%C3%B3lares/92569827',
+      },
+      {
+        title: "ActualTV — 'Vengadores: Doomsday' logra un 85% de aprobación del público frente al 42% de la crítica",
+        url: 'https://actualtv.es/vengadores-doomsday-rotten-tomatoes-critica-publico/',
+      },
+      {
+        title: "Infobae / EFE — Productoras y distribuidoras rechazan que 'Vengadores' y 'Dune 3' acaparen la cartelera",
+        url: 'https://www.infobae.com/espana/agencias/2026/12/18/productoras-y-distribuidoras-rechazan-que-vengadores-y-dune-3-acaparen-la-cartelera/',
+      },
+      {
+        title: "Merca2 — Los cines de España se abrazan al doble estreno de 'Avengers' y 'Dune 3' para batir su récord de taquilla",
+        url: 'https://www.merca2.es/2026/12/18/avengers-dune-cine-taquilla-2580537/',
+      },
     ],
     es: {
-      title: "'Dunesday': Vengadores: Doomsday abre el 17 entre reacciones divididas y Dune: Parte Tres llega el 18",
-      deck: "Las dos superproducciones llegan a la cartelera española en días consecutivos —Doomsday el jueves 17, Dune el viernes 18— tras una premiere en Los Ángeles de opiniones enfrentadas y con 600.000 entradas vendidas en España antes del estreno, 2.200 salas en 362 cines, un récord de 3,4 millones de euros el primer día y Doomsday ya en cines de China desde el miércoles; precios dinámicos en EE. UU.",
+      title: "'Dunesday': Vengadores: Doomsday rompe récords con 101,3 M$ en su primer día y Dune: Parte Tres ya está en salas",
+      deck: "Doomsday superó los 101,3 millones de dólares en su primer día internacional —39,1 en China— y batió el récord de preestrenos en EE. UU. y Canadá con 75 millones; en España abrió con 3,4 millones de euros en 362 cines, Dune: Parte Tres llegó el viernes a 351 y las asociaciones de productores denuncian el «bloqueo de pantallas».",
       body: [
-        "'Dunesday' ya tiene fechas en España. Vengadores: Doomsday, la nueva película de Anthony y Joe Russo, llega a las salas españolas el jueves 17 de diciembre, un día antes que en Estados Unidos, y Dune: Parte Tres, el cierre de la trilogía de Denis Villeneuve, hace lo propio el viernes 18. El choque de calendario, bautizado por las redes a partir de una broma entre Robert Downey Jr. y Timothée Chalamet, recuerda al 'Barbenheimer' de 2023: dos películas gigantes compitiendo por las mismas pantallas y el mismo fin de semana navideño. La premiere de Doomsday en Los Ángeles, el martes 15, dejó reacciones divididas: Variety habló de «el blockbuster con el que todo fan de los superhéroes haya soñado» y Wired se declaró «decepcionado» por una trama demasiado compleja; el único consenso es que exige conocer buena parte del universo Marvel y que el primer acto es lo mejor. Ayer miércoles 16 la película llegó a China dos días antes que a Estados Unidos.",
-        "Los números de la preventa alimentan la expectativa. Disney informó el 15 de diciembre de que Vengadores: Doomsday supera ya las 600.000 entradas vendidas en España a menos de 48 horas del estreno, frente a las 375.000 de cinco días antes: arrancó con 90.000 en las primeras 48 horas —récord para un lanzamiento del estudio en el país—. Este jueves la película se estrena en 2.200 salas de 362 cines españoles, con 334 salas Infinity Vision, 130 en 3D, 14 en 4DX, 11 en CINITY y 8 en ScreenX. La premiere mundial en el Intuit Dome de Los Ángeles iluminó el recinto de verde y Disney+ la emitió en directo; en Madrid, cerca de 500 fans se reunieron en el Invernadero de Las Ventas para un adelanto exclusivo. Bloomberg Línea cifra en más de 100 millones de dólares las preventas conjuntas de Doomsday y Dune 3 y habla de récord en AMC. En China, EFE recoge que la película superó los 300 millones de yuanes (unos 45 millones de dólares) en venta anticipada; Maoyan registraba a primera hora del miércoles unos 175 millones de yuanes (26 millones de dólares) en entradas para el día, el 99% de la recaudación y tres cuartas partes de las sesiones. El estreno rompe una racha de 68 días sin alcanzar los 100 millones de yuanes diarios, aunque Dengta prevé unos 2.400 millones de yuanes (358 millones de dólares) frente a los 633 millones que Endgame hizo en el país. La cinta reúne a Downey Jr. como Doctor Doom, Chris Evans, Chris Hemsworth, Pedro Pascal, Vanessa Kirby, Anthony Mackie, Florence Pugh, Tom Hiddleston, Ian McKellen y Patrick Stewart, y funciona como antesala de Vengadores: Secret Wars, prevista para diciembre de 2027.",
-        "El viernes arranca la otra mitad del pulso. Dune: Parte Tres llega hoy a los cines españoles después de acumular más de 19 millones de dólares en pases anticipados en Norteamérica desde el lunes, según Deadline, mientras Vengadores: Doomsday ya ha hecho historia en España: Rentrak Spain cifra en más de 3,4 millones de euros su recaudación del jueves, el mejor primer día de estreno del mercado español, y Deadline sitúa sus pases previos en Estados Unidos por encima de 72 millones de dólares —también récord, frente a los 72 millones de Spider-Man: Brand New Day y los 60 de Endgame—. En el otro lado del ring, Villeneuve cierra la historia de Paul Atreides diecinueve años después de los hechos de la primera entrega, con Chalamet como emperador y un reparto que suma a Zendaya, Florence Pugh, Robert Pattinson y Javier Bardem. Las estimaciones recogidas por El Informador apuntan a un debut global conjunto de 1.070 millones de dólares para el fin de semana, con especial tensión en mercados como Estados Unidos, Reino Unido, Francia, Alemania, Italia, China y Corea del Sur. El País cifra en más de 200 millones las preventas de la película de Marvel, y el presidente de AMC, Adam Aron, recuerda que las ventas anticipadas suelen ser solo una fracción de la taquilla final.",
+        "'Dunesday' ya tiene fechas en España. Vengadores: Doomsday, la nueva película de Anthony y Joe Russo, llega a las salas españolas el jueves 17 de diciembre, un día antes que en Estados Unidos, y Dune: Parte Tres, el cierre de la trilogía de Denis Villeneuve, hace lo propio el viernes 18. El choque de calendario, bautizado por las redes a partir de una broma entre Robert Downey Jr. y Timothée Chalamet, recuerda al 'Barbenheimer' de 2023: dos películas gigantes compitiendo por las mismas pantallas y el mismo fin de semana navideño. La premiere de Doomsday en Los Ángeles, el martes 15, dejó reacciones divididas: Variety habló de «el blockbuster con el que todo fan de los superhéroes haya soñado» y Wired se declaró «decepcionado» por una trama demasiado compleja; el único consenso es que exige conocer buena parte del universo Marvel y que el primer acto es lo mejor. El miércoles 16 la película llegó a China dos días antes que a Estados Unidos.",
+        "Los números de la preventa alimentan la expectativa. Disney informó el 15 de diciembre de que Vengadores: Doomsday superaba ya las 600.000 entradas vendidas en España a menos de 48 horas del estreno, frente a las 375.000 de cinco días antes: arrancó con 90.000 en las primeras 48 horas —récord para un lanzamiento del estudio en el país—. El jueves 17 la película se estrenó en 2.200 salas de 362 cines españoles, con 334 salas Infinity Vision, 130 en 3D, 14 en 4DX, 11 en CINITY y 8 en ScreenX. La premiere mundial en el Intuit Dome de Los Ángeles iluminó el recinto de verde y Disney+ la emitió en directo; en Madrid, cerca de 500 fans se reunieron en el Invernadero de Las Ventas para un adelanto exclusivo. Bloomberg Línea cifra en más de 100 millones de dólares las preventas conjuntas de Doomsday y Dune 3 y habla de récord en AMC. En China, EFE recoge que la película superó los 300 millones de yuanes (unos 45 millones de dólares) en venta anticipada; Maoyan registraba a primera hora del miércoles unos 175 millones de yuanes (26 millones de dólares) en entradas para el día, el 99% de la recaudación y tres cuartas partes de las sesiones. El estreno rompió una racha de 68 días sin alcanzar los 100 millones de yuanes diarios, aunque Dengta prevé unos 2.400 millones de yuanes (358 millones de dólares) frente a los 633 millones que Endgame hizo en el país. La cinta reúne a Downey Jr. como Doctor Doom, Chris Evans, Chris Hemsworth, Pedro Pascal, Vanessa Kirby, Anthony Mackie, Florence Pugh, Tom Hiddleston, Ian McKellen y Patrick Stewart, y funciona como antesala de Vengadores: Secret Wars, prevista para diciembre de 2027.",
+        "El sábado, con las dos películas ya en salas, los números confirman el pulso. Vengadores: Doomsday acumuló 101,3 millones de dólares en su primer día internacional —39,1 millones en China, donde llegó el miércoles, y 15,4 en Reino Unido, 5,6 en Alemania, 5,4 en Francia y 4,5 en Italia—, según Box Office Mojo recogido por El Universo. En Estados Unidos y Canadá, sus preestrenos sumaron 75 millones de dólares, récord histórico por delante de los 72 de Spider-Man: Brand New Day y los 60 de Endgame, según Variety y EFE, que cifran en 400–425 millones su debut norteamericano y en cerca de 900 millones el global. La crítica, en cambio, no acompaña: Rotten Tomatoes registra un 42% de aprobación entre los críticos (255 reseñas) frente a un 85% del público verificado (más de 5.000 votos). En España, Rentrak sitúa Doomsday en 362 cines y Dune: Parte Tres en 351; las asociaciones ADICINE, AECINE, DIBOOS, PATE, PROA y FEPIA denunciaron este viernes el «cierre virtual de la cartelera» por los entre 16 y 19 pases diarios de una misma producción, y las salas españolas acumulan 336 millones de euros en 2026, a 21 del récord de 2017 (357 millones), según Merca2.",
         "También hay una historia de precios. Un informe de Bloomberg recogido por Espinof señala que las cadenas estadounidenses están probando tarifas dinámicas: de media, las entradas de ambas películas cuestan un dólar más que el resto, con un promedio de 14,70 dólares para Doomsday y 13,54 para Dune; en salas premium, Dune alcanza los 20,46 dólares por su exclusividad en IMAX y Marvel se queda en 19,24 con su formato Infinity Vision. En España, Cinesa ya probó un sistema de precios por butaca que recibió un rechazo rotundo. En este zine lo dibujamos con arena, un sol gigante, una chapa de héroe y dos fechas: porque el último pulso de la taquilla de 2026 se juega entre el 17 y el 18 de diciembre.",
       ],
-      quote: '«Vengadores abre el 17, Dune cierra el 18: el Dunesday ya no es una broma de redes, y la crítica todavía no se ha puesto de acuerdo.»',
+      quote: '«Vengadores abre el 17, Dune cierra el 18: el Dunesday rompe récords en taquilla, pero la crítica no se ha puesto de acuerdo con el público.»',
     },
     en: {
-      title: "'Dunesday': Avengers: Doomsday opens on the 17th amid mixed reactions and Dune: Part Three lands on the 18th",
-      deck: "The two blockbusters reach Spanish cinemas on consecutive days —Doomsday on Thursday the 17th, Dune on Friday the 18th— after a Los Angeles premiere of divided opinions and with 600,000 tickets sold in Spain before release, 2,200 screens across 362 cinemas, a record €3.4 million opening day and Doomsday already in Chinese cinemas since Wednesday; dynamic pricing in the US.",
+      title: "'Dunesday': Avengers: Doomsday breaks records with $101.3M on day one and Dune: Part Three is now in cinemas",
+      deck: "Doomsday topped $101.3 million on its first international day — $39.1m of it in China — and set a US and Canada preview record with $75 million; in Spain it opened with €3.4 million across 362 cinemas while Dune: Part Three arrived Friday in 351, as producers' associations denounced a 'screen blockade'.",
       body: [
-        "'Dunesday' now has dates in Spain. Avengers: Doomsday, the new film from Anthony and Joe Russo, reaches Spanish theatres on Thursday, December 17, one day before the US, and Dune: Part Three, the finale of Denis Villeneuve's trilogy, follows on Friday the 18th. The calendar collision, named online after a joke between Robert Downey Jr. and Timothée Chalamet, echoes 2023's 'Barbenheimer': two giant films fighting for the same screens on the same Christmas weekend. The Los Angeles premiere on Tuesday the 15th brought divided reactions: Variety called it 'the blockbuster every superhero fan has dreamed of' while Wired admitted it was 'disappointed' by an overcomplicated plot; the only consensus is that it demands knowledge of much of the Marvel universe and that the first act is the best. Yesterday, Wednesday the 16th, the film opened in China, two days before the US.",
-        "Presale numbers are fuelling the hype. On December 15 Disney reported that Avengers: Doomsday has already sold more than 600,000 tickets in Spain less than 48 hours before release, up from 375,000 five days earlier: it opened with 90,000 in the first 48 hours —a record for the studio in the country. This Thursday the film opens on 2,200 screens across 362 Spanish cinemas, including 334 Infinity Vision rooms, 130 in 3D, 14 in 4DX, 11 in CINITY and 8 in ScreenX. The world premiere at Los Angeles' Intuit Dome lit the venue green and Disney+ streamed it live; in Madrid, nearly 500 fans gathered at Las Ventas for an exclusive preview. Bloomberg Línea puts combined presales for Doomsday and Dune 3 above $100 million and reports a record at AMC. In China, EFE reports the film topped 300 million yuan (about $45 million) in advance sales; Maoyan logged some 175 million yuan ($26 million) in tickets for Wednesday early in the day, 99% of box-office takings and three quarters of scheduled screenings. The launch ends a 68-day streak without a 100-million-yuan day, though Dengta forecasts around 2.4 billion yuan ($358 million) against the $633 million Endgame made in the country. The film brings together Downey Jr. as Doctor Doom, Chris Evans, Chris Hemsworth, Pedro Pascal, Vanessa Kirby, Anthony Mackie, Florence Pugh, Tom Hiddleston, Ian McKellen and Patrick Stewart, and serves as the run-up to Avengers: Secret Wars, due in December 2027.",
-        "Friday brings the other half of the showdown. Dune: Part Three opens in Spanish cinemas today after piling up more than $19 million in North American previews since Monday, according to Deadline, while Avengers: Doomsday has already made history in Spain: Rentrak Spain puts its Thursday gross at more than €3.4 million, the best opening day in the Spanish market, and Deadline places its US previews above $72 million —also a record, against $72 million for Spider-Man: Brand New Day and $60 million for Endgame—. On the other side of the ring, Villeneuve closes Paul Atreides's story nineteen years after the events of the first film, with Chalamet as emperor and a cast that adds Zendaya, Florence Pugh, Robert Pattinson and Javier Bardem. Estimates reported by El Informador point to a combined global opening of $1.07 billion for the weekend, with particular tension in markets such as the US, UK, France, Germany, Italy, China and South Korea. El País puts Marvel's presales above $200 million, and AMC chief Adam Aron reminds that advance sales are usually only a fraction of the final box office.",
+        "'Dunesday' now has dates in Spain. Avengers: Doomsday, the new film from Anthony and Joe Russo, reaches Spanish theatres on Thursday, December 17, one day before the US, and Dune: Part Three, the finale of Denis Villeneuve's trilogy, follows on Friday the 18th. The calendar collision, named online after a joke between Robert Downey Jr. and Timothée Chalamet, echoes 2023's 'Barbenheimer': two giant films fighting for the same screens on the same Christmas weekend. The Los Angeles premiere on Tuesday the 15th brought divided reactions: Variety called it 'the blockbuster every superhero fan has dreamed of' while Wired admitted it was 'disappointed' by an overcomplicated plot; the only consensus is that it demands knowledge of much of the Marvel universe and that the first act is the best. On Wednesday the 16th, the film opened in China, two days before the US.",
+        "Presale numbers are fuelling the hype. On December 15 Disney reported that Avengers: Doomsday has already sold more than 600,000 tickets in Spain less than 48 hours before release, up from 375,000 five days earlier: it opened with 90,000 in the first 48 hours —a record for the studio in the country. On Thursday the 17th the film opened on 2,200 screens across 362 Spanish cinemas, including 334 Infinity Vision rooms, 130 in 3D, 14 in 4DX, 11 in CINITY and 8 in ScreenX. The world premiere at Los Angeles' Intuit Dome lit the venue green and Disney+ streamed it live; in Madrid, nearly 500 fans gathered at Las Ventas for an exclusive preview. Bloomberg Línea puts combined presales for Doomsday and Dune 3 above $100 million and reports a record at AMC. In China, EFE reports the film topped 300 million yuan (about $45 million) in advance sales; Maoyan logged some 175 million yuan ($26 million) in tickets for Wednesday early in the day, 99% of box-office takings and three quarters of scheduled screenings. The launch ended a 68-day streak without a 100-million-yuan day, though Dengta forecasts around 2.4 billion yuan ($358 million) against the $633 million Endgame made in the country. The film brings together Downey Jr. as Doctor Doom, Chris Evans, Chris Hemsworth, Pedro Pascal, Vanessa Kirby, Anthony Mackie, Florence Pugh, Tom Hiddleston, Ian McKellen and Patrick Stewart, and serves as the run-up to Avengers: Secret Wars, due in December 2027.",
+        "By Saturday, with both films in cinemas, the numbers confirm the showdown. Avengers: Doomsday took $101.3 million on its first international day — $39.1m in China, where it opened on Wednesday, plus $15.4m in the UK, $5.6m in Germany, $5.4m in France and $4.5m in Italy — according to Box Office Mojo via El Universo. In the US and Canada its previews reached $75 million, an all-time record ahead of the $72m for Spider-Man: Brand New Day and $60m for Endgame, per Variety and EFE, which put its North American opening at $400–425m and its global debut near $900m. Critics, however, are not on board: Rotten Tomatoes shows 42% approval among critics (255 reviews) against 85% from verified audiences (more than 5,000 ratings). In Spain, Rentrak counts Doomsday in 362 cinemas and Dune: Part Three in 351; associations ADICINE, AECINE, DIBOOS, PATE, PROA and FEPIA denounced on Friday a 'virtual shutdown of the bill' caused by 16 to 19 daily screenings of a single production, while Spanish cinemas have taken €336 million in 2026, €21m short of the 2017 record of €357m, according to Merca2.",
         "There is also a pricing story. A Bloomberg report covered by Espinof notes that US chains are testing dynamic rates: on average, tickets for both films cost one dollar more than the rest, averaging $14.70 for Doomsday and $13.54 for Dune; in premium rooms, Dune reaches $20.46 thanks to its IMAX exclusivity while Marvel sits at $19.24 with its Infinity Vision format. In Spain, Cinesa already tried seat-based pricing and drew a flat rejection. In this zine we draw it with sand, a giant sun, a hero badge and two dates: because 2026's last box-office fight happens between December 17 and 18.",
       ],
-      quote: '"Avengers opens on the 17th, Dune closes on the 18th: Dunesday is no longer an internet joke, and critics still cannot agree."',
+      quote: '"Avengers opens on the 17th, Dune closes on the 18th: Dunesday breaks box-office records, but critics and audiences disagree."',
     },
   },
   {
@@ -1314,33 +1412,35 @@ export const CULTURA_ARTICLES: CulturaArticle[] = [
     category: 'cine',
     motif: 'bola',
     kanji: 'クロダマ',
-    date: '2026-12-16',
+    date: '2026-12-19',
     sources: [
       { title: 'La bola negra (película) — Wikipedia', url: 'https://es.wikipedia.org/wiki/La_bola_negra_(pel%C3%ADcula)' },
       { title: 'Los Javis desvelan qué dijo Almodóvar al leer el guion — Elle España', url: 'https://www.elle.com/es/living/ocio-cultura/a73880888/javis-pedro-almodovar-la-bola-negra/' },
       { title: 'Movistar Plus+ anuncia fecha de estreno de La bola negra — elDiario.es Vertele', url: 'https://www.eldiario.es/vertele/noticias/movistar-plus-anuncia-fecha-estreno-la-bola-negra-javis-historia-cines_1_13721162.html' },
       { title: 'Nominaciones Premios Goya 2027: La bola negra suma 20 — 20minutos / Cinemanía', url: 'https://www.20minutos.es/cinemania/noticias/premios-goya-2027-directo-nominaciones-mejor-cine-espanol_7073270_6.html' },
       { title: 'Shortlist Óscar 2027: La bola negra pasa en cinco categorías — eCartelera', url: 'https://www.ecartelera.com/noticias/shortlist-oscar-2027-la-bola-negra-84160/' },
+      { title: "El Confidencial — Juan Antonio Bayona reacciona a que 'La bola negra' haya adelantado a 'Lo imposible' en la taquilla histórica: «Me alegro de que me superen»", url: 'https://www.elconfidencial.com/cultura/cine/2026-12-19/juan-antonio-bayona-la-bola-negra-supera-1qrt_4487395/' },
+      { title: "Merca2 — Los cines de España se abrazan al doble estreno de 'Avengers' y 'Dune 3' para batir su récord de taquilla", url: 'https://www.merca2.es/2026/12/18/avengers-dune-cine-taquilla-2580537/' },
     ],
     es: {
       title: 'La bola negra: Lorca inacabado, tres épocas y un siglo de deseo',
-      deck: 'La película de Los Javis parte de una obra que Lorca nunca terminó y la convierte en tres historias: 1932, 1937 y 2017. Un siglo de homosexualidad en España.',
+      deck: 'La película de Los Javis parte de una obra que Lorca nunca terminó y la convierte en tres historias: 1932, 1937 y 2017. Un siglo de homosexualidad en España y ya la segunda película española más taquillera de la historia.',
       body: [
         'Federico García Lorca dejó inacabada La bola negra, un proyecto teatral que nunca llegó a estrenarse. Ochenta y tantos años después, Javier Ambrossi y Javier Calvo lo han terminado por él: su segundo largometraje como directores toma ese título y esa deuda y los convierte en una película de tres historias ambientadas en 1932, 1937 y 2017, tres hombres y un mismo país aprendiendo, a golpes, cuánto cuesta ser uno mismo.',
         'La estructura es la tesis: cortar un siglo en tres tajadas y dejar que el eco entre ellas haga el trabajo. La España que ensayaba la libertad, la España que la fusiló y la España que la volvió a nombrar no se explican con voz en off; se riman. Por eso la película funciona como memoria histórica sin ponerse el uniforme de la memoria histórica: es deseo, es miedo y es una canción.',
         'El reparto musical es parte del guion: Guitarricadelafuente actúa y firma La nieve junto a Lucas Durán y Raül Refree, que también compone la banda sonora. Esa doble presencia —cuerpo y canción— le ha dado a la película dos de sus siete nominaciones a los Globos de Oro, algo que casi nunca ocurre: que el mismo título compita por interpretar y por sonar.',
-        'En mayo, Cannes le dio el premio de dirección, compartido con Pawel Pawlikowski; en septiembre, la Academia española la eligió para el Oscar internacional; en diciembre, los Globos la colocaron en drama y en habla no inglesa a la vez. El 15 de diciembre llegaron dos golpes el mismo día: la Academia española la nominó 20 veces a los Goya 2027 —récord igualado con El buen patrón— y la shortlist del Oscar la dejó pasar en cinco categorías, entre ellas mejor película internacional, fotografía, banda sonora y canción original por La nieve, solo por detrás de las siete de La Odisea de Nolan. Se une así a los 11 Critics Choice del 4 de diciembre. Movistar Plus+ la estrenará en España el 1 de enero de 2027 y Netflix se ha quedado los derechos internacionales. Lorca escribió sobre una bola negra que nadie sabía qué era. La película responde: era todo lo que este país no se atrevió a decir durante un siglo.',
+        'En mayo, Cannes le dio el premio de dirección, compartido con Pawel Pawlikowski; en septiembre, la Academia española la eligió para el Oscar internacional; en diciembre, los Globos la colocaron en drama y en habla no inglesa a la vez. El 15 de diciembre llegaron dos golpes el mismo día: la Academia española la nominó 20 veces a los Goya 2027 —récord igualado con El buen patrón— y la shortlist del Oscar la dejó pasar en cinco categorías, entre ellas mejor película internacional, fotografía, banda sonora y canción original por La nieve, solo por detrás de las siete de La Odisea de Nolan. Se une así a los 11 Critics Choice del 4 de diciembre. Movistar Plus+ la estrenará en España el 1 de enero de 2027 y Netflix se ha quedado los derechos internacionales. Además, la película ha superado a Lo imposible y ya es la segunda película española más taquillera de la historia, solo por detrás de Ocho apellidos vascos, con unos 41,4 millones de euros acumulados, según El Confidencial y Merca2. Juan Antonio Bayona, cuyo Lo imposible había mantenido esa posición, celebró el sorpasso en La revuelta: «Está arrasando, lo van a conseguir. Me alegro de que me superen». Lorca escribió sobre una bola negra que nadie sabía qué era. La película responde: era todo lo que este país no se atrevió a decir durante un siglo.',
       ],
       quote: 'Tres épocas —1932, 1937 y 2017— y una misma pregunta: cuánto cuesta ser uno mismo.',
     },
     en: {
       title: 'La bola negra: unfinished Lorca, three eras and a century of desire',
-      deck: 'Los Javis\u2019 film starts from a play Lorca never finished and turns it into three stories: 1932, 1937 and 2017. A century of homosexuality in Spain.',
+      deck: 'Los Javis\u2019 film starts from a play Lorca never finished and turns it into three stories: 1932, 1937 and 2017. A century of homosexuality in Spain — and already the second highest-grossing Spanish film ever.',
       body: [
         'Federico García Lorca left La bola negra unfinished, a theatre project that never reached a stage. Eighty-odd years later, Javier Ambrossi and Javier Calvo have finished it for him: their second feature as directors takes that title and that debt and turns them into a film of three stories set in 1932, 1937 and 2017 \u2014 three men and one country learning, the hard way, what it costs to be yourself.',
         'The structure is the thesis: cut a century into three slices and let the echo between them do the work. The Spain rehearsing freedom, the Spain that shot it and the Spain that named it again are not explained by voice-over; they rhyme. That is why the film works as historical memory without putting on historical memory\u2019s uniform: it is desire, it is fear and it is a song.',
         'The musical cast is part of the screenplay: Guitarricadelafuente acts and signs La nieve with Lucas Durán and Raül Refree, who also composes the score. That double presence \u2014 body and song \u2014 has earned the film two of its seven Golden Globe nominations, something that almost never happens: the same title competing for performing and for sounding.',
-        'In May, Cannes gave it the directing prize, shared with Pawel Pawlikowski; in September, the Spanish Academy chose it for the international Oscar; in December, the Globes placed it in drama and non-English language at once. On December 15 two blows landed on the same day: the Spanish Academy nominated it 20 times for the 2027 Goyas \u2014 a record tied with El buen patrón \u2014 and the Oscar shortlist advanced it in five categories, including best international film, cinematography, score and original song for La nieve, behind only the seven for Nolan\u2019s La Odisea. It thus joins the 11 Critics Choice nods of December 4. Movistar Plus+ will release it in Spain on January 1, 2027, and Netflix has taken the international rights. Lorca wrote about a black ball nobody knew what it was. The film answers: it was everything this country did not dare to say for a century.',
+        'In May, Cannes gave it the directing prize, shared with Pawel Pawlikowski; in September, the Spanish Academy chose it for the international Oscar; in December, the Globes placed it in drama and non-English language at once. On December 15 two blows landed on the same day: the Spanish Academy nominated it 20 times for the 2027 Goyas \u2014 a record tied with El buen patrón \u2014 and the Oscar shortlist advanced it in five categories, including best international film, cinematography, score and original song for La nieve, behind only the seven for Nolan\u2019s La Odisea. It thus joins the 11 Critics Choice nods of December 4. Movistar Plus+ will release it in Spain on January 1, 2027, and Netflix has taken the international rights. The film has also overtaken Lo imposible as the second highest-grossing Spanish film of all time, behind only Ocho apellidos vascos, with some \u20ac41.4 million to date, according to El Confidencial and Merca2. Juan Antonio Bayona, whose Lo imposible had held that spot, welcomed the overtaking on La revuelta: \u201cIt\u2019s sweeping everything, they\u2019re going to do it. I\u2019m glad they overtake me.\u201d Lorca wrote about a black ball nobody knew what it was. The film answers: it was everything this country did not dare to say for a century.',
       ],
       quote: 'Three eras \u2014 1932, 1937 and 2017 \u2014 and one same question: what does it cost to be yourself.',
     },
@@ -1593,13 +1693,6 @@ export interface AgendaEvent {
 
 export const CULTURA_AGENDA: AgendaEvent[] = [
   {
-    name: 'Dunesday · Vengadores: Doomsday + Dune: Parte Tres',
-    kanji: '砂',
-    place: 'Cines · España',
-    window: { es: '17–18 DIC 2026 · confirmado', en: 'DEC 17–18, 2026 · confirmed' },
-    url: 'https://www.warnerbros.es/peliculas/dune-parte-tres',
-  },
-  {
     name: 'Harry Potter · Serie HBO Max',
     kanji: '杖',
     place: 'HBO Max · España',
@@ -1670,6 +1763,13 @@ export const CULTURA_AGENDA: AgendaEvent[] = [
     url: 'https://www.mondosonoro.com/noticias-actualidad-musical/arde-bogota-gira-como-construir-un-recuerdo/',
   },
   {
+    name: 'Murmura Festival 2027 · 7ª edición',
+    kanji: '祭',
+    place: 'Alpujarra almeriense · Laujar de Andarax',
+    window: { es: '14–16 MAY 2027 · confirmado', en: 'MAY 14–16, 2027 · confirmed' },
+    url: 'https://entradas.crashmusic.es/event/festival-murmura-2027-laujar-de-andarax-sabado-15-de-mayo',
+  },
+  {
     name: 'Al cielo con · Carolina Durante (Barcelona)',
     kanji: '天',
     place: 'Barcelona · Parc del Fòrum',
@@ -1696,6 +1796,13 @@ export const CULTURA_AGENDA: AgendaEvent[] = [
     place: 'Barcelona · Fira Gran Via',
     window: { es: '17–19 JUN 2027 · confirmado', en: 'JUN 17–19, 2027 · confirmed' },
     url: 'https://sonar.es/es',
+  },
+  {
+    name: 'La Carbonería del Galván 2027',
+    kanji: '炉',
+    place: 'Madrid · Parque Enrique Tierno Galván',
+    window: { es: '26 JUN–10 JUL 2027 · confirmado', en: 'JUN 26–JUL 10, 2027 · confirmed' },
+    url: 'https://lacarboneriadelgalvan.com/agenda/',
   },
   {
     name: 'Resurrection Fest 2027',
@@ -1758,7 +1865,7 @@ export const CULTURA_AGENDA: AgendaEvent[] = [
 export const CULTURA_UI = {
   es: {
     nav: 'Cultura',
-    issue: 'Nº 09 · Diciembre 2026',
+    issue: 'Nº 10 · Diciembre 2026',
     price: 'Gratis · open source',
     heroKicker: 'HubPunk presenta',
     heroTitle: 'CULTURA',
@@ -1770,6 +1877,11 @@ export const CULTURA_UI = {
     heroVertical: 'シネマ・ドラマ・テレビ',
     ticker: [
       '2026 · 1.134 estrenos, récord absoluto',
+      'Doomsday · 101,3 M$ en su primer día internacional y 42% en RT',
+      'El perro andaluz · 15,2% y 924.000 en su último jueves de 2026',
+      'GH VIP 9 · gala 5 cae a mínimo histórico: 11,4%',
+      'La Carbonería del Galván 2027 · Alice Cooper, Morello y Skynyrd',
+      'La bola negra · segunda película española más taquillera',
       'Doomsday · récord de estreno: 3,4 M€ en un día',
       'Bayona dirigirá Ataque a los Titanes para Warner',
       'Vive Latino 2027 · Bunbury, Vetusta Morla y Caifanes',
@@ -1838,7 +1950,7 @@ export const CULTURA_UI = {
   },
   en: {
     nav: 'Culture',
-    issue: 'No. 09 · December 2026',
+    issue: 'No. 10 · December 2026',
     price: 'Free · open source',
     heroKicker: 'HubPunk presents',
     heroTitle: 'CULTURE',
@@ -1850,6 +1962,11 @@ export const CULTURA_UI = {
     heroVertical: 'シネマ・ドラマ・テレビ',
     ticker: [
       '2026 · 1,134 releases, all-time record',
+      'Doomsday · $101.3m on first international day, 42% on RT',
+      'El perro andaluz · 15.2% and 924,000 on its last Thursday of 2026',
+      'GH VIP 9 · gala 5 hits record low of 11.4%',
+      'La Carbonería del Galván 2027 · Alice Cooper, Morello & Skynyrd',
+      'La bola negra · second highest-grossing Spanish film ever',
       'Doomsday · record opening: €3.4m in one day',
       'Bayona to direct Attack on Titan for Warner',
       'Vive Latino 2027 · Bunbury, Vetusta Morla & Caifanes',
