@@ -36,6 +36,100 @@ export const CULTURA_CATEGORY_META: Record<
 
 export const CULTURA_ARTICLES: CulturaArticle[] = [
   {
+    slug: 'asecan-2026-la-luz-fernando-franco-sevilla',
+    category: 'cine',
+    motif: 'luz',
+    kanji: '光',
+    date: '2026-12-20',
+    sources: [
+      {
+        title: "EFE / Infobae — 'La luz', del sevillano Fernando Franco, triunfadora en los premios Asecan 2026",
+        url: 'https://www.infobae.com/espana/agencias/2026/12/19/la-luz-del-sevillano-fernando-franco-triunfadora-en-los-premios-asecan-2026/',
+      },
+      {
+        title: "ABC Sevilla — 'La luz', de Fernando Franco, triunfa en los Premios Asecan del Cine Andaluz",
+        url: 'https://www.abc.es/sevilla/cultura/luz-fernando-franco-triunfa-premios-asecan-cine-20261219151815-nts.html',
+      },
+      {
+        title: "Diario de Sevilla — 'La luz', de Fernando Franco, triunfa en los Premios Asecan",
+        url: 'https://www.diariodesevilla.es/ocio/luz-fernando-franco-triunfa-premios_0_2008777650.html',
+      },
+      {
+        title: 'Academia de Cine — La luz (ficha de estreno, 5 de junio de 2026)',
+        url: 'https://www.academiadecine.com/2026/06/05/la-luz-este-cuerpo-mio-cada-dia-nace-un-listo-todo-lo-que-nunca-fuimos-una-pelicula-de-miedo-y-cel-teu-infern-meu/',
+      },
+      {
+        title: 'Premios Goya — La luz (3 nominaciones a los Goya 2027)',
+        url: 'https://www.premiosgoya.com/pelicula/la-luz/',
+      },
+    ],
+    es: {
+      title: "Asecan 2026: 'La luz' de Fernando Franco y 'Una perra andaluza' mandan en Sevilla",
+      deck: "La película del sevillano Fernando Franco se lleva película, dirección y guion en la 39ª edición de los premios del cine andaluz; la serie de Pablo Tocino suma tres galardones, 'Anguita' suma dos y Antonio Dechent recibe el Premio de Honor en la Real Fábrica de Artillería.",
+      body: [
+        "La 39ª edición de los Premios Asecan del Cine Andaluz coronó este sábado 19 de diciembre a 'La luz', de Fernando Franco, como mejor película del año. La gala se celebró en la Real Fábrica de Artillería de Sevilla, dentro del tradicional almuerzo navideño de la Asociación de Escritores y Escritoras de Cine de Andalucía, con la colaboración de las fundaciones SGAE y AISGE y el apoyo de EGEDA, la Diputación de Sevilla y el Ayuntamiento. La cinta se llevó tres galardones: Asecan Película, SGAE Dirección de Cine y Guion de Cine. Producida por Morena Films, Ferdydurke Films, La Luz la Película AIE y Potemkino con RTVE, Movistar+, Canal Sur y Creative Europe MEDIA, se estrenó el 5 de junio de 2026, dura 120 minutos y está protagonizada por Alberto San Juan como Manuel, un párroco muy apreciado que está a punto de colgar los hábitos y que, cuando su pasado amenaza con salir a la luz, desafía abiertamente a la institución que lo protegió. La película suma además tres nominaciones a los Goya 2027: actor protagonista, guion original y montaje.",
+        "El palmarés repartió los otros focos. 'Una perra andaluza. Temporada final', creada por Pablo Tocino, consiguió tres premios: Asecan Serie de Televisión, Dirección de Serie para Pablo Tocino y Guion de Serie para Pablo Tocino y Melania Bobi. El documental 'Anguita. El hombre de los tres siglos', de Hugo Cabezas para La Favorita Produce, ganó No Ficción y Música Original para Miguel Rivera. La Dirección Novel fue para Ian de la Rosa por 'Iván & Hadoum'. En interpretación, Silvia Acosta se llevó el premio femenino por su papel protagonista en 'El pezón de Elena', de Esteban Magaz, y Milo Quifes el masculino por 'La bola negra', de Javier Ambrossi y Javier Calvo. La canción original recayó en María Peláe y Alba Reig por 'Los Campanilleros de la Libertad', del documental 'Acuérdate de mí' de Remedios Malvárez.",
+        "En los apartados de formato, la edición reconoció tres cortometrajes ya desdoblados por género: 'Epifanía', de Chiqui Carabante para Películas del Manzano, en ficción; 'La tata', de Lolo Ruiz, en no ficción; y 'Pinchu es así', de Carmen Córdoba para La Chula Films con la participación de Movistar Plus+, en animación. El Premio a Otros Formatos fue para la ficción sonora 'Picatrix, el quinto volumen', de la SER Radio Córdoba; el Libro de Cine recayó en 'Hitchcock y Lynch. Una extraña fascinación', de Almudena López Molina (Berenice); y la Labor de Difusión del Cine en Andalucía premió a la Coordinadora SOS Cines de Verano de Córdoba. La organización recibió 338 inscripciones: 204 individuales y 124 colectivas, entre ellas 19 largometrajes de ficción, 37 documentales y 47 cortometrajes.",
+        "El momento de mayor emoción llegó con el Premio Asecan de Honor para Antonio Dechent, que lo recogió de manos de la presidenta de Asecan, Lourdes Palacios, del vicepresidente Miguel Ángel Parra y de su hijo Nikolai Pérez. El actor sevillano suma así un reconocimiento a una trayectoria ligada al audiovisual andaluz. En una edición que premia a la vez una película sobre los abusos en la Iglesia y una serie de televisión titulada 'Una perra andaluza', la foto de familia queda clara: el cine andaluz no se agota en un solo tono. En este zine lo dibujamos con un foco encendido, una claqueta y una perra andaluza bajo el haz de luz: porque el premio se llama La luz y también ilumina a quien mira desde el patio de butacas.",
+      ],
+      quote: "«'La luz' se lleva película, dirección y guion: el cine andaluz de 2026 premia a Fernando Franco y a 'Una perra andaluza'.»",
+    },
+    en: {
+      title: "Asecan 2026: Fernando Franco's 'La luz' and 'Una perra andaluza' lead the night in Seville",
+      deck: "The Seville filmmaker's film takes picture, directing and screenplay at the 39th Andalusian film awards; Pablo Tocino's series also wins three, 'Anguita' takes two and Antonio Dechent receives the Honor Prize at the Real Fábrica de Artillería.",
+      body: [
+        "The 39th Asecan Awards for Andalusian Cinema crowned Fernando Franco's 'La luz' as the year's best film on Saturday, December 19. The ceremony took place at Seville's Real Fábrica de Artillería during the Andalusian film writers' association's traditional Christmas lunch, backed by the SGAE and AISGE foundations and supported by EGEDA, the Provincial Council and Seville City Council. The film took three prizes: Asecan Picture, SGAE Film Directing and Film Screenplay. Produced by Morena Films, Ferdydurke Films, La Luz la Película AIE and Potemkino with RTVE, Movistar+, Canal Sur and Creative Europe MEDIA, it opened on June 5, 2026, runs 120 minutes and stars Alberto San Juan as Manuel, a beloved parish priest about to leave the cloth who, when his past threatens to come to light, openly defies the institution that protected him. The film also holds three Goya 2027 nominations: lead actor, original screenplay and editing.",
+        "The rest of the honours spread the spotlight. 'Una perra andaluza. Temporada final', created by Pablo Tocino, won three prizes: Asecan Television Series, Series Directing for Pablo Tocino and Series Screenplay for Pablo Tocino and Melania Bobi. The documentary 'Anguita. El hombre de los tres siglos', by Hugo Cabezas for La Favorita Produce, took Non-Fiction and Original Score for Miguel Rivera. The Newcomer Directing prize went to Ian de la Rosa for 'Iván & Hadoum'. In acting, Silvia Acosta won the female award for her lead role in 'El pezón de Elena', by Esteban Magaz, and Milo Quifes the male award for 'La bola negra', by Javier Ambrossi and Javier Calvo. Original Song went to María Peláe and Alba Reig for 'Los Campanilleros de la Libertad', from Remedios Malvárez's documentary 'Acuérdate de mí'.",
+        "In the format categories, the edition recognised three shorts now split by genre: 'Epifanía', by Chiqui Carabante for Películas del Manzano, in fiction; 'La tata', by Lolo Ruiz, in non-fiction; and 'Pinchu es así', by Carmen Córdoba for La Chula Films with Movistar Plus+, in animation. The Other Formats prize went to the audio fiction 'Picatrix, el quinto volumen', by SER Radio Córdoba; the Film Book award to 'Hitchcock y Lynch. Una extraña fascinación', by Almudena López Molina (Berenice); and the Juan Antonio Bermúdez Prize for spreading Andalusian cinema to the Coordinadora SOS Cines de Verano de Córdoba. The association received 338 entries: 204 individual and 124 collective, including 19 fiction features, 37 documentaries and 47 shorts.",
+        "The emotional peak came with the Asecan Honor Prize for Antonio Dechent, who collected it from Asecan president Lourdes Palacios, vice-president Miguel Ángel Parra and his own son Nikolai Pérez. The Seville actor thus adds a tribute to a career tied to Andalusian film and television. In an edition that rewards both a film about abuse in the Church and a TV series called 'Una perra andaluza', the group portrait is clear: Andalusian cinema is not confined to a single tone. In this zine we draw it with a lit spotlight, a clapperboard and an Andalusian dog under the beam: because the prize is called La luz, and it also lights up whoever is watching from the stalls.",
+      ],
+      quote: '"La luz takes picture, directing and screenplay: Andalusia\'s 2026 film awards crown Fernando Franco and Una perra andaluza."',
+    },
+  },
+  {
+    slug: 'la-voz-13-final-audiencias-record-temporada',
+    category: 'tv',
+    motif: 'voz',
+    kanji: '声',
+    date: '2026-12-20',
+    sources: [
+      {
+        title: "Vertele / elDiario.es — Audiencias TV viernes 18 diciembre: 'La Voz' (14,2%) lidera con récord de temporada en su final menos vista y 'De Viernes' (12,9%) resiste",
+        url: 'https://www.eldiario.es/vertele/audiencias-tv/viernes-18-diciembre-2026-la-voz-final-lider-record-edicion-menos-vista-deviernes-telecinco_1_13748060.html',
+      },
+      {
+        title: "FormulaTV — La final de 'La Voz' lidera con un 14,2% frente al 12,9% de '¡De viernes!'",
+        url: 'https://www.formulatv.com/noticias/audiencias-viernes-18-diciembre-final-la-voz-2026-139019/',
+      },
+      {
+        title: "vemosTV — «Sueños de libertad» supera en espectadores a la gran final de «La Voz» por segundo año consecutivo",
+        url: 'https://www.vemostv.com/noticias/18464/suenos-de-libertad-gana-final-la-voz-audiencia',
+      },
+    ],
+    es: {
+      title: "'La Voz' se despide líder con un 14,2% y récord de temporada en su final menos vista",
+      deck: "La decimotercera edición cierra el viernes 18 con 1.105.000 espectadores y sube 3,2 puntos en Antena 3, pero promedia un 12,4% y 993.000, la edición menos seguida de su historia; 'De Viernes' aguanta con un 12,9% y 'Sueños de libertad' reúne 133.000 espectadores más por la tarde.",
+      body: [
+        "La final de 'La Voz 2026' se emitió el viernes 18 de diciembre en Antena 3 y se despidió como líder del prime time: 1.105.000 espectadores y un 14,2% de cuota, 3,2 puntos más que la semana anterior y su mejor registro de la decimotercera edición. El programa arrancó a las 22:17 y se prolongó durante tres horas y veinte minutos, hasta la madrugada, con Carlos Martínez como ganador y la primera victoria de Mika en España, según recoge FormulaTV. Aun así, la noche dejó una contradicción: el mejor dato de la temporada llegó en la final menos vista de su historia.",
+        "El recorrido de la temporada explica el matiz. Las trece galas de la decimotercera edición promediaron un 12,4% y 993.000 espectadores, 1,1 puntos menos que la temporada anterior y por debajo del millón por primera vez, según los datos de Kantar Media del informe de Vertele. Es la edición menos seguida de un formato que llegó a los 5,45 millones y un 37,3% en su primera final de 2012, cuando se emitía en Telecinco; la de 2025 se quedó en un 14,9% y 1.124.000. El programa sigue dentro de la media de Antena 3 del mes (12,6%), suficiente para pensar en la continuidad de un formato que se ha quedado lejos de sus mejores noches.",
+        "La competencia de la noche también dejó datos. El 'De Viernes' de Telecinco resistió con un 12,9% y 840.000 espectadores, una décima menos, mientras 'First Dates' reunió a 1.106.000 espectadores y un 10,3%, es decir, 1.000 televidentes más en volumen que la final de 'La Voz', aunque con menor cuota. En la sobremesa, 'Sueños de libertad' anotó 1.238.000 y un 14,2%, el mismo porcentaje que la final y 133.000 espectadores más, una ventaja que Atresmedia consiguió por segundo año consecutivo sobre la final. En el resto del prime time, 'Jurassic World' en Cuatro hizo un 7,4% (539.000), La 1 se quedó en torno al 7% con 'El año en que naciste' y laSexta firmó un 5,4% con 'Equipo de investigación'. Antena 3 ganó el día con un 13,4%.",
+        "El balance deja una cadena sana y un formato en transición: 'La Voz' sigue siendo la oferta más vista del viernes, pero ya no se impone con la distancia de antes. Su final menos vista coincide con un récord de cuota de temporada, de modo que la lectura del dato depende de si se mira la cuota o el número absoluto. En un diciembre en el que Antena 3 lidera el mes con un 12,6%, la decimotercera 'La Voz' sirve como termómetro del consumo televisivo en general y del talent show en particular. En este zine lo dibujamos con un micrófono, un 14,2% y una pantalla de televisión: porque la última gran noche del concurso también se jugó en la curva de audiencia.",
+      ],
+      quote: '«La Voz cierra 2026 con su mejor cuota de temporada y su final menos vista: 14,2% y 1.105.000 espectadores.»',
+    },
+    en: {
+      title: "'La Voz' bows out on top with 14.2% and a season-high share — in its least-watched finale",
+      deck: "The 13th season closes on Friday the 18th with 1,105,000 viewers and a 3.2-point rise on Antena 3, but averages 12.4% and 993,000, the least-watched edition in its history; 'De Viernes' holds at 12.9% and 'Sueños de libertad' draws 133,000 more viewers in the afternoon.",
+      body: [
+        "The 'La Voz 2026' final aired on Antena 3 on Friday, December 18 and signed off as prime-time leader: 1,105,000 viewers and a 14.2% share, 3.2 points above the previous week and its best figure of the 13th season. The show started at 22:17 and ran for three hours and twenty minutes, into the early morning, with Carlos Martínez winning and Mika's first victory in Spain, according to FormulaTV. Even so, the night contained a contradiction: the season's best share arrived in its least-watched finale ever.",
+        "The season's arc explains the nuance. The 13 galas averaged 12.4% and 993,000 viewers, 1.1 points below the previous season and under a million for the first time, according to Kantar Media data reported by Vertele. It is the least-followed edition of a format that reached 5.45 million and 37.3% in its first final in 2012, when it aired on Telecinco; the 2025 finale stayed at 14.9% and 1,124,000. The show is still within Antena 3's December average (12.6%), enough to keep a format that has drifted far from its best nights.",
+        "Friday's competition also left numbers. Telecinco's 'De Viernes' held with 12.9% and 840,000 viewers, down one tenth, while 'First Dates' drew 1,106,000 and 10.3% — 1,000 more viewers in volume than the 'La Voz' final, though with a lower share. In the afternoon, 'Sueños de libertad' scored 1,238,000 and 14.2%, the same percentage as the finale and 133,000 viewers more, an advantage Atresmedia has now taken for a second year running. Elsewhere in prime time, 'Jurassic World' on Cuatro took 7.4% (539,000), La 1 stayed around 7% with 'El año en que naciste' and laSexta posted 5.4% with 'Equipo de investigación'. Antena 3 won the day with 13.4%.",
+        "The balance shows a healthy network and a format in transition: 'La Voz' remains the most-watched offer on Friday, but no longer wins by the old distance. Its lowest-rated finale coincides with a season-high share, so reading the figure depends on whether one looks at share or absolute viewers. In a December in which Antena 3 leads the month with 12.6%, the 13th 'La Voz' works as a thermometer for TV consumption in general and talent shows in particular. In this zine we draw it with a microphone, a 14.2% and a TV screen: because the contest's last big night was also decided on the ratings curve.",
+      ],
+      quote: '"La Voz closes 2026 with its best season share and its least-watched finale: 14.2% and 1,105,000 viewers."',
+    },
+  },
+  {
     slug: 'el-perro-andaluz-gh-vip-9-audiencias-diciembre',
     category: 'tv',
     motif: 'perro',
@@ -1714,6 +1808,13 @@ export const CULTURA_AGENDA: AgendaEvent[] = [
     url: 'https://www.ecartelera.com/noticias/shortlist-oscar-2027-la-bola-negra-84160/',
   },
   {
+    name: 'Sira · Atresplayer',
+    kanji: '針',
+    place: 'Atresplayer · España',
+    window: { es: '24 ENE 2027 · confirmado', en: 'JAN 24, 2027 · confirmed' },
+    url: 'https://www.eldiario.es/vertele/series/atresmedia-pone-fecha-estreno-sira-continuacion-el-tiempo-entre-costuras-adriana-ugarte_1_13748343.html',
+  },
+  {
     name: 'Benidorm Fest 2027 · Galas',
     kanji: '星',
     place: 'Benidorm · Palau d’Esports L’Illa',
@@ -1865,7 +1966,7 @@ export const CULTURA_AGENDA: AgendaEvent[] = [
 export const CULTURA_UI = {
   es: {
     nav: 'Cultura',
-    issue: 'Nº 10 · Diciembre 2026',
+    issue: 'Nº 11 · Diciembre 2026',
     price: 'Gratis · open source',
     heroKicker: 'HubPunk presenta',
     heroTitle: 'CULTURA',
@@ -1876,6 +1977,10 @@ export const CULTURA_UI = {
     heroCta2: 'La temporada',
     heroVertical: 'シネマ・ドラマ・テレビ',
     ticker: [
+      'Asecan 2026 · La luz de Fernando Franco triunfa en Sevilla',
+      'Una perra andaluza · tres Asecan, incluida serie de TV',
+      'La Voz 13 · final récord de temporada: 14,2% y 1.105.000',
+      'Sira · 24 ene en Atresplayer con Adriana Ugarte',
       '2026 · 1.134 estrenos, récord absoluto',
       'Doomsday · 101,3 M$ en su primer día internacional y 42% en RT',
       'El perro andaluz · 15,2% y 924.000 en su último jueves de 2026',
@@ -1950,7 +2055,7 @@ export const CULTURA_UI = {
   },
   en: {
     nav: 'Culture',
-    issue: 'No. 10 · December 2026',
+    issue: 'No. 11 · December 2026',
     price: 'Free · open source',
     heroKicker: 'HubPunk presents',
     heroTitle: 'CULTURE',
@@ -1961,6 +2066,10 @@ export const CULTURA_UI = {
     heroCta2: 'The season',
     heroVertical: 'シネマ・ドラマ・テレビ',
     ticker: [
+      'Asecan 2026 · La luz by Fernando Franco wins in Seville',
+      'Una perra andaluza · three Asecan, including TV series',
+      'La Voz 13 · season-record final: 14.2% and 1,105,000',
+      'Sira · Jan 24 on Atresplayer with Adriana Ugarte',
       '2026 · 1,134 releases, all-time record',
       'Doomsday · $101.3m on first international day, 42% on RT',
       'El perro andaluz · 15.2% and 924,000 on its last Thursday of 2026',

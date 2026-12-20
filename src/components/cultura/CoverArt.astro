@@ -1100,6 +1100,77 @@ const crowd = [62, 94, 126, 158, 190, 222, 254, 286, 318, 350];
     </g>
   )}
 
+  {motif === 'luz' && (
+    <g>
+      <polygon points="136,150 400,26 400,238" fill="#ffb703" opacity="0.36" />
+      <polygon points="136,150 400,84 400,196" fill="#fbf5e6" opacity="0.42" />
+      <polygon points="136,150 400,26 400,238" fill={`url(#ht-${uid})`} opacity="0.3" />
+      <circle cx="72" cy="106" r="28" fill="#1c1712" stroke="#1c1712" stroke-width="4" />
+      <circle cx="72" cy="106" r="18" fill="none" stroke="#fbf5e6" stroke-width="3" opacity="0.7" />
+      {[0, 60, 120, 180, 240, 300].map((a) => (
+        <circle cx={72 + Math.cos((a * Math.PI) / 180) * 19} cy={106 + Math.sin((a * Math.PI) / 180) * 19} r="4" fill="#fbf5e6" opacity="0.7" />
+      ))}
+      <rect x="44" y="140" width="76" height="52" rx="6" fill="#1c1712" />
+      <rect x="54" y="150" width="34" height="12" fill="#e8402a" />
+      <rect x="54" y="168" width="22" height="6" fill="#fbf5e6" opacity="0.6" />
+      <rect x="116" y="150" width="22" height="30" fill="#ffb703" stroke="#1c1712" stroke-width="4" />
+      <path d="M52 192 L28 228 M112 192 L136 228 M82 192 L82 230" stroke="#1c1712" stroke-width="7" stroke-linecap="round" />
+      <circle cx="252" cy="120" r="17" fill="#1c1712" />
+      <path d="M226 196 C228 158 240 142 252 142 C264 142 276 158 278 196 Z" fill="#1c1712" />
+      <path d="M244 144 L260 144 L257 156 L247 156 Z" fill="#fbf5e6" />
+      <rect x="168" y="200" width="204" height="34" fill="#1c1712" />
+      {[180, 206, 232, 258, 284, 310, 336].map((x) => (
+        <rect x={x} y="205" width="8" height="6" fill="#fbf5e6" opacity="0.7" />
+      ))}
+      {[0, 1, 2].map((i) => (
+        <rect x={172 + i * 68} y="216" width="56" height="12" fill={['#ffb703', '#e8402a', '#2b44ff'][i]} />
+      ))}
+      <path d="M330 46 l5 12 l12 5 l-12 5 l-5 12 l-5 -12 l-12 -5 l12 -5 Z" fill="#ffb703" stroke="#1c1712" stroke-width="3" />
+      <path d="M290 92 l4 9 l9 4 l-9 4 l-4 9 l-4 -9 l-9 -4 l9 -4 Z" fill="#ff2e88" stroke="#1c1712" stroke-width="2.5" />
+      <text x="24" y="46" font-family="'Zen Kaku Gothic New', sans-serif" font-weight="900" font-size="26" fill="#1c1712">光</text>
+    </g>
+  )}
+
+  {motif === 'voz' && (
+    <g>
+      <polygon points="40,0 130,0 112,196 20,196" fill="#2b44ff" opacity="0.18" />
+      <polygon points="268,0 356,0 380,196 290,196" fill="#ff2e88" opacity="0.18" />
+      <polygon points="150,0 248,0 232,196 168,196" fill="#ffb703" opacity="0.28" />
+      <rect x="0" y="196" width="400" height="54" fill="#1c1712" opacity="0.15" />
+      <circle cx="176" cy="116" r="76" fill="#2b44ff" opacity="0.16" />
+      <circle cx="176" cy="116" r="88" fill="none" stroke="#1c1712" stroke-width="3" stroke-dasharray="8 7" opacity="0.45" />
+      {[0, 1, 2].map((i) => (
+        <path
+          d={`M${284 + i * 20} 76 C${310 + i * 20} 100 ${310 + i * 20} 138 ${284 + i * 20} 162`}
+          fill="none"
+          stroke={['#1c1712', '#e8402a', '#1c1712'][i]}
+          stroke-width="5"
+          opacity={0.8 - i * 0.18}
+        />
+      ))}
+      <g transform="rotate(18 176 122)">
+        <rect x="146" y="78" width="60" height="88" rx="30" fill="#1c1712" stroke="#1c1712" stroke-width="5" />
+        <rect x="146" y="78" width="60" height="88" rx="30" fill={`url(#htw-${uid})`} opacity="0.45" />
+        <path d="M156 106 L196 106 M156 124 L196 124 M158 142 L194 142" stroke="#fbf5e6" stroke-width="3" opacity="0.6" />
+        <rect x="154" y="162" width="44" height="12" rx="6" fill="#e8402a" stroke="#1c1712" stroke-width="3" />
+        <path d="M176 174 L176 208" stroke="#1c1712" stroke-width="8" />
+        <path d="M144 208 L208 208" stroke="#1c1712" stroke-width="8" stroke-linecap="round" />
+      </g>
+      <g transform="rotate(-6 334 54)">
+        <rect x="292" y="28" width="84" height="48" rx="8" fill="#e8402a" stroke="#1c1712" stroke-width="4" />
+        <text x="334" y="62" text-anchor="middle" font-family="'Archivo Black', sans-serif" font-size="28" fill="#fbf5e6">13</text>
+      </g>
+      {[48, 92, 136, 180, 224, 268, 312, 356].map((x, i) => (
+        <g key={x}>
+          <circle cx={x} cy={202 + (i % 2) * 8} r="11" fill="#1c1712" opacity="0.75" />
+          <path d={`M${x - 15} ${226 + (i % 2) * 6} C${x - 14} ${212 + (i % 2) * 6} ${x + 14} ${212 + (i % 2) * 6} ${x + 15} ${226 + (i % 2) * 6} Z`} fill="#1c1712" opacity="0.75" />
+        </g>
+      ))}
+      <path d="M120 42 l4 10 l10 4 l-10 4 l-4 10 l-4 -10 l-10 -4 l10 -4 Z" fill="#ffb703" stroke="#1c1712" stroke-width="2.5" />
+      <text x="24" y="46" font-family="'Zen Kaku Gothic New', sans-serif" font-weight="900" font-size="26" fill="#1c1712">声</text>
+    </g>
+  )}
+
   <g transform="translate(324,166) scale(0.3)">
     <MangaKid uid={`stamp-${uid}`} />
   </g>
