@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-21",
+  "quote": {
+    "es": "Nada es demasiado maravilloso para ser verdad, si es conforme a las leyes de la naturaleza; y en estas cosas, el experimento es la mejor prueba de esa conformidad.",
+    "en": "Nothing is too wonderful to be true, if it be consistent with the laws of nature; and in such things as these, experiment is the best test of such consistency.",
+    "author": "Michael Faraday",
+    "source": "https://en.wikiquote.org/wiki/Michael_Faraday"
+  },
+  "events": [
+    {
+      "year": 1898,
+      "es": "Marie Skłodowska-Curie y Pierre Curie descubren el radio el 21 de diciembre de 1898 a partir de una muestra de pechblenda de Jáchymov; anuncian el hallazgo a la Academia de Ciencias de Francia el 26 de diciembre.",
+      "en": "Marie Skłodowska-Curie and Pierre Curie discover radium on 21 December 1898 from a pitchblende sample from Jáchymov; they announce the finding to the French Academy of Sciences on 26 December.",
+      "source": "https://en.wikipedia.org/wiki/Radium"
+    },
+    {
+      "year": 1966,
+      "es": "La sonda soviética Luna 13 despega rumbo a la Luna el 21 de diciembre de 1966; aluniza el 24 de diciembre en el Oceanus Procellarum, tercera nave en posarse con éxito en la superficie lunar, y transmite panorámicas y datos del regolito.",
+      "en": "The Soviet probe Luna 13 lifts off for the Moon on 21 December 1966; it soft-lands on 24 December in Oceanus Procellarum, the third spacecraft to land successfully on the lunar surface, and transmits panoramas and regolith data.",
+      "source": "https://en.wikipedia.org/wiki/Luna_13"
+    },
+    {
+      "year": 1968,
+      "es": "Despega el Apolo 8 con Frank Borman, Jim Lovell y William Anders: primera nave tripulada en salir de la esfera de influencia gravitatoria de la Tierra, primer vuelo humano que alcanza la Luna y primer lanzamiento tripulado del Saturn V.",
+      "en": "Apollo 8 lifts off with Frank Borman, Jim Lovell and William Anders: the first crewed spacecraft to leave Earth's gravitational sphere of influence, the first human flight to reach the Moon and the first crewed launch of the Saturn V.",
+      "source": "https://en.wikipedia.org/wiki/Apollo_8"
+    },
+    {
+      "year": 2015,
+      "es": "El 21 de diciembre de 2015 (hora local de Florida) el Falcon 9 vuelo 20 de SpaceX pone en órbita once satélites Orbcomm-OG2 y recupera su primera etapa en tierra: primera vez que la primera etapa de un cohete orbital aterriza en vertical con éxito.",
+      "en": "On 21 December 2015 (Florida local time) SpaceX's Falcon 9 flight 20 puts eleven Orbcomm-OG2 satellites into orbit and recovers its first stage on land: the first time the first stage of an orbital rocket made a successful vertical landing.",
+      "source": "https://en.wikipedia.org/wiki/Falcon_9_flight_20"
+    },
+    {
+      "year": 2020,
+      "es": "Júpiter y Saturno protagonizan el 21 de diciembre de 2020 la gran conjunción más cercana desde 1623: los dos planetas se separan apenas seis minutos de arco en el cielo.",
+      "en": "On 21 December 2020 Jupiter and Saturn stage the closest great conjunction since 1623: the two planets are separated by just six arcminutes in the sky.",
+      "source": "https://en.wikipedia.org/wiki/Great_conjunction"
+    }
+  ],
+  "comic": {
+    "es": [
+      "/images/comic/2026-12-21-es-1.png",
+      "/images/comic/2026-12-21-es-2.png",
+      "/images/comic/2026-12-21-es-3.png"
+    ],
+    "en": [
+      "/images/comic/2026-12-21-en-1.png",
+      "/images/comic/2026-12-21-en-2.png",
+      "/images/comic/2026-12-21-en-3.png"
+    ],
+    "altEs": "Viñeta de tres paneles en el laboratorio del AIT: El Director, con su taza de café, pregunta «¿Cómo va el proyecto solar?» y Dr. Punkarra responde «Falta sol.»; en el segundo, El Director señala una lámpara de escritorio y pregunta «¿Y si usamos una lámpara?», y Punkarra contesta «No es lo mismo.»; en el tercero, El Director, levantando la taza, sentencia «¡Estupendo! Patentemos el sol.» y Punkarra, con la lámpara en la mano, replica «Es una lámpara.»",
+    "altEn": "Three-panel strip in the AIT laboratory: the Director, coffee mug in hand, asks \"How's the solar project going?\" and Dr. Punkarra replies \"We're short on sun.\"; in the second, the Director points at a desk lamp and asks \"What about a lamp?\", and Punkarra answers \"That's not the same.\"; in the third, the Director, raising his mug, rules \"Great! Let's patent the sun.\" and Punkarra, holding the lamp, replies \"It's a lamp.\""
+  },
+  "comicCultura": {
+    "es": [
+      "/images/comic-cultura/2026-12-21-es-1.png",
+      "/images/comic-cultura/2026-12-21-es-2.png",
+      "/images/comic-cultura/2026-12-21-es-3.png"
+    ],
+    "en": [
+      "/images/comic-cultura/2026-12-21-en-1.png",
+      "/images/comic-cultura/2026-12-21-en-2.png",
+      "/images/comic-cultura/2026-12-21-en-3.png"
+    ],
+    "altEs": "Tira de tres paneles en una tienda de discos: IndiXoXo, enseñando un vinilo, le dice a HombrePlaneta «EL VENDEDOR ME RECOMENDÓ ESTO.»; él, con los brazos cruzados y media sonrisa, responde «LOS PLANETAS. ALCALÁ NORTE. VINILO.»; ella, con un facepalm y un corazoncito flotando, sentencia «QUÉ LISTA MÁS CORTA.»",
+    "altEn": "Three-panel strip in a record shop: IndiXoXo, showing a vinyl record, tells HombrePlaneta \"THE SHOP CLERK PICKED THIS.\"; he, arms crossed with a half-smile, answers \"LOS PLANETAS. ALCALÁ NORTE. VINYL.\"; she, facepalm with a little heart floating, declares \"WHAT A SHORT LIST.\""
+  }
+}
