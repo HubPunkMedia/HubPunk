@@ -36,6 +36,92 @@ export const CULTURA_CATEGORY_META: Record<
 
 export const CULTURA_ARTICLES: CulturaArticle[] = [
   {
+    slug: 'premios-forque-2026-la-bola-negra-el-castillo-bardem',
+    category: 'cine',
+    motif: 'forque',
+    kanji: '賞',
+    date: '2026-12-21',
+    sources: [
+      {
+        title: "El País — 'La bola negra', la serie 'El castillo' y Javier Bardem y Victoria Luengo triunfan en los premios Forqué 2026",
+        url: 'https://elpais.com/cultura/cine/2026-12-19/la-bola-negra-la-serie-el-castillo-y-javier-bardem-y-victoria-luengo-triunfan-en-los-premios-forque-2026.html',
+      },
+      {
+        title: "eCartelera — 'La bola negra' gana el Forqué a mejor película, pero 'El ser querido' se lleva los premios de interpretación",
+        url: 'https://www.ecartelera.com/noticias/premios-forque-2026-lista-ganadores-84166/',
+      },
+      {
+        title: "Vertele / elDiario.es — 'El castillo', Raúl Arévalo y Carmen Machi triunfan entre las series de los Premios Forqué 2026",
+        url: 'https://www.eldiario.es/vertele/series/castillo-raul-arevalo-carmen-machi-triunfan-noche-dorada-movistar-plus-premios-forque_1_13749129.html',
+      },
+    ],
+    es: {
+      title: "'La bola negra' gana el Forqué a mejor película y 'El ser querido' se lleva la interpretación",
+      deck: "La 32ª edición de los premios de EGEDA, celebrada el sábado 19 en Madrid, corona a Los Javis en ficción, a 'El castillo' en series y a Javier Bardem y Victoria Luengo como mejores intérpretes; Carmen Machi y Raúl Arévalo triunfan en televisión y Movistar Plus+ suma seis galardones.",
+      body: [
+        "La 32ª edición de los Premios José María Forqué se celebró el sábado 19 de diciembre en el Palacio Municipal de Congresos de Madrid (IFEMA) con Gorka Otxoa y Rocío Muñoz como presentadores, y despachó premios y discursos en una hora y cuarenta minutos. La gala, organizada por EGEDA, la entidad de gestión de los productores, coronó a 'La bola negra' como mejor largometraje de ficción: la película de Javier Calvo y Javier Ambrossi llegaba con cinco candidaturas y solo convirtió esa. Calvo dedicó el premio al productor Enrique Lavigne —«Si el cine es un salto de fe, los productores son los primeros que tienen que confiar en nosotros»— y Ambrossi agradeció a Movistar Plus que apostara por el proyecto cuando «no tenía ni siquiera guion».",
+        "Los premios de interpretación en cine fueron para 'El ser querido', de Rodrigo Sorogoyen, que se llevó los dos: Javier Bardem y Victoria Luengo. Bardem, que dedicó el galardón a Sorogoyen y celebró el debut de Guitarricadelafuente, sumó su segundo Forqué después del de 'El buen patrón'; Luengo se impuso a Penélope Cruz y Lola Dueñas (las dos por 'La bola negra') y a Carmen Maura por 'Calle Málaga'. En el resto del palmarés, 'Moscas', del mexicano Fernando Eimbcke, fue mejor película latinoamericana; 'La violinista', de Raúl García y Ervin Han, mejor animación; 'Carlos Saura. Ese niño de la fotografía', de Anna Saura, mejor documental; 'Pioneras: Solo querían jugar', de Marta Díaz de Lope Díaz, cine y educación en valores; e 'In memoriam', de Teresa Bellón y César F. Calvillo, mejor cortometraje. La Medalla de Oro de EGEDA fue para el productor César Benítez.",
+        "En televisión la gran ganadora fue 'El castillo', de Isabel Peña, Eduardo Villanueva y Elena Martín Gimeno, que se llevó mejor serie de ficción y mejor interpretación masculina para Raúl Arévalo, quien dedicó el premio a Manolo Solo: «Fue mi amigo y uno de los mejores actores, siempre le quise y siempre le querré. Va por Manolo». Carmen Machi, mejor actriz de serie por la segunda temporada de 'Celeste', también se acordó del intérprete fallecido en julio. Entre cine y televisión, las producciones de Movistar Plus+ sumaron seis galardones y se hicieron con todas las categorías principales, ya que 'La bola negra', 'El ser querido', 'El castillo' y 'Celeste' forman parte de la plataforma.",
+        "Los Forqué son la antesala de los Goya que se entregarán el 6 de febrero de 2027 en el Navarra Arena de Pamplona con Carmen Machi como presentadora, y la carrera queda clara: 'La bola negra' parte con 20 nominaciones —récord igualado con 'El buen patrón'— y 'El ser querido' con 14, entre ellas las de Bardem y Luengo. El propio Belinchón recuerda que los premios de los productores suelen señalar el camino, aunque no siempre aciertan: en 2024 ganó aquí 'El 47' y luego el Goya fue 'ex aequo' con 'La infiltrada'. En este zine lo dibujamos con un trofeo, una bola negra y un castillo de juguete: porque la temporada de premios ya tiene su primera noche resuelta.",
+      ],
+      quote: "«'La bola negra' gana el Forqué a mejor película en una noche dorada para Movistar Plus+; 'El castillo', Bardem y Luengo mandan en el resto.»",
+    },
+    en: {
+      title: "'La bola negra' wins the Forqué for Best Film as 'El ser querido' sweeps the acting prizes",
+      deck: "The 32nd EGEDA awards, held on Saturday the 19th in Madrid, crown Los Javis in film, 'El castillo' in series and Javier Bardem and Victoria Luengo as best lead performers; Carmen Machi and Raúl Arévalo win on television and Movistar Plus+ takes six trophies.",
+      body: [
+        "The 32nd José María Forqué Awards were held on Saturday, December 19 at Madrid's Palacio Municipal de Congresos (IFEMA) with Gorka Otxoa and Rocío Muñoz hosting, and got through prizes and speeches in one hour and forty minutes. The ceremony, organised by producers' rights body EGEDA, crowned 'La bola negra' as best fiction feature: Javier Calvo and Javier Ambrossi's film arrived with five nominations and converted only that one. Calvo dedicated the prize to producer Enrique Lavigne —\u201cIf cinema is a leap of faith, producers are the first who have to trust us\u201d— and Ambrossi thanked Movistar Plus for backing the project when it \u201cdidn't even have a script\u201d.",
+        "The film acting prizes went to 'El ser querido', by Rodrigo Sorogoyen, which took both: Javier Bardem and Victoria Luengo. Bardem, who dedicated the award to Sorogoyen and praised Guitarricadelafuente's debut, claimed his second Forqué after 'El buen patrón'; Luengo beat Penélope Cruz and Lola Dueñas (both for 'La bola negra') and Carmen Maura for 'Calle Málaga'. Elsewhere on the palmarés, 'Moscas', by Mexico's Fernando Eimbcke, won best Latin American film; 'La violinista', by Raúl García and Ervin Han, best animation; 'Carlos Saura. Ese niño de la fotografía', by Anna Saura, best documentary; 'Pioneras: Solo querían jugar', by Marta Díaz de Lope Díaz, film and education in values; and 'In memoriam', by Teresa Bellón and César F. Calvillo, best short. EGEDA's Gold Medal went to producer César Benítez.",
+        "On television the big winner was 'El castillo', by Isabel Peña, Eduardo Villanueva and Elena Martín Gimeno, which took best fiction series and best lead actor for Raúl Arévalo, who dedicated the prize to Manolo Solo: \u201cHe was my friend and one of the best actors, I always loved him and always will. This is for Manolo.\u201d Carmen Machi, best actress in a series for season two of 'Celeste', also remembered the actor, who died in July. Across film and television, Movistar Plus+ productions collected six trophies and swept every main category, since 'La bola negra', 'El ser querido', 'El castillo' and 'Celeste' all belong to the platform.",
+        "The Forqués are the warm-up for the Goyas, to be handed out on February 6, 2027 at Pamplona's Navarra Arena with Carmen Machi hosting, and the race is clear: 'La bola negra' starts with 20 nominations — a record shared with 'El buen patrón' — and 'El ser querido' with 14, including those for Bardem and Luengo. El País notes that the producers' awards usually point the way, though they do not always get it right: in 2024 'El 47' won here before the Goya went ex aequo to 'El 47' and 'La infiltrada'. In this zine we draw it with a trophy, a black ball and a toy castle: because awards season already has its first big night settled.",
+      ],
+      quote: "'La bola negra' wins the Forqué for Best Film on a golden night for Movistar Plus+; 'El castillo', Bardem and Luengo rule the rest.",
+    },
+  },
+  {
+    slug: 'juego-de-pelotas-audiencias-sabado-19-diciembre',
+    category: 'tv',
+    motif: 'pelotas',
+    kanji: '球',
+    date: '2026-12-21',
+    sources: [
+      {
+        title: "Vertele / elDiario.es — Audiencias TV sábado 19 de diciembre: 'Juego de pelotas' (9,5%) lidera el prime time a la baja y 'Jurassic World' (10,4%) da un zarpazo a la sobremesa de Cuatro",
+        url: 'https://www.eldiario.es/vertele/audiencias-tv/sabado-19-diciembre-2026-juego-de-pelotas-lidera-prime-time-baja-jurassic-world-cuatro_1_13749275.html',
+      },
+      {
+        title: "Atresmedia — Antena 3 gana el sábado con A3N como lo más visto y reina en Prime Time con 'Juego de pelotas', líder y lo más visto de la noche",
+        url: 'https://www.atresmedia.com/prensa/audiencias/antena-3-gana-sabado-a3n-como-mas-visto-reina-prime-time-juego-pelotas-lider-mas-visto-noche_202612206b27adc2187d0d4959bbf3a9.html',
+      },
+      {
+        title: "Las Provincias — Ni cine ni La Séptima: este fue el programa más visto del sábado en televisión",
+        url: 'https://www.lasprovincias.es/culturas/tv/audeincia-television-sabado-20261220123216-nt.html',
+      },
+    ],
+    es: {
+      title: "'Juego de pelotas' lidera un sábado sin nadie por encima del 10% y Telecinco se queda en un 6,4%",
+      deck: "El concurso de Antena 3 firma un 9,5% y 938.000 espectadores, solo 2.000 más que el Barcelona-Real Sociedad en pago, en una noche en la que 'Malas lenguas noche' cae a su peor dato desde septiembre y 'Jurassic World' da a Cuatro un 10,4% en la sobremesa.",
+      body: [
+        "El sábado 19 de diciembre ninguna oferta televisiva de prime time alcanzó el millón de espectadores y, lo más raro, ninguna llegó al 10% de cuota. El programa más competitivo fue 'Juego de pelotas' (Antena 3, presentado por Patricia Conde y David Fernández), que firmó un 9,5% y 938.000 espectadores: cede 1,3 puntos y 113.000 seguidores respecto a la semana anterior, pierde audiencia por tercera semana consecutiva y aun así conserva el liderazgo. Su margen fue mínimo: el partido de Liga entre el Barcelona y la Real Sociedad en LaLiga TV por Movistar Plus+ reunió un 9% y 936.000 espectadores, apenas 2.000 menos, según los datos de Barlovento Comunicación recogidos por Las Provincias.",
+        "El resto de la noche también fue de baja asistencia. 'Malas lenguas noche' (La 1), con Jesús Cintora, promedió un 7,6% y 530.000 espectadores, su peor dato desde el 19 de septiembre. El 'Cine 5 estrellas' de Telecinco ('Cualquiera menos tu') anotó un 8,6% y 836.000; 'El Blockbuster: 65' en Cuatro, un 6,8% y 676.000, después de 'Lo sabe no lo sabe' (4,5% y 472.000); y 'laSexta Xplica' se quedó en un 5,8% y 419.000. La 2 emitió la gala de los 32 premios Forqué, que reunió a un discreto 3,5% y 356.000 espectadores.",
+        "La sobremesa tuvo más vida. 'Jurassic World: El reino caído' dio a Cuatro un 10,4% y 923.000 espectadores, segunda opción de la franja solo por detrás del 'Multicine' de Antena 3 ('La verdad sobre mi padre', 13,4% y 1.196.000). En la tarde de Telecinco, 'Fiesta' firmó un 6,9% y 604.000, uno de sus peores datos de la temporada, mientras 'La Roca' en laSexta se quedó en un 3,6% y 311.000. Por cadenas, Antena 3 ganó el día con un 11%, seguida de La 1 (9,6%), las autonómicas de la FORTA (7,9%), Cuatro (7,2%), Telecinco (6,4%), laSexta (4,9%), La Séptima (2,5%) y La 2 (2,5%).",
+        "Lo más visto de toda la televisión fue el informativo: 'Antena 3 Noticias 1' marcó un 20,4% y 1.774.000 espectadores. El minuto de oro llegó a las 14:57 con 'La ruleta de la suerte' (1.993.930 espectadores y 23,7%), que además fue el espacio más visto del día con un 17,4% y 1.209.000 de media. Antena 3 se impuso también en el prime time con un 9,6% de media, y en el acumulado del mes lidera con un 12,5%, por delante de La 1 (11,3%) y Telecinco (8,1%). En este zine lo dibujamos con dos pelotas, un mando y una gráfica que baja: porque el sábado también se jugó en la curva de audiencia.",
+      ],
+      quote: "«'Juego de pelotas' gana la noche con un 9,5% y 938.000 espectadores: nadie más llega al 10% y Telecinco cae a un 6,4%.»",
+    },
+    en: {
+      title: "'Juego de pelotas' tops a Saturday with nothing above 10% as Telecinco falls to 6.4%",
+      deck: "The Antena 3 quiz takes 9.5% and 938,000 viewers, just 2,000 more than Barcelona–Real Sociedad on pay TV, on a night when 'Malas lenguas noche' hits its worst figure since September and 'Jurassic World' gives Cuatro 10.4% in the afternoon.",
+      body: [
+        "On Saturday, December 19 no prime-time television offer reached one million viewers and, more unusually, none reached a 10% share. The most competitive show was 'Juego de pelotas' (Antena 3, hosted by Patricia Conde and David Fernández), which scored 9.5% and 938,000 viewers: down 1.3 points and 113,000 viewers on the previous week, its third consecutive weekly fall, yet still in front. Its margin was tiny: Barcelona's La Liga match against Real Sociedad on LaLiga TV via Movistar Plus+ drew 9% and 936,000 viewers, only 2,000 fewer, according to Barlovento Comunicación data reported by Las Provincias.",
+        "The rest of the night was just as quiet. 'Malas lenguas noche' (La 1), with Jesús Cintora, averaged 7.6% and 530,000 viewers, its worst figure since September 19. Telecinco's 'Cine 5 estrellas' ('Cualquiera menos tu') took 8.6% and 836,000; 'El Blockbuster: 65' on Cuatro took 6.8% and 676,000, after 'Lo sabe no lo sabe' (4.5% and 472,000); and 'laSexta Xplica' stayed at 5.8% and 419,000. La 2 aired the 32nd Forqué Awards gala, which pulled a discreet 3.5% and 356,000 viewers.",
+        "The afternoon had more life. 'Jurassic World: Fallen Kingdom' gave Cuatro 10.4% and 923,000 viewers, second in its slot behind Antena 3's 'Multicine' ('La verdad sobre mi padre', 13.4% and 1,196,000). In Telecinco's afternoon, 'Fiesta' signed 6.9% and 604,000, one of its worst figures of the season, while 'La Roca' on laSexta stayed at 3.6% and 311,000. By network, Antena 3 won the day with 11%, ahead of La 1 (9.6%), FORTA regional channels (7.9%), Cuatro (7.2%), Telecinco (6.4%), laSexta (4.9%), La Séptima (2.5%) and La 2 (2.5%).",
+        "The most-watched show on all of television was the news: 'Antena 3 Noticias 1' scored 20.4% and 1,774,000 viewers. The golden minute came at 14:57 with 'La ruleta de la suerte' (1,993,930 viewers and 23.7%), also the day's most-watched show with 17.4% and 1,209,000 on average. Antena 3 also led prime time with a 9.6% average, and in the monthly cumulative it leads with 12.5%, ahead of La 1 (11.3%) and Telecinco (8.1%). In this zine we draw it with two balls, a remote control and a falling chart: because Saturday was also decided on the ratings curve.",
+      ],
+      quote: "'Juego de pelotas' wins the night with 9.5% and 938,000 viewers: nothing else reaches 10% and Telecinco drops to 6.4%.",
+    },
+  },
+  {
     slug: 'asecan-2026-la-luz-fernando-franco-sevilla',
     category: 'cine',
     motif: 'luz',
@@ -1506,7 +1592,7 @@ export const CULTURA_ARTICLES: CulturaArticle[] = [
     category: 'cine',
     motif: 'bola',
     kanji: 'クロダマ',
-    date: '2026-12-19',
+    date: '2026-12-21',
     sources: [
       { title: 'La bola negra (película) — Wikipedia', url: 'https://es.wikipedia.org/wiki/La_bola_negra_(pel%C3%ADcula)' },
       { title: 'Los Javis desvelan qué dijo Almodóvar al leer el guion — Elle España', url: 'https://www.elle.com/es/living/ocio-cultura/a73880888/javis-pedro-almodovar-la-bola-negra/' },
@@ -1515,6 +1601,7 @@ export const CULTURA_ARTICLES: CulturaArticle[] = [
       { title: 'Shortlist Óscar 2027: La bola negra pasa en cinco categorías — eCartelera', url: 'https://www.ecartelera.com/noticias/shortlist-oscar-2027-la-bola-negra-84160/' },
       { title: "El Confidencial — Juan Antonio Bayona reacciona a que 'La bola negra' haya adelantado a 'Lo imposible' en la taquilla histórica: «Me alegro de que me superen»", url: 'https://www.elconfidencial.com/cultura/cine/2026-12-19/juan-antonio-bayona-la-bola-negra-supera-1qrt_4487395/' },
       { title: "Merca2 — Los cines de España se abrazan al doble estreno de 'Avengers' y 'Dune 3' para batir su récord de taquilla", url: 'https://www.merca2.es/2026/12/18/avengers-dune-cine-taquilla-2580537/' },
+      { title: "El País — 'La bola negra', la serie 'El castillo' y Javier Bardem y Victoria Luengo triunfan en los premios Forqué 2026", url: 'https://elpais.com/cultura/cine/2026-12-19/la-bola-negra-la-serie-el-castillo-y-javier-bardem-y-victoria-luengo-triunfan-en-los-premios-forque-2026.html' },
     ],
     es: {
       title: 'La bola negra: Lorca inacabado, tres épocas y un siglo de deseo',
@@ -1523,7 +1610,7 @@ export const CULTURA_ARTICLES: CulturaArticle[] = [
         'Federico García Lorca dejó inacabada La bola negra, un proyecto teatral que nunca llegó a estrenarse. Ochenta y tantos años después, Javier Ambrossi y Javier Calvo lo han terminado por él: su segundo largometraje como directores toma ese título y esa deuda y los convierte en una película de tres historias ambientadas en 1932, 1937 y 2017, tres hombres y un mismo país aprendiendo, a golpes, cuánto cuesta ser uno mismo.',
         'La estructura es la tesis: cortar un siglo en tres tajadas y dejar que el eco entre ellas haga el trabajo. La España que ensayaba la libertad, la España que la fusiló y la España que la volvió a nombrar no se explican con voz en off; se riman. Por eso la película funciona como memoria histórica sin ponerse el uniforme de la memoria histórica: es deseo, es miedo y es una canción.',
         'El reparto musical es parte del guion: Guitarricadelafuente actúa y firma La nieve junto a Lucas Durán y Raül Refree, que también compone la banda sonora. Esa doble presencia —cuerpo y canción— le ha dado a la película dos de sus siete nominaciones a los Globos de Oro, algo que casi nunca ocurre: que el mismo título compita por interpretar y por sonar.',
-        'En mayo, Cannes le dio el premio de dirección, compartido con Pawel Pawlikowski; en septiembre, la Academia española la eligió para el Oscar internacional; en diciembre, los Globos la colocaron en drama y en habla no inglesa a la vez. El 15 de diciembre llegaron dos golpes el mismo día: la Academia española la nominó 20 veces a los Goya 2027 —récord igualado con El buen patrón— y la shortlist del Oscar la dejó pasar en cinco categorías, entre ellas mejor película internacional, fotografía, banda sonora y canción original por La nieve, solo por detrás de las siete de La Odisea de Nolan. Se une así a los 11 Critics Choice del 4 de diciembre. Movistar Plus+ la estrenará en España el 1 de enero de 2027 y Netflix se ha quedado los derechos internacionales. Además, la película ha superado a Lo imposible y ya es la segunda película española más taquillera de la historia, solo por detrás de Ocho apellidos vascos, con unos 41,4 millones de euros acumulados, según El Confidencial y Merca2. Juan Antonio Bayona, cuyo Lo imposible había mantenido esa posición, celebró el sorpasso en La revuelta: «Está arrasando, lo van a conseguir. Me alegro de que me superen». Lorca escribió sobre una bola negra que nadie sabía qué era. La película responde: era todo lo que este país no se atrevió a decir durante un siglo.',
+        'En mayo, Cannes le dio el premio de dirección, compartido con Pawel Pawlikowski; en septiembre, la Academia española la eligió para el Oscar internacional; en diciembre, los Globos la colocaron en drama y en habla no inglesa a la vez. El 15 de diciembre llegaron dos golpes el mismo día: la Academia española la nominó 20 veces a los Goya 2027 —récord igualado con El buen patrón— y la shortlist del Oscar la dejó pasar en cinco categorías, entre ellas mejor película internacional, fotografía, banda sonora y canción original por La nieve, solo por detrás de las siete de La Odisea de Nolan. Se une así a los 11 Critics Choice del 4 de diciembre. Movistar Plus+ la estrenará en España el 1 de enero de 2027 y Netflix se ha quedado los derechos internacionales. Además, la película ha superado a Lo imposible y ya es la segunda película española más taquillera de la historia, solo por detrás de Ocho apellidos vascos, con unos 41,4 millones de euros acumulados, según El Confidencial y Merca2. Juan Antonio Bayona, cuyo Lo imposible había mantenido esa posición, celebró el sorpasso en La revuelta: «Está arrasando, lo van a conseguir. Me alegro de que me superen». El sábado 19 de diciembre cerró la temporada de premios con el Forqué a mejor largometraje de ficción en su 32ª edición, único galardón de sus cinco candidaturas, en una gala en la que Javier Bardem y Victoria Luengo ganaron interpretación por «El ser querido» y «El castillo» se impuso en series. Lorca escribió sobre una bola negra que nadie sabía qué era. La película responde: era todo lo que este país no se atrevió a decir durante un siglo.',
       ],
       quote: 'Tres épocas —1932, 1937 y 2017— y una misma pregunta: cuánto cuesta ser uno mismo.',
     },
@@ -1534,7 +1621,7 @@ export const CULTURA_ARTICLES: CulturaArticle[] = [
         'Federico García Lorca left La bola negra unfinished, a theatre project that never reached a stage. Eighty-odd years later, Javier Ambrossi and Javier Calvo have finished it for him: their second feature as directors takes that title and that debt and turns them into a film of three stories set in 1932, 1937 and 2017 \u2014 three men and one country learning, the hard way, what it costs to be yourself.',
         'The structure is the thesis: cut a century into three slices and let the echo between them do the work. The Spain rehearsing freedom, the Spain that shot it and the Spain that named it again are not explained by voice-over; they rhyme. That is why the film works as historical memory without putting on historical memory\u2019s uniform: it is desire, it is fear and it is a song.',
         'The musical cast is part of the screenplay: Guitarricadelafuente acts and signs La nieve with Lucas Durán and Raül Refree, who also composes the score. That double presence \u2014 body and song \u2014 has earned the film two of its seven Golden Globe nominations, something that almost never happens: the same title competing for performing and for sounding.',
-        'In May, Cannes gave it the directing prize, shared with Pawel Pawlikowski; in September, the Spanish Academy chose it for the international Oscar; in December, the Globes placed it in drama and non-English language at once. On December 15 two blows landed on the same day: the Spanish Academy nominated it 20 times for the 2027 Goyas \u2014 a record tied with El buen patrón \u2014 and the Oscar shortlist advanced it in five categories, including best international film, cinematography, score and original song for La nieve, behind only the seven for Nolan\u2019s La Odisea. It thus joins the 11 Critics Choice nods of December 4. Movistar Plus+ will release it in Spain on January 1, 2027, and Netflix has taken the international rights. The film has also overtaken Lo imposible as the second highest-grossing Spanish film of all time, behind only Ocho apellidos vascos, with some \u20ac41.4 million to date, according to El Confidencial and Merca2. Juan Antonio Bayona, whose Lo imposible had held that spot, welcomed the overtaking on La revuelta: \u201cIt\u2019s sweeping everything, they\u2019re going to do it. I\u2019m glad they overtake me.\u201d Lorca wrote about a black ball nobody knew what it was. The film answers: it was everything this country did not dare to say for a century.',
+        'In May, Cannes gave it the directing prize, shared with Pawel Pawlikowski; in September, the Spanish Academy chose it for the international Oscar; in December, the Globes placed it in drama and non-English language at once. On December 15 two blows landed on the same day: the Spanish Academy nominated it 20 times for the 2027 Goyas \u2014 a record tied with El buen patrón \u2014 and the Oscar shortlist advanced it in five categories, including best international film, cinematography, score and original song for La nieve, behind only the seven for Nolan\u2019s La Odisea. It thus joins the 11 Critics Choice nods of December 4. Movistar Plus+ will release it in Spain on January 1, 2027, and Netflix has taken the international rights. The film has also overtaken Lo imposible as the second highest-grossing Spanish film of all time, behind only Ocho apellidos vascos, with some \u20ac41.4 million to date, according to El Confidencial and Merca2. Juan Antonio Bayona, whose Lo imposible had held that spot, welcomed the overtaking on La revuelta: \u201cIt\u2019s sweeping everything, they\u2019re going to do it. I\u2019m glad they overtake me.\u201d On Saturday, December 19 it closed the awards season with the Forqué for best fiction feature at its 32nd edition \u2014 its only win from five nominations \u2014 at a gala where Javier Bardem and Victoria Luengo took the acting prizes for \u201cEl ser querido\u201d and \u201cEl castillo\u201d won the series categories. Lorca wrote about a black ball nobody knew what it was. The film answers: it was everything this country did not dare to say for a century.',
       ],
       quote: 'Three eras \u2014 1932, 1937 and 2017 \u2014 and one same question: what does it cost to be yourself.',
     },
@@ -1966,7 +2053,7 @@ export const CULTURA_AGENDA: AgendaEvent[] = [
 export const CULTURA_UI = {
   es: {
     nav: 'Cultura',
-    issue: 'Nº 11 · Diciembre 2026',
+    issue: 'Nº 12 · Diciembre 2026',
     price: 'Gratis · open source',
     heroKicker: 'HubPunk presenta',
     heroTitle: 'CULTURA',
@@ -1977,6 +2064,8 @@ export const CULTURA_UI = {
     heroCta2: 'La temporada',
     heroVertical: 'シネマ・ドラマ・テレビ',
     ticker: [
+      'Forqué 2026 · La bola negra, El castillo, Bardem y Luengo',
+      'Audiencias 19 dic · Juego de pelotas 9,5% y Telecinco 6,4%',
       'Asecan 2026 · La luz de Fernando Franco triunfa en Sevilla',
       'Una perra andaluza · tres Asecan, incluida serie de TV',
       'La Voz 13 · final récord de temporada: 14,2% y 1.105.000',
@@ -2055,7 +2144,7 @@ export const CULTURA_UI = {
   },
   en: {
     nav: 'Culture',
-    issue: 'No. 11 · December 2026',
+    issue: 'No. 12 · December 2026',
     price: 'Free · open source',
     heroKicker: 'HubPunk presents',
     heroTitle: 'CULTURE',
@@ -2066,6 +2155,8 @@ export const CULTURA_UI = {
     heroCta2: 'The season',
     heroVertical: 'シネマ・ドラマ・テレビ',
     ticker: [
+      'Forqué 2026 · La bola negra, El castillo, Bardem & Luengo',
+      'Ratings Dec 19 · Juego de pelotas 9.5% as Telecinco hits 6.4%',
       'Asecan 2026 · La luz by Fernando Franco wins in Seville',
       'Una perra andaluza · three Asecan, including TV series',
       'La Voz 13 · season-record final: 14.2% and 1,105,000',
