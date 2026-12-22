@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-22",
+  "quote": {
+    "es": "Vivimos en una sociedad absolutamente dependiente de la ciencia y la tecnología y, sin embargo, hemos organizado las cosas con astucia para que casi nadie entienda de ciencia y tecnología. Esa es una receta clara para el desastre.",
+    "en": "We live in a society absolutely dependent on science and technology and yet have cleverly arranged things so that almost no one understands science and technology. That's a clear prescription for disaster.",
+    "author": "Carl Sagan",
+    "source": "https://en.wikiquote.org/wiki/Carl_Sagan"
+  },
+  "events": [
+    {
+      "year": 1851,
+      "es": "El 22 de diciembre de 1851 la locomotora de vapor «Jenny Lind», traída de Inglaterra, tira en Roorkee (India) de un tren de mercancías por el ferrocarril del acueducto de Solani, construido para llevar materiales de obra del canal del Ganges.",
+      "en": "On 22 December 1851 the steam locomotive \"Jenny Lind\", brought from England, pulls a freight train in Roorkee (India) on the Solani Aqueduct Railway, built to carry construction material for the Ganges Canal.",
+      "source": "https://en.wikipedia.org/wiki/Roorkee"
+    },
+    {
+      "year": 1891,
+      "es": "El 22 de diciembre de 1891 Max Wolf descubre el asteroide 323 Brucia, el primero de la historia en hallarse mediante astrofotografía.",
+      "en": "On 22 December 1891 Max Wolf discovers the asteroid 323 Brucia, the first one in history to be found by astrophotography.",
+      "source": "https://en.wikipedia.org/wiki/323_Brucia"
+    },
+    {
+      "year": 1895,
+      "es": "El 22 de diciembre de 1895 Wilhelm Röntgen obtiene la primera radiografía de una parte del cuerpo humano, la mano de su esposa Anna Bertha, con la que confirma la utilidad médica de los rayos X.",
+      "en": "On 22 December 1895 Wilhelm Röntgen obtains the first radiograph of a part of the human body, his wife Anna Bertha's hand, confirming the medical usefulness of X-rays.",
+      "source": "https://en.wikipedia.org/wiki/Wilhelm_R%C3%B6ntgen"
+    },
+    {
+      "year": 1938,
+      "es": "El 22 de diciembre de 1938 Otto Hahn envía a la revista Naturwissenschaften el manuscrito con los resultados radioquímicos obtenidos junto a Fritz Strassmann: el uranio irradiado se comporta como bario, primera evidencia experimental de la fisión nuclear. El artículo se publica el 6 de enero de 1939.",
+      "en": "On 22 December 1938 Otto Hahn sends the journal Naturwissenschaften the manuscript with the radiochemical results obtained with Fritz Strassmann: irradiated uranium behaves like barium, the first experimental evidence of nuclear fission. The paper is published on 6 January 1939.",
+      "source": "https://en.wikipedia.org/wiki/Otto_Hahn"
+    },
+    {
+      "year": 1964,
+      "es": "El 22 de diciembre de 1964 realiza su primer vuelo el Lockheed SR-71 Blackbird en Palmdale (California), con el piloto de pruebas Bob Gilliland a los mandos: un avión de reconocimiento supersónico capaz de volar a Mach 3.",
+      "en": "On 22 December 1964 the Lockheed SR-71 Blackbird makes its first flight at Palmdale (California), with test pilot Bob Gilliland at the controls: a supersonic reconnaissance aircraft capable of flying at Mach 3.",
+      "source": "https://en.wikipedia.org/wiki/Lockheed_SR-71_Blackbird"
+    }
+  ],
+  "comic": {
+    "es": [
+      "/images/comic/2026-12-22-es-1.png",
+      "/images/comic/2026-12-22-es-2.png",
+      "/images/comic/2026-12-22-es-3.png"
+    ],
+    "en": [
+      "/images/comic/2026-12-22-en-1.png",
+      "/images/comic/2026-12-22-en-2.png",
+      "/images/comic/2026-12-22-en-3.png"
+    ],
+    "altEs": "Viñeta de tres paneles en la sala de servidores del AIT: El Director, con su taza de café, anuncia «¡He migrado todo a la nube!» y Dr. Punkarra pregunta «¿A qué nube?»; en el segundo, El Director señala por la ventana y dice «A esa de ahí fuera.», y Punkarra replica «Es una nube de lluvia.»; en el tercero, El Director sentencia «¡Además, es escalable!» mientras la nube llueve sobre un armario de servidores y Punkarra, con los brazos cruzados, contesta «Y llueve.»",
+    "altEn": "Three-panel strip in the AIT server room: the Director, coffee mug in hand, announces \"I've migrated everything to the cloud!\" and Dr. Punkarra asks \"Which cloud?\"; in the second, the Director points out of the window and says \"That one out there.\", and Punkarra replies \"That's a rain cloud.\"; in the third, the Director rules \"Besides, it's scalable!\" while the cloud rains on a server rack and Punkarra, arms crossed, answers \"And it rains.\""
+  },
+  "comicCultura": {
+    "es": [
+      "/images/comic-cultura/2026-12-22-es-1.png",
+      "/images/comic-cultura/2026-12-22-es-2.png",
+      "/images/comic-cultura/2026-12-22-es-3.png"
+    ],
+    "en": [
+      "/images/comic-cultura/2026-12-22-en-1.png",
+      "/images/comic-cultura/2026-12-22-en-2.png",
+      "/images/comic-cultura/2026-12-22-en-3.png"
+    ],
+    "altEs": "Tira de tres paneles en una sala de ensayo: IndiXoXo, enseñándole un móvil, le dice a HombrePlaneta «¡ESCUCHA ESTO! SON DE COREA.»; él, con los brazos cruzados y media sonrisa, responde «LOS PLANETAS. ALCALÁ NORTE. NADA MÁS.»; ella, con un facepalm y un corazoncito flotando, sentencia «ERES IMPOSIBLE.»",
+    "altEn": "Three-panel strip in a rehearsal room: IndiXoXo, showing him her phone, tells HombrePlaneta \"LISTEN TO THIS! THEY'RE KOREAN.\"; he, arms crossed with a half-smile, answers \"LOS PLANETAS. ALCALÁ NORTE. NOTHING ELSE.\"; she, facepalm with a little heart floating, declares \"YOU'RE IMPOSSIBLE.\""
+  }
+}
