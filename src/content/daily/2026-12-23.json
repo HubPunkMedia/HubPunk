@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-23",
+  "quote": {
+    "es": "Si tu experimento necesita estadística, hubiera sido necesario hacer un experimento mejor.",
+    "en": "If your experiment needs statistics, you ought to have done a better experiment.",
+    "author": "Ernest Rutherford",
+    "source": "https://en.wikiquote.org/wiki/Ernest_Rutherford"
+  },
+  "events": [
+    {
+      "year": 1672,
+      "es": "El 23 de diciembre de 1672 Giovanni Domenico Cassini descubre Rea, la segunda luna de Saturno que halló y la tercera descubierta en torno al planeta, con un telescopio de 10,4 metros construido por Giuseppe Campani.",
+      "en": "On 23 December 1672 Giovanni Domenico Cassini discovers Rhea, the second moon of Saturn he found and the third discovered around the planet, with a 10.4-metre telescope made by Giuseppe Campani.",
+      "source": "https://en.wikipedia.org/wiki/Rhea_(moon)"
+    },
+    {
+      "year": 1900,
+      "es": "El 23 de diciembre de 1900 Reginald Fessenden transmite voz por radio a unos 1,6 kilómetros de distancia en Cobb Island (Maryland), según su propio relato la primera transmisión de audio con señales de radio de la historia.",
+      "en": "On 23 December 1900 Reginald Fessenden transmits speech by radio over about 1.6 kilometres at Cobb Island (Maryland), according to his own account the first audio transmission using radio signals in history.",
+      "source": "https://en.wikipedia.org/wiki/Reginald_Fessenden"
+    },
+    {
+      "year": 1947,
+      "es": "El 23 de diciembre de 1947 se demuestra con éxito el primer transistor en los Laboratorios Bell de Murray Hill (Nueva Jersey): el transistor de contacto puntual de germanio amplifica la voz con una ganancia de potencia de 18.",
+      "en": "On 23 December 1947 the first transistor is successfully demonstrated at Bell Laboratories in Murray Hill (New Jersey): the point-contact germanium transistor amplifies speech with a power gain of 18.",
+      "source": "https://en.wikipedia.org/wiki/History_of_the_transistor"
+    },
+    {
+      "year": 1954,
+      "es": "El 23 de diciembre de 1954 se realiza en el hospital Brigham de Boston el primer trasplante de riñón con éxito, entre los gemelos idénticos Ronald (donante) y Richard Herrick, por Joseph Murray, J. Hartwell Harrison y John P. Merrill.",
+      "en": "On 23 December 1954 the first successful kidney transplant is performed at Brigham Hospital in Boston between the identical twins Ronald (donor) and Richard Herrick, by Joseph Murray, J. Hartwell Harrison and John P. Merrill.",
+      "source": "https://en.wikipedia.org/wiki/Kidney_transplantation"
+    },
+    {
+      "year": 1986,
+      "es": "El 23 de diciembre de 1986 el avión Rutan Voyager, tripulado por Dick Rutan y Jeana Yeager, aterriza en la base aérea de Edwards tras dar la vuelta al mundo sin escalas ni repostaje: 9 días, 3 minutos y 44 segundos de vuelo.",
+      "en": "On 23 December 1986 the Rutan Voyager aircraft, piloted by Dick Rutan and Jeana Yeager, lands at Edwards Air Force Base after flying around the world non-stop without refuelling: 9 days, 3 minutes and 44 seconds of flight.",
+      "source": "https://en.wikipedia.org/wiki/Rutan_Voyager"
+    }
+  ],
+  "comic": {
+    "es": [
+      "/images/comic/2026-12-23-es-1.png",
+      "/images/comic/2026-12-23-es-2.png",
+      "/images/comic/2026-12-23-es-3.png"
+    ],
+    "en": [
+      "/images/comic/2026-12-23-en-1.png",
+      "/images/comic/2026-12-23-en-2.png",
+      "/images/comic/2026-12-23-en-3.png"
+    ],
+    "altEs": "Viñeta de tres paneles en el despacho del AIT: El Director, con su taza de café, pregunta «Punkarra, ¿balance del año?» y Dr. Punkarra responde «El modelo convergió.»; en el segundo, El Director pregunta «¿Y las conclusiones?» y Punkarra replica «No hay conclusiones.»; en el tercero, El Director, levantando la taza, sentencia «¡Perfecto! Publíquelo igual.» y Punkarra, con los brazos cruzados, contesta «¿Sin resultados?»",
+    "altEn": "Three-panel strip in the AIT office: the Director, coffee mug in hand, asks \"Punkarra, year-end review?\" and Dr. Punkarra answers \"The model converged.\"; in the second, the Director asks \"And the conclusions?\" and Punkarra replies \"There are none.\"; in the third, the Director, raising his mug, rules \"Perfect! Publish it anyway.\" and Punkarra, arms crossed, answers \"Without results?\""
+  },
+  "comicCultura": {
+    "es": [
+      "/images/comic-cultura/2026-12-23-es-1.png",
+      "/images/comic-cultura/2026-12-23-es-2.png",
+      "/images/comic-cultura/2026-12-23-es-3.png"
+    ],
+    "en": [
+      "/images/comic-cultura/2026-12-23-en-1.png",
+      "/images/comic-cultura/2026-12-23-en-2.png",
+      "/images/comic-cultura/2026-12-23-en-3.png"
+    ],
+    "altEs": "Tira de tres paneles en un salón con tocadiscos: IndiXoXo le regala un vinilo a HombrePlaneta y le dice «¡FELIZ NAVIDAD! ES AFROBEAT.»; él, con los brazos cruzados y media sonrisa, responde «GRACIAS. PERO LOS PLANETAS.»; ella, con un facepalm y un corazoncito flotando, sentencia «ME RINDO.» mientras él pone un disco en el tocadiscos.",
+    "altEn": "Three-panel strip in a living room with a record player: IndiXoXo gives HombrePlaneta a vinyl record and tells him \"MERRY CHRISTMAS! IT'S AFROBEAT.\"; he, arms crossed with a half-smile, answers \"THANKS. BUT LOS PLANETAS.\"; she, facepalm with a little heart floating, declares \"I GIVE UP.\" while he puts a record on the turntable."
+  }
+}
