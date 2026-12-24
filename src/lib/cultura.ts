@@ -36,6 +36,92 @@ export const CULTURA_CATEGORY_META: Record<
 
 export const CULTURA_ARTICLES: CulturaArticle[] = [
   {
+    slug: 'audiencias-miercoles-23-diciembre-hormiguero-hitster',
+    category: 'tv',
+    motif: 'hitster',
+    kanji: '音',
+    date: '2026-12-24',
+    sources: [
+      {
+        title: "Vertele / elDiario.es — 'El Hormiguero' (13,5%) gana a 'La Revuelta' su último duelo del año y el cine de Antena 3 (11,7%) lidera después sobre 'Hitster'",
+        url: 'https://www.eldiario.es/vertele/audiencias-tv/miercoles-23-diciembre-2026-hormiguero-gana-revuelta-rtve-ultimo-duelo-ano-cine-antena-3-lidera-despues-hitster_1_13757542.html',
+      },
+      {
+        title: "FormulaTV — 'Hitster' y 'Como Dios manda', con Leo Harlem, se reparten la noche del miércoles",
+        url: 'https://www.formulatv.com/noticias/audiencias-miercoles-23-diciembre-hitster-exitos-139054/',
+      },
+      {
+        title: 'Barlovento Comunicación — Audiencias 23 de diciembre 2026',
+        url: 'https://barloventocomunicacion.es/audiencias-diarias/audiencias-23-de-diciembre-2026/',
+      },
+    ],
+    es: {
+      title: "'El Hormiguero' gana a 'La Revuelta' su último duelo del año y el cine de Antena 3 lidera sobre 'Hitster'",
+      deck: "El programa de Pablo Motos firma un 13,5% y 1.497.000 espectadores con Cristina Pedroche frente al 10,2% de Broncano; después, 'Como Dios manda' (11,7% y 735.000) se impone a 'Hitster' (10,6% y 733.000) en la franja de coincidencia mientras 'Marusía' toca otro mínimo en Telecinco.",
+      body: [
+        "El miércoles 23 de diciembre dejó el último duelo televisivo del año entre 'El Hormiguero' y 'La Revuelta' antes del parón navideño. El programa de Antena 3, con Cristina Pedroche dando pistas sobre su vestuario de las Campanadas, reunió a 1.497.000 espectadores y un 13,5% de cuota, su mejor registro de la semana. El show de David Broncano, que se despide hasta enero, se quedó en un 10,2% y 1.114.000 espectadores con Javier Fesser y DJ Barret como invitados, aunque mantuvo el pulso con 'Horizonte' (9,9% y 1.104.000). Antena 3 ganó el día con un 13,0%, seguida de La 1 (11,5%), las autonómicas de la FORTA (9,3%), Telecinco (7,5%), Cuatro (6,5%), laSexta (5,2%), La 2 (3,5%) y La Séptima (3,3%), según los datos de Kantar Media recogidos por Vertele y FormulaTV.",
+        "El plato fuerte de la noche llegó después. 'El Peliculón' de Antena 3 emitió 'Como Dios manda', la comedia con Leo Harlem que anotó un 11,7% y 735.000 espectadores. Enfrente, 'Hitster: el juego de los grandes éxitos' (La 1, presentado por Dani Martínez) se quedó en un 10,6% y 733.000 espectadores en su tercera entrega, apenas una décima y 4.000 televidentes más que la semana anterior. La película también ganó en la franja de estricta coincidencia (de 23:24 a 00:55): 11,4% y 785.000 frente al 10,6% y 733.000 del concurso musical, una diferencia de ocho décimas y 52.000 espectadores. FormulaTV resumió la noche como un reparto: el cine manda en cuota, el concurso aguanta en volumen.",
+        "El resto del prime time acusó la víspera de Nochebuena. 'First Dates' firmó un 7,7% y 852.000 en Telecinco, pero 'Marusía. Vientos de honor' volvió a marcar un mínimo con un 6,9% y 509.000 espectadores, su capítulo menos visto hasta la fecha. En laSexta, 'Cara al Show' con Marc Giró cayó a un 5,1% y 376.000, 2,3 puntos y 140.000 espectadores menos que hace una semana, y perdió la competencia contra 'El Blockbuster' de Cuatro ('Noche de paz', 5,8% y 374.000). 'Horizonte' (Cuatro) sumó un 9,9% y 1.104.000 por la noche, mientras 'Cifras y letras' (La 2) se quedó en un 5,8% y 656.000.",
+        "Lo más visto del día volvió a ser el informativo: 'Antena 3 Noticias 1' marcó un 23,6% y 2.016.000 espectadores, diez puntos por encima de 'Telediario 1' (13,2% y 1.128.000). El minuto de oro llegó a las 21:03 con 'Pasapalabra' (2.496.960 espectadores y 24,5%), que además promedió un 17,5% y 1.611.000. En el acumulado de diciembre, Antena 3 lidera con un 12,5% frente a La 1 (11,6%), la FORTA (8,8%), Telecinco (8,0%), Cuatro (7,0%) y laSexta (5,4%). La jornada también tuvo política: el especial de la constitución de las Cortes dio a La 1 un 15,2% y 497.000, y 'El Pulso' de La Séptima un 4,9% y 253.000. En este zine lo dibujamos con una tarjeta de Hitster, una claqueta y un mando: porque la última noche del año ya se jugó en la curva de audiencia.",
+      ],
+      quote: "«'El Hormiguero' gana el último duelo del año (13,5%) y 'Como Dios manda' lidera la noche sobre 'Hitster' con un 11,7%.»",
+    },
+    en: {
+      title: "'El Hormiguero' beats 'La Revuelta' in their last duel of the year as Antena 3's film tops 'Hitster'",
+      deck: "Pablo Motos's show scores 13.5% and 1,497,000 viewers with Cristina Pedroche against Broncano's 10.2%; later, 'Como Dios manda' (11.7% and 735,000) edges 'Hitster' (10.6% and 733,000) in the overlap while 'Marusía' hits another low on Telecinco.",
+      body: [
+        "Wednesday, December 23 delivered the year's last TV duel between 'El Hormiguero' and 'La Revuelta' before the Christmas break. The Antena 3 show, with Cristina Pedroche dropping hints about her New Year's Eve dress, drew 1,497,000 viewers and a 13.5% share, its best figure of the week. David Broncano's show, signing off until January, stayed at 10.2% and 1,114,000 with Javier Fesser and DJ Barret as guests, though it held its own against 'Horizonte' (9.9% and 1,104,000). Antena 3 won the day with 13.0%, ahead of La 1 (11.5%), FORTA regional channels (9.3%), Telecinco (7.5%), Cuatro (6.5%), laSexta (5.2%), La 2 (3.5%) and La Séptima (3.3%), according to Kantar Media data reported by Vertele and FormulaTV.",
+        "The night's main event came later. Antena 3's 'El Peliculón' aired 'Como Dios manda', the Leo Harlem comedy that scored 11.7% and 735,000 viewers. Opposite it, 'Hitster: el juego de los grandes éxitos' (La 1, hosted by Dani Martínez) took 10.6% and 733,000 in its third outing, up just one tenth and 4,000 viewers on the previous week. The film also won in the strict overlap (23:24 to 00:55): 11.4% and 785,000 against 10.6% and 733,000 for the music quiz, a gap of eight tenths and 52,000 viewers. FormulaTV summed up the night as a split: cinema leads on share, the quiz holds on volume.",
+        "The rest of prime time felt like Christmas Eve's eve. 'First Dates' scored 7.7% and 852,000 on Telecinco, but 'Marusía. Vientos de honor' hit another low with 6.9% and 509,000 viewers, its least-watched episode to date. On laSexta, 'Cara al Show' with Marc Giró fell to 5.1% and 376,000, down 2.3 points and 140,000 on a week earlier, and lost out to Cuatro's 'El Blockbuster' ('Noche de paz', 5.8% and 374,000). 'Horizonte' (Cuatro) took 9.9% and 1,104,000 at night, while 'Cifras y letras' (La 2) stayed at 5.8% and 656,000.",
+        "The day's most-watched show was the news again: 'Antena 3 Noticias 1' scored 23.6% and 2,016,000 viewers, ten points clear of 'Telediario 1' (13.2% and 1,128,000). The golden minute came at 21:03 with 'Pasapalabra' (2,496,960 viewers and 24.5%), which averaged 17.5% and 1,611,000. In the December cumulative, Antena 3 leads with 12.5% ahead of La 1 (11.6%), FORTA (8.8%), Telecinco (8.0%), Cuatro (7.0%) and laSexta (5.4%). Politics also figured: the special on the constitution of the Cortes gave La 1 15.2% and 497,000, and La Séptima's 'El Pulso' 4.9% and 253,000. In this zine we draw it with a Hitster card, a clapperboard and a remote: because the year's last night was already decided on the ratings curve.",
+      ],
+      quote: "'El Hormiguero' wins the year's last duel (13.5%) as 'Como Dios manda' tops the night over 'Hitster' with 11.7%.",
+    },
+  },
+  {
+    slug: 'cueva-de-nerja-2027-vuelve-malu-rosana-pablo-lopez',
+    category: 'festivales',
+    motif: 'nerja',
+    kanji: '洞',
+    date: '2026-12-24',
+    sources: [
+      {
+        title: 'Diario Sur — El Festival de la Cueva de Nerja vuelve tras tres años con Malú, Rosana, Pablo López y José Mercé',
+        url: 'https://www.diariosur.es/culturas/musica/festival-cueva-nerja-vuelve-tras-dos-anos-20261223152103-nt.html',
+      },
+      {
+        title: 'ModoFestival — El Festival Cueva de Nerja vuelve en 2027 con Malú, Pablo López y José Mercé: fechas y precios de los siete conciertos',
+        url: 'https://modofestival.es/festival-cueva-de-nerja-2027-cartel-fechas-horarios-precios-entradas/',
+      },
+      {
+        title: 'Festival Cueva de Nerja — web oficial (Festival de Música 2027)',
+        url: 'https://cuevadenerja.es/festival-de-musica-2027/',
+      },
+    ],
+    es: {
+      title: 'El Festival Cueva de Nerja vuelve en 2027 con Malú, Rosana, Pablo López y José Mercé',
+      deck: 'La 64ª edición regresa del 2 de julio al 1 de agosto tras dos veranos en blanco por el conflicto contractual, con siete noches confirmadas y entradas a la venta desde 44 euros; en Fitur se anunciarán otros cinco conciertos.',
+      body: [
+        "La Cueva de Nerja recupera su festival de verano. La Fundación presentó este miércoles 23 de diciembre el primer avance de la 64ª edición del Festival de Música, que se celebrará del viernes 2 de julio al domingo 1 de agosto de 2027 con siete conciertos confirmados entre José Mercé, Mikel Erentxun, Malú, Richard Clayderman, Rosana, Pablo López y la Film Symphony Orchestra. El certamen, nacido en 1960 según la Fundación, vuelve tres años después de su última edición (2024) y después de dos veranos sin música —2025 y 2026— por los problemas jurídicos derivados de la contratación; la suspensión de 2026 se anunció el 10 de julio y el bloqueo no se levantó hasta octubre, cuando el tribunal de recursos contractuales dio vía libre a la adjudicación a Pies Compañía Discográfica. El contrato permite hasta doce espectáculos por edición, cubre también 2028 y puede prorrogarse hasta 2031.",
+        "El calendario reparte un concierto por noche, siempre de viernes a domingo: José Mercé abre el viernes 2 de julio a las 22:30; Mikel Erentxun actúa el sábado 3; Malú, el sábado 10; Richard Clayderman, el domingo 11 a las 22:00; Rosana, el sábado 17; Pablo López, el sábado 31; y la Film Symphony Orchestra cierra el domingo 1 de agosto a las 22:00. Todas las citas son en el Auditorio Manuel del Campo, un espacio al aire libre en los jardines del recinto, no dentro de la gruta. Las puertas abren a las 19:30 y el cartel deja dos semanas sin conciertos entre Rosana (17 de julio) y Pablo López (31 de julio). Según Diario Sur, en Fitur se anunciarán otros cinco nombres, entre ellos un artista de reguetón, hasta completar los doce que permite el contrato.",
+        "Las entradas ya están a la venta en la web del festival y en Enterticket, con localidades numeradas. La entrada general más barata con gastos incluidos va de 44 euros en Rosana a 71,50 en Pablo López; cuatro de las siete noches cuestan 60,50 (José Mercé, Mikel Erentxun, Richard Clayderman y la Film Symphony Orchestra) y Malú sale a 66. En las fichas de la ticketera, los precios mínimos de 44 euros —55 en Pablo López— corresponden a movilidad reducida salvo en el caso de Rosana, cuyo último tramo queda en 40 euros más gastos. La entrada VIP cuesta 198 euros en las siete fechas. Los menores de 16 años deben ir acompañados y los de 16 y 17 pueden entrar solos con autorización firmada. La organización recomienda comprobar la hora de Pablo López: la web del festival dice 22:30 y la ticketera, 22:00.",
+        "Los artistas llegan con novedades y aniversarios. José Mercé abre con 'Luz de Mercé', su próximo disco producido por Vicente Amigo; Pablo López toca por primera vez en el festival con la gira Hibakusha; Mikel Erentxun celebra sus 40 años de carrera con canciones de Duncan Dhu; Rosana los 30 de 'Lunas rotas'; Malú lleva su Quince Tour; y la Film Symphony Orchestra, dirigida por Constantino Martínez-Orts, presentará 'Odisea', con música de 'El Señor de los Anillos', 'Star Wars', 'Gladiator' o 'Interstellar'. Dos nombres tienen fechas cercanas: Malú actúa el 15 de julio en el Festival Camins de Manresa y José Mercé el 18 de julio en Sancti Petri. En este zine lo dibujamos con la boca de la cueva, un escenario en los jardines y siete entradas: porque el verano de Nerja vuelve a tener banda sonora.",
+      ],
+      quote: '«La Cueva de Nerja vuelve del 2 de julio al 1 de agosto de 2027 con siete conciertos y entradas desde 44 euros.»',
+    },
+    en: {
+      title: 'Cueva de Nerja festival returns in 2027 with Malú, Rosana, Pablo López and José Mercé',
+      deck: 'The 64th edition returns from July 2 to August 1 after two blank summers caused by a contract dispute, with seven confirmed nights and tickets on sale from €44; five more shows will be announced at Fitur.',
+      body: [
+        "Nerja's cave is getting its summer festival back. The Fundación Cueva de Nerja presented on Wednesday, December 23 the first advance of the 64th Festival de Música, running from Friday, July 2 to Sunday, August 1, 2027 with seven confirmed concerts from José Mercé, Mikel Erentxun, Malú, Richard Clayderman, Rosana, Pablo López and the Film Symphony Orchestra. The festival, founded in 1960 according to the Fundación, returns three years after its last edition (2024) and after two summers without music — 2025 and 2026 — because of the legal problems surrounding the contract; the 2026 edition was suspended on July 10 and the block was not lifted until October, when the contract appeals tribunal cleared the award to Pies Compañía Discográfica. The contract allows up to twelve shows per edition, also covers 2028 and can be extended to 2031.",
+        "The calendar gives one concert per night, always Friday to Sunday: José Mercé opens on Friday, July 2 at 22:30; Mikel Erentxun plays Saturday the 3rd; Malú, Saturday the 10th; Richard Clayderman, Sunday the 11th at 22:00; Rosana, Saturday the 17th; Pablo López, Saturday the 31st; and the Film Symphony Orchestra closes on Sunday, August 1 at 22:00. All dates are at the Auditorio Manuel del Campo, an open-air space in the venue's gardens, not inside the cave itself. Doors open at 19:30 and the bill leaves two weeks without concerts between Rosana (July 17) and Pablo López (July 31). According to Diario Sur, five more names will be announced at Fitur, including a reggaeton artist, to reach the twelve the contract allows.",
+        "Tickets are already on sale on the festival website and Enterticket, with numbered seats. The cheapest general ticket including fees runs from €44 for Rosana to €71.50 for Pablo López; four of the seven nights cost €60.50 (José Mercé, Mikel Erentxun, Richard Clayderman and the Film Symphony Orchestra) and Malú comes in at €66. On the ticketing listings, the €44 minimum — €55 for Pablo López — is a reduced-mobility ticket except for Rosana, whose lowest tier is €40 plus fees. VIP admission costs €198 on all seven dates. Under-16s must be accompanied, and 16- and 17-year-olds may enter alone with a signed consent form. The organisers advise checking Pablo López's start time: the festival site says 22:30 while the ticketing site says 22:00.",
+        "The artists arrive with new material and anniversaries. José Mercé opens with 'Luz de Mercé', his forthcoming album produced by Vicente Amigo; Pablo López plays the festival for the first time on his Hibakusha tour; Mikel Erentxun marks 40 years in music with songs from Duncan Dhu; Rosana celebrates 30 years of 'Lunas rotas'; Malú brings her Quince Tour; and the Film Symphony Orchestra, conducted by Constantino Martínez-Orts, presents 'Odisea', with music from 'The Lord of the Rings', 'Star Wars', 'Gladiator' and 'Interstellar'. Two names have nearby dates: Malú plays Manresa's Festival Camins on July 15 and José Mercé Sancti Petri on July 18. In this zine we draw it with the cave mouth, a stage in the gardens and seven tickets: because Nerja's summer has a soundtrack again.",
+      ],
+      quote: 'Cueva de Nerja returns from July 2 to August 1, 2027 with seven concerts and tickets from €44.',
+    },
+  },
+  {
     slug: 'premios-forque-2026-la-bola-negra-el-castillo-bardem',
     category: 'cine',
     motif: 'forque',
@@ -560,7 +646,7 @@ export const CULTURA_ARTICLES: CulturaArticle[] = [
     category: 'cine',
     motif: 'dunes',
     kanji: '砂',
-    date: '2026-12-19',
+    date: '2026-12-24',
     sources: [
       {
         title: 'Abandomoviez — “Vengadores: Doomsday” bate el récord de estreno en España con más de 3,4 millones en un día',
@@ -622,25 +708,29 @@ export const CULTURA_ARTICLES: CulturaArticle[] = [
         title: "Merca2 — Los cines de España se abrazan al doble estreno de 'Avengers' y 'Dune 3' para batir su récord de taquilla",
         url: 'https://www.merca2.es/2026/12/18/avengers-dune-cine-taquilla-2580537/',
       },
+      {
+        title: 'IGN España — Vengadores: Doomsday arrasa en los cines y supera los 1.000 millones de dólares en menos de una semana',
+        url: 'https://es.ign.com/avengers-the-kang-dynasty/236801/vengadores-doomsday-arrasa-en-los-cines-y-supera-los-1000-millones-de-dolares-en-menos-de-una-semana',
+      },
     ],
     es: {
       title: "'Dunesday': Vengadores: Doomsday rompe récords con 101,3 M$ en su primer día y Dune: Parte Tres ya está en salas",
-      deck: "Doomsday superó los 101,3 millones de dólares en su primer día internacional —39,1 en China— y batió el récord de preestrenos en EE. UU. y Canadá con 75 millones; en España abrió con 3,4 millones de euros en 362 cines, Dune: Parte Tres llegó el viernes a 351 y las asociaciones de productores denuncian el «bloqueo de pantallas».",
+      deck: "Doomsday superó los 101,3 millones de dólares en su primer día internacional —39,1 en China— y batió el récord de preestrenos en EE. UU. y Canadá con 75 millones; en España abrió con 3,4 millones de euros en 362 cines, Dune: Parte Tres llegó el viernes a 351 y las asociaciones de productores denuncian el «bloqueo de pantallas». El martes 23, Disney confirmó que la película ya ha pasado los 1.000 millones de dólares en todo el mundo en seis días.",
       body: [
         "'Dunesday' ya tiene fechas en España. Vengadores: Doomsday, la nueva película de Anthony y Joe Russo, llega a las salas españolas el jueves 17 de diciembre, un día antes que en Estados Unidos, y Dune: Parte Tres, el cierre de la trilogía de Denis Villeneuve, hace lo propio el viernes 18. El choque de calendario, bautizado por las redes a partir de una broma entre Robert Downey Jr. y Timothée Chalamet, recuerda al 'Barbenheimer' de 2023: dos películas gigantes compitiendo por las mismas pantallas y el mismo fin de semana navideño. La premiere de Doomsday en Los Ángeles, el martes 15, dejó reacciones divididas: Variety habló de «el blockbuster con el que todo fan de los superhéroes haya soñado» y Wired se declaró «decepcionado» por una trama demasiado compleja; el único consenso es que exige conocer buena parte del universo Marvel y que el primer acto es lo mejor. El miércoles 16 la película llegó a China dos días antes que a Estados Unidos.",
         "Los números de la preventa alimentan la expectativa. Disney informó el 15 de diciembre de que Vengadores: Doomsday superaba ya las 600.000 entradas vendidas en España a menos de 48 horas del estreno, frente a las 375.000 de cinco días antes: arrancó con 90.000 en las primeras 48 horas —récord para un lanzamiento del estudio en el país—. El jueves 17 la película se estrenó en 2.200 salas de 362 cines españoles, con 334 salas Infinity Vision, 130 en 3D, 14 en 4DX, 11 en CINITY y 8 en ScreenX. La premiere mundial en el Intuit Dome de Los Ángeles iluminó el recinto de verde y Disney+ la emitió en directo; en Madrid, cerca de 500 fans se reunieron en el Invernadero de Las Ventas para un adelanto exclusivo. Bloomberg Línea cifra en más de 100 millones de dólares las preventas conjuntas de Doomsday y Dune 3 y habla de récord en AMC. En China, EFE recoge que la película superó los 300 millones de yuanes (unos 45 millones de dólares) en venta anticipada; Maoyan registraba a primera hora del miércoles unos 175 millones de yuanes (26 millones de dólares) en entradas para el día, el 99% de la recaudación y tres cuartas partes de las sesiones. El estreno rompió una racha de 68 días sin alcanzar los 100 millones de yuanes diarios, aunque Dengta prevé unos 2.400 millones de yuanes (358 millones de dólares) frente a los 633 millones que Endgame hizo en el país. La cinta reúne a Downey Jr. como Doctor Doom, Chris Evans, Chris Hemsworth, Pedro Pascal, Vanessa Kirby, Anthony Mackie, Florence Pugh, Tom Hiddleston, Ian McKellen y Patrick Stewart, y funciona como antesala de Vengadores: Secret Wars, prevista para diciembre de 2027.",
-        "El sábado, con las dos películas ya en salas, los números confirman el pulso. Vengadores: Doomsday acumuló 101,3 millones de dólares en su primer día internacional —39,1 millones en China, donde llegó el miércoles, y 15,4 en Reino Unido, 5,6 en Alemania, 5,4 en Francia y 4,5 en Italia—, según Box Office Mojo recogido por El Universo. En Estados Unidos y Canadá, sus preestrenos sumaron 75 millones de dólares, récord histórico por delante de los 72 de Spider-Man: Brand New Day y los 60 de Endgame, según Variety y EFE, que cifran en 400–425 millones su debut norteamericano y en cerca de 900 millones el global. La crítica, en cambio, no acompaña: Rotten Tomatoes registra un 42% de aprobación entre los críticos (255 reseñas) frente a un 85% del público verificado (más de 5.000 votos). En España, Rentrak sitúa Doomsday en 362 cines y Dune: Parte Tres en 351; las asociaciones ADICINE, AECINE, DIBOOS, PATE, PROA y FEPIA denunciaron este viernes el «cierre virtual de la cartelera» por los entre 16 y 19 pases diarios de una misma producción, y las salas españolas acumulan 336 millones de euros en 2026, a 21 del récord de 2017 (357 millones), según Merca2.",
+        "El sábado, con las dos películas ya en salas, los números confirman el pulso. Vengadores: Doomsday acumuló 101,3 millones de dólares en su primer día internacional —39,1 millones en China, donde llegó el miércoles, y 15,4 en Reino Unido, 5,6 en Alemania, 5,4 en Francia y 4,5 en Italia—, según Box Office Mojo recogido por El Universo. En Estados Unidos y Canadá, sus preestrenos sumaron 75 millones de dólares, récord histórico por delante de los 72 de Spider-Man: Brand New Day y los 60 de Endgame, según Variety y EFE, que cifran en 400–425 millones su debut norteamericano y en cerca de 900 millones el global. La crítica, en cambio, no acompaña: Rotten Tomatoes registra un 42% de aprobación entre los críticos (255 reseñas) frente a un 85% del público verificado (más de 5.000 votos). En España, Rentrak sitúa Doomsday en 362 cines y Dune: Parte Tres en 351; las asociaciones ADICINE, AECINE, DIBOOS, PATE, PROA y FEPIA denunciaron este viernes el «cierre virtual de la cartelera» por los entre 16 y 19 pases diarios de una misma producción, y las salas españolas acumulan 336 millones de euros en 2026, a 21 del récord de 2017 (357 millones), según Merca2. El martes 23, Disney anunció que la película ha superado los 1.000 millones de dólares en todo el mundo en apenas seis días: es la sexta cinta de 2026 que lo consigue y ya es la cuarta más taquillera del año, por delante de 'Super Mario Galaxy: La película' (1.013 millones) y 'Michael' (1.029 millones) y solo por detrás de 'Toy Story 5' (1.150 millones), según IGN. Los hermanos Russo agradecieron al público haber superado «un listón muy alto» y Kevin Feige felicitó a 'Dune: Parte Tres' por el fin de semana récord que las dos películas compartieron.",
         "También hay una historia de precios. Un informe de Bloomberg recogido por Espinof señala que las cadenas estadounidenses están probando tarifas dinámicas: de media, las entradas de ambas películas cuestan un dólar más que el resto, con un promedio de 14,70 dólares para Doomsday y 13,54 para Dune; en salas premium, Dune alcanza los 20,46 dólares por su exclusividad en IMAX y Marvel se queda en 19,24 con su formato Infinity Vision. En España, Cinesa ya probó un sistema de precios por butaca que recibió un rechazo rotundo. En este zine lo dibujamos con arena, un sol gigante, una chapa de héroe y dos fechas: porque el último pulso de la taquilla de 2026 se juega entre el 17 y el 18 de diciembre.",
       ],
       quote: '«Vengadores abre el 17, Dune cierra el 18: el Dunesday rompe récords en taquilla, pero la crítica no se ha puesto de acuerdo con el público.»',
     },
     en: {
       title: "'Dunesday': Avengers: Doomsday breaks records with $101.3M on day one and Dune: Part Three is now in cinemas",
-      deck: "Doomsday topped $101.3 million on its first international day — $39.1m of it in China — and set a US and Canada preview record with $75 million; in Spain it opened with €3.4 million across 362 cinemas while Dune: Part Three arrived Friday in 351, as producers' associations denounced a 'screen blockade'.",
+      deck: "Doomsday topped $101.3 million on its first international day — $39.1m of it in China — and set a US and Canada preview record with $75 million; in Spain it opened with €3.4 million across 362 cinemas while Dune: Part Three arrived Friday in 351, as producers' associations denounced a 'screen blockade'. On Tuesday the 23rd, Disney confirmed the film had passed $1 billion worldwide in six days.",
       body: [
         "'Dunesday' now has dates in Spain. Avengers: Doomsday, the new film from Anthony and Joe Russo, reaches Spanish theatres on Thursday, December 17, one day before the US, and Dune: Part Three, the finale of Denis Villeneuve's trilogy, follows on Friday the 18th. The calendar collision, named online after a joke between Robert Downey Jr. and Timothée Chalamet, echoes 2023's 'Barbenheimer': two giant films fighting for the same screens on the same Christmas weekend. The Los Angeles premiere on Tuesday the 15th brought divided reactions: Variety called it 'the blockbuster every superhero fan has dreamed of' while Wired admitted it was 'disappointed' by an overcomplicated plot; the only consensus is that it demands knowledge of much of the Marvel universe and that the first act is the best. On Wednesday the 16th, the film opened in China, two days before the US.",
         "Presale numbers are fuelling the hype. On December 15 Disney reported that Avengers: Doomsday has already sold more than 600,000 tickets in Spain less than 48 hours before release, up from 375,000 five days earlier: it opened with 90,000 in the first 48 hours —a record for the studio in the country. On Thursday the 17th the film opened on 2,200 screens across 362 Spanish cinemas, including 334 Infinity Vision rooms, 130 in 3D, 14 in 4DX, 11 in CINITY and 8 in ScreenX. The world premiere at Los Angeles' Intuit Dome lit the venue green and Disney+ streamed it live; in Madrid, nearly 500 fans gathered at Las Ventas for an exclusive preview. Bloomberg Línea puts combined presales for Doomsday and Dune 3 above $100 million and reports a record at AMC. In China, EFE reports the film topped 300 million yuan (about $45 million) in advance sales; Maoyan logged some 175 million yuan ($26 million) in tickets for Wednesday early in the day, 99% of box-office takings and three quarters of scheduled screenings. The launch ended a 68-day streak without a 100-million-yuan day, though Dengta forecasts around 2.4 billion yuan ($358 million) against the $633 million Endgame made in the country. The film brings together Downey Jr. as Doctor Doom, Chris Evans, Chris Hemsworth, Pedro Pascal, Vanessa Kirby, Anthony Mackie, Florence Pugh, Tom Hiddleston, Ian McKellen and Patrick Stewart, and serves as the run-up to Avengers: Secret Wars, due in December 2027.",
-        "By Saturday, with both films in cinemas, the numbers confirm the showdown. Avengers: Doomsday took $101.3 million on its first international day — $39.1m in China, where it opened on Wednesday, plus $15.4m in the UK, $5.6m in Germany, $5.4m in France and $4.5m in Italy — according to Box Office Mojo via El Universo. In the US and Canada its previews reached $75 million, an all-time record ahead of the $72m for Spider-Man: Brand New Day and $60m for Endgame, per Variety and EFE, which put its North American opening at $400–425m and its global debut near $900m. Critics, however, are not on board: Rotten Tomatoes shows 42% approval among critics (255 reviews) against 85% from verified audiences (more than 5,000 ratings). In Spain, Rentrak counts Doomsday in 362 cinemas and Dune: Part Three in 351; associations ADICINE, AECINE, DIBOOS, PATE, PROA and FEPIA denounced on Friday a 'virtual shutdown of the bill' caused by 16 to 19 daily screenings of a single production, while Spanish cinemas have taken €336 million in 2026, €21m short of the 2017 record of €357m, according to Merca2.",
+        "By Saturday, with both films in cinemas, the numbers confirm the showdown. Avengers: Doomsday took $101.3 million on its first international day — $39.1m in China, where it opened on Wednesday, plus $15.4m in the UK, $5.6m in Germany, $5.4m in France and $4.5m in Italy — according to Box Office Mojo via El Universo. In the US and Canada its previews reached $75 million, an all-time record ahead of the $72m for Spider-Man: Brand New Day and $60m for Endgame, per Variety and EFE, which put its North American opening at $400–425m and its global debut near $900m. Critics, however, are not on board: Rotten Tomatoes shows 42% approval among critics (255 reviews) against 85% from verified audiences (more than 5,000 ratings). In Spain, Rentrak counts Doomsday in 362 cinemas and Dune: Part Three in 351; associations ADICINE, AECINE, DIBOOS, PATE, PROA and FEPIA denounced on Friday a 'virtual shutdown of the bill' caused by 16 to 19 daily screenings of a single production, while Spanish cinemas have taken €336 million in 2026, €21m short of the 2017 record of €357m, according to Merca2. On Tuesday the 23rd, Disney announced the film had passed $1 billion worldwide in just six days: it is the sixth 2026 release to reach the mark and already the year's fourth highest-grossing film, ahead of 'The Super Mario Galaxy Movie' ($1.013bn) and 'Michael' ($1.029bn) and behind only 'Toy Story 5' ($1.15bn), according to IGN. Anthony and Joe Russo thanked audiences for clearing 'a very high bar' and Kevin Feige congratulated 'Dune: Part Three' on the record weekend the two films shared.",
         "There is also a pricing story. A Bloomberg report covered by Espinof notes that US chains are testing dynamic rates: on average, tickets for both films cost one dollar more than the rest, averaging $14.70 for Doomsday and $13.54 for Dune; in premium rooms, Dune reaches $20.46 thanks to its IMAX exclusivity while Marvel sits at $19.24 with its Infinity Vision format. In Spain, Cinesa already tried seat-based pricing and drew a flat rejection. In this zine we draw it with sand, a giant sun, a hero badge and two dates: because 2026's last box-office fight happens between December 17 and 18.",
       ],
       quote: '"Avengers opens on the 17th, Dune closes on the 18th: Dunesday breaks box-office records, but critics and audiences disagree."',
@@ -2000,6 +2090,13 @@ export const CULTURA_AGENDA: AgendaEvent[] = [
     url: 'https://www.resurrectionfest.es/',
   },
   {
+    name: 'Festival Cueva de Nerja 2027 · 64ª edición',
+    kanji: '洞',
+    place: 'Nerja · Auditorio Manuel del Campo',
+    window: { es: '2 JUL–1 AGO 2027 · confirmado', en: 'JUL 2–AUG 1, 2027 · confirmed' },
+    url: 'https://cuevadenerja.es/festival-de-musica-2027/',
+  },
+  {
     name: 'Hombres G · Gira Acojonante',
     kanji: '恋',
     place: 'Madrid · Riyadh Air Metropolitano',
@@ -2064,6 +2161,10 @@ export const CULTURA_UI = {
     heroCta2: 'La temporada',
     heroVertical: 'シネマ・ドラマ・テレビ',
     ticker: [
+      'El Hormiguero 13,5% · último duelo del año ante La Revuelta',
+      '23 dic · Como Dios manda 11,7% lidera sobre Hitster 10,6%',
+      'Cueva de Nerja 2027 · Malú, Rosana, Pablo López y Mercé',
+      'Doomsday · 1.000 M$ en seis días',
       'Forqué 2026 · La bola negra, El castillo, Bardem y Luengo',
       'Audiencias 19 dic · Juego de pelotas 9,5% y Telecinco 6,4%',
       'Asecan 2026 · La luz de Fernando Franco triunfa en Sevilla',
@@ -2155,6 +2256,10 @@ export const CULTURA_UI = {
     heroCta2: 'The season',
     heroVertical: 'シネマ・ドラマ・テレビ',
     ticker: [
+      'El Hormiguero 13.5% · year\'s last duel against La Revuelta',
+      'Dec 23 · Como Dios manda 11.7% tops Hitster 10.6%',
+      'Cueva de Nerja 2027 · Malú, Rosana, Pablo López & Mercé',
+      'Doomsday · $1bn in six days',
       'Forqué 2026 · La bola negra, El castillo, Bardem & Luengo',
       'Ratings Dec 19 · Juego de pelotas 9.5% as Telecinco hits 6.4%',
       'Asecan 2026 · La luz by Fernando Franco wins in Seville',
