@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-24",
+  "quote": {
+    "es": "Deberíamos olvidar las pequeñas eficiencias, digamos el 97 % de las veces: la optimización prematura es la raíz de todo mal.",
+    "en": "We should forget about small efficiencies, say about 97% of the time: premature optimization is the root of all evil.",
+    "author": "Donald Knuth",
+    "source": "https://en.wikiquote.org/wiki/Donald_Knuth"
+  },
+  "events": [
+    {
+      "year": 1952,
+      "es": "El 24 de diciembre de 1952 el prototipo WB771 del Handley Page Victor, bombardero estratégico británico a reacción, realiza su primer vuelo en Boscombe Down pilotado por Hedley Hazelden: 17 minutos en el aire.",
+      "en": "On 24 December 1952 the prototype WB771 of the Handley Page Victor, a British jet strategic bomber, makes its maiden flight at Boscombe Down piloted by Hedley Hazelden: 17 minutes in the air.",
+      "source": "https://en.wikipedia.org/wiki/Handley_Page_Victor"
+    },
+    {
+      "year": 1966,
+      "es": "El 24 de diciembre de 1966 la sonda soviética Luna 13 aluniza suavemente en el Oceanus Procellarum a las 18:01 UT y se convierte en la tercera nave en posarse con éxito en la Luna, con un penetrómetro para medir la resistencia del regolito.",
+      "en": "On 24 December 1966 the Soviet probe Luna 13 soft-lands in Oceanus Procellarum at 18:01 UT, becoming the third spacecraft to land successfully on the Moon, carrying a penetrometer to measure the strength of the regolith.",
+      "source": "https://en.wikipedia.org/wiki/Luna_13"
+    },
+    {
+      "year": 1968,
+      "es": "El 24 de diciembre de 1968 el Apolo 8 entra en órbita lunar a las 09:59 UTC: Borman, Lovell y Anders son los primeros humanos en orbitar la Luna, y ese día Anders fotografía el «amanecer de la Tierra» y la tripulación lee en directo los diez primeros versículos del Génesis.",
+      "en": "On 24 December 1968 Apollo 8 enters lunar orbit at 09:59 UTC: Borman, Lovell and Anders become the first humans to orbit the Moon, and that day Anders photographs the Earthrise and the crew reads the first ten verses of Genesis live on television.",
+      "source": "https://en.wikipedia.org/wiki/Apollo_8"
+    },
+    {
+      "year": 1979,
+      "es": "El 24 de diciembre de 1979 despega desde Kourou (Guayana Francesa) el primer cohete Ariane 1, en el vuelo L-O1: el debut de la familia de lanzadores europea, que termina con éxito.",
+      "en": "On 24 December 1979 the first Ariane 1 rocket lifts off from Kourou (French Guiana) on flight L-O1: the debut of the European launcher family, which ends successfully.",
+      "source": "https://en.wikipedia.org/wiki/Ariane_1"
+    }
+  ],
+  "comic": {
+    "es": [
+      "/images/comic/2026-12-24-es-1.png",
+      "/images/comic/2026-12-24-es-2.png",
+      "/images/comic/2026-12-24-es-3.png"
+    ],
+    "en": [
+      "/images/comic/2026-12-24-en-1.png",
+      "/images/comic/2026-12-24-en-2.png",
+      "/images/comic/2026-12-24-en-3.png"
+    ],
+    "altEs": "Viñeta de tres paneles en el laboratorio del AIT, con un pequeño árbol de Navidad: El Director, con su taza de café, pregunta «Punkarra, ¿optimizado el código?» y Dr. Punkarra responde «Sí. Antes de escribirlo.»; en el segundo panel, El Director pregunta «¿Y funciona?» y Punkarra, señalando el monitor en blanco, contesta «Todavía no existe.»; en el tercero, El Director, levantando la taza, sentencia «¡Perfecto! A producción.» y Punkarra, con los brazos cruzados, replica «Es la raíz del mal.»",
+    "altEn": "Three-panel strip in the AIT laboratory, with a small Christmas tree: the Director, coffee mug in hand, asks \"Punkarra, code optimized?\" and Dr. Punkarra answers \"Yes. Before writing it.\"; in the second panel, the Director asks \"And it works?\" and Punkarra, pointing at the blank monitor, replies \"It doesn't exist yet.\"; in the third, the Director, raising his mug, rules \"Perfect! Ship it.\" and Punkarra, arms crossed, answers \"Root of all evil.\""
+  },
+  "comicCultura": {
+    "es": [
+      "/images/comic-cultura/2026-12-24-es-1.png",
+      "/images/comic-cultura/2026-12-24-es-2.png",
+      "/images/comic-cultura/2026-12-24-es-3.png"
+    ],
+    "en": [
+      "/images/comic-cultura/2026-12-24-en-1.png",
+      "/images/comic-cultura/2026-12-24-en-2.png",
+      "/images/comic-cultura/2026-12-24-en-3.png"
+    ],
+    "altEs": "Tira de tres paneles en un bar de conciertos decorado por Navidad: IndiXoXo, señalando un cartel, le dice a HombrePlaneta «¡NOCHEBUENA! TOCA UN GRUPO ARGENTINO.»; él, con los brazos cruzados, media sonrisa y el dedo en alto, responde «LOS PLANETAS. ALCALÁ NORTE.»; ella, con un facepalm y un corazoncito flotando, sentencia «¡Y YO QUE ME ILUSIONÉ!» mientras él enseña un vinilo.",
+    "altEn": "Three-panel strip in a concert bar decorated for Christmas: IndiXoXo, pointing at a poster, tells HombrePlaneta \"CHRISTMAS EVE! ARGENTINE BAND TONIGHT.\"; he, arms crossed, half-smile and finger raised, answers \"LOS PLANETAS. ALCALÁ NORTE.\"; she, facepalm with a little heart floating, declares \"AND I GOT MY HOPES UP!\" while he shows off a vinyl record."
+  }
+}
