@@ -36,6 +36,96 @@ export const CULTURA_CATEGORY_META: Record<
 
 export const CULTURA_ARTICLES: CulturaArticle[] = [
   {
+    slug: 'audiencias-nochebuena-24-diciembre-2026-telepasion-raphael',
+    category: 'tv',
+    motif: 'nochebuena',
+    kanji: '聖',
+    date: '2026-12-26',
+    sources: [
+      {
+        title: "Vertele / elDiario.es — Audiencias del jueves 24 de diciembre de 2026: La 1 lidera la Nochebuena con 'Telepasión', Raphael y Camilo",
+        url: 'https://www.eldiario.es/vertele/noticias/jueves-24-diciembre-2026-rtve-lidera-nochebuena-telepasion-raphael-camilo-oferta-supera-2-millones-espectadores_1_13759601.html',
+      },
+      {
+        title: "FormulaTV — La 1 lidera la Nochebuena con 'Telepasión' y el especial de Raphael",
+        url: 'https://www.formulatv.com/noticias/audiencias-jueves-24-diciembre-telepasion-raphael-139061/',
+      },
+      {
+        title: "Vertele / elDiario.es — Telepasión 2026: el 'secuestro' de un presentador sacude la tradicional gala navideña de RTVE",
+        url: 'https://www.eldiario.es/vertele/noticias/telepasion-2026-secuestro-presentador-sacude-tradicional-gala-navidena-rtve_1_13758853.html',
+      },
+    ],
+    es: {
+      title: "'Telepasión' (24%) y Raphael (22,1%) dan a La 1 la Nochebuena",
+      deck: "La 1 lidera el día con un 14,3% frente al 12,7% de Antena 3, que se queda en 'Lo mejor de cada casa' (13,3%); 'Amigos imaginarios' pincha en Cuatro con un 2,9% y La 2 anota un 8,9% con 'Cómo nos reímos'.",
+      body: [
+        "La Nochebuena televisiva de 2026 se resolvió en favor de RTVE. La 1 terminó el jueves 24 de diciembre como cadena más vista del día con un 14,3% de cuota, por delante del 12,7% de Antena 3, el 9,7% de las autonómicas de la FORTA, el 7,5% de Telecinco, el 5,0% de Cuatro, el 4,8% de laSexta, el 4,1% de La 2 y el 2,2% de La Séptima, según los datos de Kantar Media recogidos por Vertele y FormulaTV. El prime time fue un monólogo de la cadena pública: el mensaje del rey reunió a 1.847.000 espectadores (22%), 'Telepasión' firmó 1.957.000 y un 24%, el especial de Raphael 'Yo sigo siendo aquel' anotó 1.765.000 y un 22,1%, y el de Camilo, 'Noche de cuentos', se quedó en 1.202.000 y un 16,8%.",
+        "El 'show' de RTVE volvió a ser la gala coral de la casa. Más de un centenar de presentadores y catorce números musicales en una parodia ambientada en el hotel Villa Telepasión, con Paula Vázquez y Aitor Albizua al frente y un secuestro de mentira: el botones Javi Hoyos se llevaba a Albizua para quedarse con la conducción. Por el escenario pasaron rostros como David Broncano, Chenoa, Anne Igartiburu, Jordi Hurtado, Jacob Petrus, Lalachus, Mónica López, Manu Sánchez, Grison o Gemma Nierga, y el final se resolvió con una coreografía al ritmo de Bonnie Tyler y su 'Holding Out For A Hero'.",
+        "El resto de la noche, el reparto fue desigual. En Antena 3, el mensaje del rey marcó un 14,1% y 1.178.000 espectadores, 'Lo mejor de cada casa' se quedó en un 13,3% y 1.076.000 y 'Nochebuena con tu cara me suena' en un 11% y 655.000; 'First Dates Nochebuena' firmó un 7,6% y 569.000 en Telecinco; 'Amigos imaginarios' pinchó en Cuatro con un 2,9% y 239.000 frente al 3,1% y 209.000 de 'Cine Sahara'; y La 2 sacó un 8,9% y 635.000 con 'Cómo nos reímos: 70 años de sonrisas'. El minuto de oro llegó a las 21:11 en La 1, con 2.230.820 espectadores y un 26%.",
+        "La sobremesa también sonrió a La 1 y Antena 3: 'Sueños de libertad' logró un 14,6% y 1.291.000, 'Antena 3 Noticias 1' un 23,1% y 2.026.000, 'La Promesa' un 11,4% y 871.000 y 'Pasapalabra' un 11,8% y 902.000. En el 'late', 'Viaje al centro de la tele' marcó un 14,9% y 705.000, y 'First Dates Navidad' un 7,5% y 356.000. En el acumulado de diciembre, Antena 3 sigue al frente con un 12,5% frente a La 1 (11,7%), FORTA (8,8%), Telecinco (8,0%), Cuatro (6,9%), laSexta (5,3%), La 2 (3,1%) y La Séptima (3,0%). En este zine lo dibujamos con un televisor de antenas, un árbol de Navidad y un 24% en pantalla: porque la Nochebuena también se mide en cuota.",
+      ],
+      quote: "«'Telepasión' (24% y 1.957.000) y el especial de Raphael (22,1% y 1.765.000) dan a La 1 la Nochebuena.»",
+    },
+    en: {
+      title: "'Telepasión' (24%) and Raphael (22.1%) hand La 1 Christmas Eve",
+      deck: "La 1 leads the day with 14.3% against Antena 3's 12.7%, which settles for 'Lo mejor de cada casa' (13.3%); 'Amigos imaginarios' flops on Cuatro at 2.9% and La 2 scores 8.9% with 'Cómo nos reímos'.",
+      body: [
+        "TV's Christmas Eve 2026 went RTVE's way. La 1 finished Thursday, December 24 as the day's most-watched channel with a 14.3% share, ahead of Antena 3 (12.7%), FORTA regional channels (9.7%), Telecinco (7.5%), Cuatro (5.0%), laSexta (4.8%), La 2 (4.1%) and La Séptima (2.2%), according to Kantar Media data reported by Vertele and FormulaTV. Prime time was a monologue for the public broadcaster: the king's message drew 1,847,000 viewers (22%), 'Telepasión' scored 1,957,000 and 24%, Raphael's special 'Yo sigo siendo aquel' took 1,765,000 and 22.1%, and Camilo's 'Noche de cuentos' stayed at 1,202,000 and 16.8%.",
+        "RTVE's show was once again the house's ensemble gala. More than a hundred presenters and fourteen musical numbers in a parody set at the Hotel Villa Telepasión, led by Paula Vázquez and Aitor Albizua with a fake kidnapping: bellboy Javi Hoyos carried off Albizua to take over hosting. Faces such as David Broncano, Chenoa, Anne Igartiburu, Jordi Hurtado, Jacob Petrus, Lalachus, Mónica López, Manu Sánchez, Grison and Gemma Nierga came through, and the finale was a choreography to Bonnie Tyler's 'Holding Out For A Hero'.",
+        "The rest of the night was unevenly split. On Antena 3, the king's message scored 14.1% and 1,178,000 viewers, 'Lo mejor de cada casa' took 13.3% and 1,076,000 and 'Nochebuena con tu cara me suena' 11% and 655,000; 'First Dates Nochebuena' posted 7.6% and 569,000 on Telecinco; 'Amigos imaginarios' flopped on Cuatro with 2.9% and 239,000 against 3.1% and 209,000 for 'Cine Sahara'; and La 2 pulled 8.9% and 635,000 with 'Cómo nos reímos: 70 años de sonrisas'. The golden minute came at 21:11 on La 1, with 2,230,820 viewers and 26%.",
+        "The afternoon also smiled on La 1 and Antena 3: 'Sueños de libertad' hit 14.6% and 1,291,000, 'Antena 3 Noticias 1' 23.1% and 2,026,000, 'La Promesa' 11.4% and 871,000 and 'Pasapalabra' 11.8% and 902,000. In late night, 'Viaje al centro de la tele' scored 14.9% and 705,000, and 'First Dates Navidad' 7.5% and 356,000. In the December cumulative, Antena 3 stays ahead with 12.5% against La 1 (11.7%), FORTA (8.8%), Telecinco (8.0%), Cuatro (6.9%), laSexta (5.3%), La 2 (3.1%) and La Séptima (3.0%). In this zine we draw it with an antenna TV, a Christmas tree and a 24% on screen: because Christmas Eve is also measured in share.",
+      ],
+      quote: "'Telepasión' (24% and 1,957,000) and Raphael's special (22.1% and 1,765,000) hand La 1 Christmas Eve.",
+    },
+  },
+  {
+    slug: 'holika-festival-2027-marco-carola-calahorra',
+    category: 'festivales',
+    motif: 'holika',
+    kanji: '神',
+    date: '2026-12-26',
+    sources: [
+      {
+        title: 'La Rioja — Holika anuncia sus primeros artistas para 2027',
+        url: 'https://www.larioja.com/culturas/musica/holika-anuncia-primeros-artistas-2027-20261224121653-nt.html',
+      },
+      {
+        title: 'ModoFestival — Holika Festival 2027: Marco Carola, Paco Osuna y los primeros nombres para Calahorra',
+        url: 'https://modofestival.es/holika-festival-2027-marco-carola-primeros-nombres-abonos-calahorra/',
+      },
+      {
+        title: 'Holika Festival — web oficial (Chapter IX · The Age of Gods · 1–3 de julio de 2027, Calahorra)',
+        url: 'https://www.holikafestival.com/',
+      },
+      {
+        title: 'Europa Press — Marco Carola encabezará Holika Festival 2027 en Calahorra',
+        url: 'https://www.europapress.es/la-rioja/noticia-marco-carola-encabezara-holika-festival-2027-calahorra-20261225102448.html',
+      },
+    ],
+    es: {
+      title: 'Holika Festival 2027 se cita en Calahorra del 1 al 3 de julio con Marco Carola, Paco Osuna y 4 Of A Kind',
+      deck: "La novena edición, bautizada 'Chapter IX · The Age of Gods', anuncia un primer avance de nueve nombres para tres jornadas —la edición de 2026 duró cinco días— con abonos desde 39,99 euros, VIP a 144,99 y parking a 30; Arcadia y las entradas por días siguen pendientes.",
+      body: [
+        "Holika Festival ya tiene fecha y primer cartel. La organización anunció el jueves 24 de diciembre el primer avance de su novena edición, bautizada 'Chapter IX · The Age of Gods', que se celebrará en Calahorra (La Rioja) del jueves 1 al sábado 3 de julio de 2027 en el recinto habilitado junto al parking de la Catedral, a orillas del río Cidacos. La nota de prensa y la web oficial hablan de tres jornadas; que el anuncio de La Rioja diga «del 1 al 4» se explica porque la sesión del sábado se prolonga hasta la madrugada del domingo, sin que exista una cuarta jornada. La pasada edición, 'Chapter VIII · The Eternal Flame', se estiró cinco días, del 1 al 5 de julio de 2026.",
+        "El primer avance lo encabezan dos pesos pesados del techno: el italiano Marco Carola, creador de la fiesta Music On, y el barcelonés Paco Osuna, ligado a Mindshake. A su lado aparecen 4 Of A Kind —el dúo formado por D-Block & S-te-Fan y Sub Zero Project, con exclusiva en España—, Aaron Sevilla con P. Rivas (repetidores respecto a 2026), el neerlandés Maddix, Ilario Alicante, Coone, el aragonés Andrés Campo y Kasia. Nueve nombres para una mezcla de techno y hardstyle que la organización irá completando en las próximas semanas.",
+        "Las entradas ya están a la venta en la web oficial del festival. El abono general parte de 39,99 euros, el VIP cuesta 144,99 y el parking se vende por 30 euros; por ahora no hay abonos de día ni reparto de artistas por jornada. La organización ha dejado para más adelante otros dos extras que suelen preguntar los asistentes: Arcadia y el camping, que figuran como «próximamente» en la página. La edición de 2026 fue la más larga de la historia del festival y esta recorta el calendario a tres días de música.",
+        "El anuncio llega en plena campaña navideña, cuando el calendario de festivales de 2027 empieza a cerrarse en La Rioja y en el resto del país. Holika mantiene su apuesta por la electrónica en Calahorra, con la Catedral como vecina y el Cidacos como telón de fondo, y reparte su programación entre techno y hardstyle a lo largo de tres jornadas de tarde y noche. Europa Press recogió el viernes 25 que Marco Carola encabezará la edición. En este zine lo dibujamos con un escenario, dos torres de altavoces y un sol de julio: porque Calahorra ya tiene fecha y primer cartel.",
+      ],
+      quote: "«'Chapter IX · The Age of Gods': del 1 al 3 de julio de 2027 en Calahorra, con abonos desde 39,99 euros.»",
+    },
+    en: {
+      title: 'Holika Festival 2027 sets Calahorra dates for July 1–3 with Marco Carola, Paco Osuna and 4 Of A Kind',
+      deck: "The ninth edition, titled 'Chapter IX · The Age of Gods', announces an opening wave of nine names across three days — the 2026 edition ran for five — with passes from €39.99, VIP at €144.99 and parking at €30; Arcadia and day tickets are still pending.",
+      body: [
+        "Holika Festival has a date and its first names. Organisers announced on Thursday, December 24 the opening wave for the ninth edition, titled 'Chapter IX · The Age of Gods', running in Calahorra (La Rioja) from Thursday, July 1 to Saturday, July 3, 2027 at the site next to the Cathedral car park, on the banks of the Cidacos river. The press release and the official site speak of three days; La Rioja's report saying 'July 1 to 4' is because Saturday's session runs into the early hours of Sunday, with no fourth day. Last year's edition, 'Chapter VIII · The Eternal Flame', stretched across five days, July 1–5, 2026.",
+        "The first wave is led by two techno heavyweights: Italian Marco Carola, founder of the Music On party, and Barcelona's Paco Osuna, tied to Mindshake. Alongside them are 4 Of A Kind — the duo of D-Block & S-te-Fan and Sub Zero Project, exclusive to Spain —, Aaron Sevilla with P. Rivas (both back from 2026), Dutchman Maddix, Ilario Alicante, Coone, Andrés Campo from Aragón and Kasia. Nine names for a mix of techno and hardstyle that the festival will complete in the coming weeks.",
+        "Tickets are on sale on the official site. A general pass starts at €39.99, VIP costs €144.99 and parking is €30; for now there are no day tickets or day-by-day artist split. Organisers are holding back two extras regulars usually ask about: Arcadia and camping, both listed as 'coming soon' on the page. The 2026 edition was the longest in the festival's history and this one trims the calendar to three days of music.",
+        "The announcement lands in the middle of the Christmas season, as the 2027 festival calendar starts to firm up in La Rioja and across the country. Holika keeps its bet on electronic music in Calahorra, with the Cathedral next door and the Cidacos in the background, and spreads its bill across techno and hardstyle over three afternoon and evening days. Europa Press reported on Friday the 25th that Marco Carola will headline the edition. In this zine we draw it with a stage, two speaker towers and a July sun: because Calahorra already has a date and a first lineup.",
+      ],
+      quote: "'Chapter IX · The Age of Gods': July 1–3, 2027 in Calahorra, with passes from €39.99.",
+    },
+  },
+  {
     slug: 'audiencias-miercoles-23-diciembre-hormiguero-hitster',
     category: 'tv',
     motif: 'hitster',
@@ -827,7 +917,7 @@ export const CULTURA_ARTICLES: CulturaArticle[] = [
     category: 'series',
     motif: 'varita',
     kanji: '杖',
-    date: '2026-12-14',
+    date: '2026-12-26',
     sources: [
       {
         title: 'FormulaTV — J.K. Rowling no acudirá a la premiere de la serie de Harry Potter de HBO en Londres',
@@ -841,28 +931,36 @@ export const CULTURA_ARTICLES: CulturaArticle[] = [
         title: 'Swissinfo / EFE — J. K. Rowling no asistirá al estreno en Londres de la muy esperada serie de Harry Potter',
         url: 'https://www.swissinfo.ch/spa/j.-k.-rowling-no-asistir%C3%A1-al-estreno-en-londres-de-la-muy-esperada-serie-de-harry-potter/92534193',
       },
+      {
+        title: 'Vertele / elDiario.es — Qué aporta la serie de Harry Potter: 4 aciertos y una duda que definen el gran estreno de HBO Max',
+        url: 'https://www.eldiario.es/vertele/analisis/harry-potter-serie-hbo-estreno-que-aporta-aciertos-diferencias-peliculas-libros_1_13758840.html',
+      },
+      {
+        title: "SensaCine — Crítica de 'Harry Potter' de HBO Max: el regreso a una nostalgia no deseada",
+        url: 'https://www.sensacine.com/noticias/series/noticia-1000235408/',
+      },
     ],
     es: {
-      title: 'Harry Potter llega a HBO Max el 25 de diciembre: Rowling se queda fuera de la alfombra roja de Londres',
-      deck: 'La primera serie de la saga se presenta el 16 de diciembre en Leicester Square sin su autora, que ha alegado «asuntos de familia» y ha asegurado estar «encantada» con el resultado. Los dos primeros capítulos adaptan La piedra filosofal y el plan es llevar los siete libros a pantalla a lo largo de una década.',
+      title: "'Harry Potter' ya está en HBO Max: críticas entre la fidelidad al libro y la nostalgia innecesaria",
+      deck: "HBO Max estrenó el 25 de diciembre los dos primeros de los ocho episodios; el resto llega cada lunes en España desde el 4 de enero. La crítica aplaude el reparto infantil y una Diagon Alley a la altura de la saga, celebra el ritmo pausado y discute si la serie era necesaria o si Paapa Essiedu paga el precio de ser Snape.",
       body: [
-        'La primera serie de televisión de Harry Potter tendrá su gran presentación el miércoles 16 de diciembre en Leicester Square, en Londres, pero faltará la persona que empezó todo. J. K. Rowling no asistirá al preestreno, según ha confirmado HBO a The Hollywood Reporter, y la propia autora ha alegado «asuntos de familia» para justificar su ausencia. En un mensaje en X no ha ocultado que «para ser sincera, las alfombras rojas no son mi lugar favorito», y ha añadido: «Estoy encantada con la serie y espero que a los fans les guste tanto como a mí».',
-        "La serie, titulada sencillamente 'Harry Potter', se estrena el 25 de diciembre en HBO Max. La primera temporada consta de ocho episodios y sus dos primeros capítulos adaptan 'Harry Potter y la piedra filosofal', el libro con el que los lectores conocieron a Harry y a sus amigos en Hogwarts. La ficción la han desarrollado Francesca Gardiner y Mark Mylod, y Rowling figura como productora ejecutiva: sigue ligada a la franquicia y, según la cadena, el plan es adaptar los siete libros a lo largo de una década. El reparto, renovado por completo respecto a las películas, es uno de los grandes reclamos del proyecto.",
-        'La ausencia adquiere peso por el contexto. Desde 2020, las posiciones de Rowling sobre los derechos de las personas trans han marcado una distancia pública con el trío protagonista de las películas —Daniel Radcliffe, Emma Watson y Rupert Grint salieron en defensa de las personas trans—, y la autora llegó a decir en 2024 que no perdonaría a Radcliffe y Watson si se disculpasen. A ello se suman sus donaciones a organizaciones que han litigado por la definición legal de mujer y su propio fondo para financiar acciones judiciales, lo que ha alimentado llamamientos al boicot de la serie.',
-        'Más allá de la polémica, el 25 de diciembre será la prueba de fuego: la serie se medirá con la nostalgia de ocho películas y con la exigencia de una adaptación más fiel a los libros. Que su creadora vea el estreno desde casa es, en sí mismo, el primer titular del regreso a Hogwarts. En este zine lo dibujamos con una varita, unas gafas redondas y un rayo: porque la magia también se hereda, aunque quien la escribió prefiera no pisar la alfombra roja.',
+        "La nueva 'Harry Potter' ya está en HBO Max. La serie estrenó el viernes 25 de diciembre sus dos primeros episodios, presentados una semana antes en Leicester Square con J. K. Rowling ausente, y el resto de la primera temporada llegará en España cada lunes a partir del 4 de enero. Son ocho episodios en total, los dos primeros adaptan 'Harry Potter y la piedra filosofal', la ficción la han desarrollado Francesca Gardiner y Mark Mylod y Rowling sigue como productora ejecutiva; el plan de la cadena es llevar los siete libros a pantalla a lo largo de una década. El trío protagonista es nuevo: Dominic McLaughlin, Arabella Stanton y Alastair Stout salieron de un proceso de casting por el que pasaron unos 40.000 niños.",
+        "La primera criba de críticas ya ha visto los dos capítulos. Vertele habla de «4 aciertos y una duda»: la fidelidad página a página al libro, el tiempo para respirar —más de ocho horas de serie frente a las dos y media de la primera película; el primer capítulo pasa de una hora y adapta unas 60 páginas que el filme despachaba en unos 20 minutos—, el reparto infantil y una ambientación 'muggle' de los noventa muy cuidada. También destaca los fichajes de Lox Pratt como Draco y Rory Wilmot como Neville. La duda es si el público irá con la mente abierta y cómo digerirá a Paapa Essiedu como Snape.",
+        "SensaCine, por su parte, no se anda con rodeos en su crítica: «Es totalmente innecesaria, pero funcionará y será todo un éxito». El texto aplaude a los jóvenes protagonistas, valora que la serie tenga tiempo para desarrollar personajes que las películas apenas tocaban —pone como ejemplo a Petunia, con más arco gracias a Bel Powley— y celebra una Diagon Alley digna de la saga, un Dumbledore más divertido y una McGonagall estupenda, aunque recuerda que Maggie Smith es muy difícil de superar. También señala que Hogwarts parece más pequeño que en el cine y que, fuera de la pantalla, la sombra de las opiniones de Rowling sigue pesando.",
+        "La ausencia de Rowling sigue marcando el regreso a Hogwarts. Desde 2020, sus posiciones sobre los derechos de las personas trans han abierto una distancia pública con Daniel Radcliffe, Emma Watson y Rupert Grint, que salieron en defensa de las personas trans; la autora llegó a decir en 2024 que no perdonaría a Radcliffe y Watson si se disculpasen. La serie, mientras, se mide ya con la nostalgia de ocho películas y con la exigencia de una adaptación más fiel a los libros. En este zine lo dibujamos con una varita, unas gafas redondas y un rayo: porque la magia también se hereda, aunque quien la escribió prefiera no pisar la alfombra roja.",
       ],
-      quote: '«Estoy encantada con la serie y espero que a los fans les guste tanto como a mí», escribió Rowling.',
+      quote: '«Es totalmente innecesaria, pero funcionará y será todo un éxito», resume SensaCine.',
     },
     en: {
-      title: 'Harry Potter arrives on HBO Max on December 25: Rowling stays off the London red carpet',
-      deck: `The saga's first series premieres on December 16 in Leicester Square without its author, who cited "family matters" and said she is "delighted" with the result. The first two episodes adapt The Philosopher's Stone, and the plan is to bring all seven books to screen over a decade.`,
+      title: "'Harry Potter' is now on HBO Max: reviews split between book fidelity and unnecessary nostalgia",
+      deck: `HBO Max released the first two of its eight episodes on December 25; the rest arrive weekly in Spain from January 4. Critics praise the child cast and a Diagon Alley worthy of the saga, welcome the slower pace and argue over whether the series was necessary or whether Paapa Essiedu pays for being Snape.`,
       body: [
-        `The first Harry Potter television series will have its big premiere on Wednesday, December 16 in Leicester Square, London, but the person who started it all will be missing. J. K. Rowling will not attend the launch, as HBO confirmed to The Hollywood Reporter, and the author herself cited "family matters" to explain her absence. In a message on X she did not hide that, "to be honest, red carpets aren't my favourite place," adding: "I'm thrilled with the series and hope the fans love it as much as I do."`,
-        `The series, simply titled 'Harry Potter', premieres on December 25 on HBO Max. The first season runs eight episodes and its first two chapters adapt 'Harry Potter and the Sorcerer's Stone', the book that introduced readers to Harry and his friends at Hogwarts. The show was developed by Francesca Gardiner and Mark Mylod, and Rowling serves as an executive producer: she remains tied to the franchise and, according to the network, the plan is to adapt all seven books over a decade. The cast, entirely renewed from the films, is one of the project's big draws.`,
-        `The absence carries weight because of the context. Since 2020, Rowling's positions on transgender rights have marked a public rift with the films' lead trio —Daniel Radcliffe, Emma Watson and Rupert Grint spoke up in defence of trans people— and in 2024 the author said she would not forgive Radcliffe and Watson if they apologised. On top of that are her donations to organisations that have litigated over the legal definition of woman and her own fund to finance legal action, which has fuelled calls to boycott the series.`,
-        `Beyond the controversy, December 25 will be the real test: the series will be measured against the nostalgia of eight films and the demand for a more faithful adaptation of the books. That its creator watches the premiere from home is, in itself, the first headline of the return to Hogwarts. In this zine we draw it with a wand, round glasses and a lightning bolt: because magic is inherited too, even if the person who wrote it would rather not step on the red carpet.`,
+        `The new 'Harry Potter' is already on HBO Max. The series released its first two episodes on Friday, December 25, unveiled a week earlier in Leicester Square with J. K. Rowling absent, and the rest of the first season will arrive in Spain every Monday from January 4. There are eight episodes in total, the first two adapt 'Harry Potter and the Philosopher's Stone', the show was developed by Francesca Gardiner and Mark Mylod and Rowling remains an executive producer; the network's plan is to adapt all seven books over a decade. The lead trio is new: Dominic McLaughlin, Arabella Stanton and Alastair Stout came out of a casting process that saw around 40,000 children.`,
+        `The first wave of reviews has already watched the two chapters. Vertele frames it as 'four wins and one doubt': page-by-page fidelity to the book, room to breathe — more than eight hours of series against the two and a half hours of the first film; the first episode runs over an hour and adapts some 60 pages that the movie covered in about 20 minutes —, the child cast and a carefully drawn 1990s 'muggle' atmosphere. It also highlights the signings of Lox Pratt as Draco and Rory Wilmot as Neville. The doubt is whether audiences will come with an open mind and how they will take Paapa Essiedu as Snape.`,
+        `SensaCine, for its part, pulls no punches in its review: 'It is entirely unnecessary, but it will work and it will be a hit.' The piece praises the young leads, values the series having time to develop characters the films barely touched — it cites Petunia, given more of an arc by Bel Powley — and welcomes a Diagon Alley worthy of the saga, a funnier Dumbledore and a great McGonagall, though it notes Maggie Smith is very hard to beat. It also points out that Hogwarts looks smaller than on film and that, off screen, the shadow of Rowling's views still weighs.`,
+        `Rowling's absence continues to mark the return to Hogwarts. Since 2020, her positions on transgender rights have opened a public rift with Daniel Radcliffe, Emma Watson and Rupert Grint, who spoke up in defence of trans people; in 2024 the author said she would not forgive Radcliffe and Watson if they apologised. The series, meanwhile, is already being measured against the nostalgia of eight films and the demand for a more faithful adaptation of the books. In this zine we draw it with a wand, round glasses and a lightning bolt: because magic is inherited too, even if the person who wrote it would rather not step on the red carpet.`,
       ],
-      quote: `"I'm thrilled with the series and hope the fans love it as much as I do," Rowling wrote.`,
+      quote: `'It is entirely unnecessary, but it will work and it will be a hit,' SensaCine sums up.`,
     },
   },
   {
@@ -1964,13 +2062,6 @@ export interface AgendaEvent {
 
 export const CULTURA_AGENDA: AgendaEvent[] = [
   {
-    name: 'Harry Potter · Serie HBO Max',
-    kanji: '杖',
-    place: 'HBO Max · España',
-    window: { es: '25 DIC 2026 · confirmado', en: 'DEC 25, 2026 · confirmed' },
-    url: 'https://www.hbomax.com/es/es',
-  },
-  {
     name: 'La bola negra · Movistar Plus+',
     kanji: '黒',
     place: 'España · Netflix internacional',
@@ -2090,6 +2181,13 @@ export const CULTURA_AGENDA: AgendaEvent[] = [
     url: 'https://www.resurrectionfest.es/',
   },
   {
+    name: 'Holika Festival 2027 · Chapter IX',
+    kanji: '神',
+    place: 'Calahorra · Parking de la Catedral',
+    window: { es: '1–3 JUL 2027 · confirmado', en: 'JUL 1–3, 2027 · confirmed' },
+    url: 'https://www.holikafestival.com/',
+  },
+  {
     name: 'Festival Cueva de Nerja 2027 · 64ª edición',
     kanji: '洞',
     place: 'Nerja · Auditorio Manuel del Campo',
@@ -2161,6 +2259,10 @@ export const CULTURA_UI = {
     heroCta2: 'La temporada',
     heroVertical: 'シネマ・ドラマ・テレビ',
     ticker: [
+      'Nochebuena · Telepasión 24% y Raphael 22,1% dan el día a La 1',
+      'Audiencias 24 dic · La 1 14,3% y Antena 3 12,7%',
+      'Holika 2027 · Marco Carola, Paco Osuna y 4 Of A Kind',
+      'Harry Potter · estreno 25 dic: críticas divididas y resto desde el 4 ene',
       'El Hormiguero 13,5% · último duelo del año ante La Revuelta',
       '23 dic · Como Dios manda 11,7% lidera sobre Hitster 10,6%',
       'Cueva de Nerja 2027 · Malú, Rosana, Pablo López y Mercé',
@@ -2256,6 +2358,10 @@ export const CULTURA_UI = {
     heroCta2: 'The season',
     heroVertical: 'シネマ・ドラマ・テレビ',
     ticker: [
+      'Christmas Eve · Telepasión 24% and Raphael 22.1% lead La 1',
+      'Ratings Dec 24 · La 1 14.3% and Antena 3 12.7%',
+      'Holika 2027 · Marco Carola, Paco Osuna & 4 Of A Kind',
+      'Harry Potter · Dec 25 premiere: split reviews, rest from Jan 4',
       'El Hormiguero 13.5% · year\'s last duel against La Revuelta',
       'Dec 23 · Como Dios manda 11.7% tops Hitster 10.6%',
       'Cueva de Nerja 2027 · Malú, Rosana, Pablo López & Mercé',
