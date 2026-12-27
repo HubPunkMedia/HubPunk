@@ -36,11 +36,113 @@ export const CULTURA_CATEGORY_META: Record<
 
 export const CULTURA_ARTICLES: CulturaArticle[] = [
   {
+    slug: 'audiencias-navidad-25-diciembre-2026-la-1-rey-leon-mufasa',
+    category: 'tv',
+    motif: 'leon',
+    kanji: '獅',
+    date: '2026-12-27',
+    sources: [
+      {
+        title: "Vertele / elDiario.es — RTVE ruge el día de Navidad: 'El rey león' lidera la sobremesa y La 1 cierra el 25 de diciembre con un 14,0%",
+        url: 'https://www.eldiario.es/vertele/audiencias-tv/viernes-25-diciembre-2026-rtve-ruge-dia-navidad-el-rey-leon-lidera-noche-deviernes-telecinco_1_13759614.html',
+      },
+      {
+        title: "FormulaTV — 'Mufasa' lidera la noche de Navidad en La 1 con un 13,5% frente al 9,7% de 'Un funeral de locos' en Antena 3",
+        url: 'https://www.formulatv.com/noticias/audiencias-viernes-25-diciembre-139060/',
+      },
+      {
+        title: 'FormulaTV — Ficha de audiencias del viernes 25 de diciembre de 2026',
+        url: 'https://www.formulatv.com/audiencias/2026-12-25/',
+      },
+      {
+        title: 'Barlovento Comunicación — Audiencias del 25 de diciembre de 2026: La 1 14,0% y minuto de oro a las 17:36',
+        url: 'https://barloventocomunicacion.es/audiencias-diarias/audiencias-25-de-diciembre-2026/',
+      },
+      {
+        title: 'FormulaTV — TRECE lidera el día de Navidad en las TDT con las películas de Clint Eastwood al frente',
+        url: 'https://www.formulatv.com/noticias/audiencias-tdt-25-diciembre-clint-eastwood-trece-139063/',
+      },
+    ],
+    es: {
+      title: "'El rey león' (20,6%) y 'Mufasa' (13,5%) dan a La 1 la Navidad: 14,0% del día",
+      deck: "La 1 gana el 25 de diciembre con un 14,0% frente al 9,4% de Antena 3 y un 7,3% de las autonómicas; '¡De viernes!' se hunde en Telecinco con su mínimo del año (8,1% y 536.000) y el Telediario 2 (1.440.000) es lo más visto de la jornada.",
+      body: [
+        "La Navidad de 2026 fue de RTVE de sol a sol. La 1 cerró el viernes 25 de diciembre como cadena más vista del día con un 14,0% de cuota, casi cinco puntos por delante del 9,4% de Antena 3, según los datos de Kantar Media recogidos por Vertele, FormulaTV y Barlovento Comunicación. El tercer puesto fue para las autonómicas de la FORTA (7,3%), por delante del 6,8% de Telecinco, el 6,1% de Cuatro, el 4,8% de laSexta, el 2,9% de La 2 y el 1,4% de La Séptima. La cadena pública no necesitó un solo estreno: ganó con fondo de armario.",
+        "La sobremesa fue suya entera, con tres películas seguidas por encima del 10%: 'El rey león' (2019) marcó un 20,6% y 1.335.000 espectadores, 'Las crónicas de Blancanieves: El cazador y la reina del hielo' un 15,0% y 1.123.000 y 'Ahora los padres son ellos' un 10,6% y 970.000. En ese tramo de la tarde llegó también el minuto de oro de la jornada, a las 17:36 en La 1, con 1.654.050 espectadores y un 24%. El prime time repitió guion con 'Mufasa: El rey león', 13,5% y 1.388.000, y 'Emma y el jaguar negro', 11,0% y 644.000; Antena 3 opuso 'Un funeral de locos' (9,7% y 957.000), Cuatro 'Red One' (6,3% y 553.000) y La 2 se quedó en un 3,5% y 336.000 con 'Cifras y letras. Navidad'.",
+        "El batacazo del día lo firmó Telecinco. Después de un 'First Dates' digno (8,1% y 875.000), '¡De viernes!' se quedó en un 8,1% y 536.000 espectadores, su mínimo del año en cuota y en audiencia, en la noche del viernes que la cadena reserva a su revista. El 'late night' confirmó el bajón de las generalistas: 8,7% y 242.000 para la segunda película de La 1, 7,3% y 241.000 en Cuatro con 'Matar a santa', 5,5% y 230.000 para 'Palmeras en la nieve' en Antena 3 y un 3,4% y 83.000 para 'Gran Madrid Show'. La fiesta, otra vez, estaba en la sobremesa.",
+        "La mañana tampoco fue pequeña: La 1 repuso el especial de Raphael 'Yo sigo siendo aquel' (12,3% y 395.000), 'Telepasión' (11,4% y 447.000) y 'Viaje al centro de la tele' (14,2% y 680.000), y sus informativos fueron lo más visto del día, con 1.440.000 espectadores (13,5%) en el Telediario 2 y un 17,5% y 1.076.000 en el Telediario 1; 'Antena 3 Noticias 1' mandó en su franja con un 21,1% y 1.304.000. En las TDT, el día fue para TRECE y su ciclo de Clint Eastwood, con 'La muerte tiene un precio' y 'Por un puñado de dólares' al frente y por encima de La 2 en el cómputo de la jornada. En el acumulado de diciembre hasta el día 25, Antena 3 sigue primera (12,4%) y La 1 recorta a 11,8%, con FORTA 8,7%, Telecinco 7,9%, Cuatro 6,9%, laSexta 5,3%, La 2 3,1% y La Séptima 2,9%. En este zine lo dibujamos con una melena de puntos saliendo de un televisor de antenas y un 14,0% en la bandeja inferior: porque la Navidad también se mide en rugidos.",
+      ],
+      quote: "«'El rey león' (20,6% y 1.335.000) y 'Mufasa' (13,5% y 1.388.000): La 1 no estrena nada en Navidad y aun así gana el día entera.»",
+    },
+    en: {
+      title: "'The Lion King' (20.6%) and 'Mufasa' (13.5%) give La 1 Christmas: 14.0% of the day",
+      deck: "La 1 wins December 25 with 14.0% against Antena 3's 9.4% and the regional channels' 7.3%; Telecinco's '¡De viernes!' hits its yearly low (8.1% and 536,000) and Telediario 2 (1,440,000) is the day's most-watched show.",
+      body: [
+        "Christmas 2026 belonged to RTVE from sunrise to bedtime. La 1 closed Friday, December 25 as the most-watched channel of the day with a 14.0% share, nearly five points ahead of Antena 3's 9.4%, according to Kantar Media data reported by Vertele, FormulaTV and Barlovento Comunicación. Third place went to the FORTA regional network (7.3%), ahead of Telecinco (6.8%), Cuatro (6.1%), laSexta (4.8%), La 2 (2.9%) and La Séptima (1.4%). The public channel did not need a single premiere to win: it went deep into the archive.",
+        "The afternoon was entirely its own, with three films above a 10% share in a row: 'The Lion King' (2019) took 20.6% and 1,335,000 viewers, the Snow White spin-off 'Las crónicas de Blancanieves: El cazador y la reina del hielo' 15.0% and 1,123,000, and 'Ahora los padres son ellos' 10.6% and 970,000. The day's golden minute arrived in that same stretch, at 17:36 on La 1, with 1,654,050 viewers and 24%. Prime time repeated the script with 'Mufasa: The Lion King' (13.5% and 1,388,000) and 'Emma y el jaguar negro' (11.0% and 644,000); Antena 3 countered with 'Un funeral de locos' (9.7% and 957,000), Cuatro with 'Red One' (6.3% and 553,000), and La 2 stayed at 3.5% and 336,000 with the Christmas 'Cifras y letras'.",
+        "The flop of the day came from Telecinco. After a decent 'First Dates' (8.1% and 875,000), its Friday variety show '¡De viernes!' fell to 8.1% and 536,000 — its lowest figures of the year in both share and viewers. Late night confirmed the slump of the national networks: 8.7% and 242,000 for La 1's second feature, 7.3% and 241,000 for 'Matar a santa' on Cuatro, 5.5% and 230,000 for 'Palmeras en la nieve' on Antena 3, and 3.4% and 83,000 for 'Gran Madrid Show'. The party, again, was at teatime.",
+        "The morning was no sideshow either: La 1 reran Raphael's special 'Yo sigo siendo aquel' (12.3% and 395,000), 'Telepasión' (11.4% and 447,000) and 'Viaje al centro de la tele' (14.2% and 680,000), and its newscasts were the day's most-watched programmes, with 1,440,000 viewers (13.5%) for Telediario 2 and 17.5% and 1,076,000 for Telediario 1, while 'Antena 3 Noticias 1' led its slot with 21.1% and 1,304,000. Among the digital channels the day went to TRECE and its Clint Eastwood cycle, with 'La muerte tiene un precio' and 'A Fistful of Dollars' on top and ahead of La 2 overall. In the December cumulative through the 25th, Antena 3 still leads (12.4%) with La 1 closing to 11.8%, FORTA 8.7%, Telecinco 7.9%, Cuatro 6.9%, laSexta 5.3%, La 2 3.1% and La Séptima 2.9%. In this zine we draw it with a halftone mane bursting out of an antenna TV and a 14.0% in the lower third: because Christmas is measured in roars too.",
+      ],
+      quote: "'The Lion King' (20.6% and 1,335,000) and 'Mufasa' (13.5% and 1,388,000): La 1 premieres nothing for Christmas and still owns the whole day.",
+    },
+  },
+  {
+    slug: 'clint-eastwood-muere-96-anos-adios-hollywood',
+    category: 'cine',
+    motif: 'eastwood',
+    kanji: '東',
+    date: '2026-12-27',
+    sources: [
+      {
+        title: "eCartelera — Muere Clint Eastwood, inigualable actor y director de Hollywood, a los 96 años",
+        url: 'https://www.ecartelera.com/noticias/muere-clint-eastwood-84172/',
+      },
+      {
+        title: 'BBC Mundo — Muere a los 96 años el icónico actor y director Clint Eastwood, legendario «hombre duro» de Hollywood',
+        url: 'https://www.bbc.com/mundo/articles/cmvggd29wee7o',
+      },
+      {
+        title: 'eCartelera — De Schwarzenegger a DiCaprio: Hollywood reacciona a la muerte de Clint Eastwood',
+        url: 'https://www.ecartelera.com/noticias/hollywood-reacciona-muerte-clint-eastwood-84174/',
+      },
+      {
+        title: 'FormulaTV — TRECE lidera el día de Navidad en las TDT con las películas de Clint Eastwood al frente',
+        url: 'https://www.formulatv.com/noticias/audiencias-tdt-25-diciembre-clint-eastwood-trece-139063/',
+      },
+      {
+        title: 'Deadline — Clint Eastwood dies aged 96',
+        url: 'https://deadline.com/2026/12/clint-eastwood-dead-age-96-1237257065/',
+      },
+    ],
+    es: {
+      title: "Muere Clint Eastwood a los 96: el último hombre duro de Hollywood se fue rodando",
+      deck: "Falleció el martes 22 de diciembre por causas naturales en su rancho de Carmel (California), según confirmó su representante y portavoz familiar, Susie Arons; funeral privado. Cuatro Oscar como director y productor, alcalde de Carmel-by-the-Sea y 'Jurado Nº2' (2024) como última película.",
+      body: [
+        "Clint Eastwood murió el martes 22 de diciembre de 2026 a los 96 años. Su representante y portavoz de la familia, Susie Arons, confirmó el fallecimiento por causas naturales y lo situó en casa: «Murió en calma en su rancho de Carmel, California, rodeado de colinas ondulantes y de robles, madroños y pinos centenarios». El funeral será privado, solo para sus hijos y familia, y no se dieron más detalles sobre las circunstancias. Nacido el 31 de mayo de 1930 en San Francisco, su carrera va del primer papel acreditado en 1955 a una película dirigida y protagonizada ya pasados los noventa.",
+        "Dejó cuatro Oscars —dirección y producción de 'Sin perdón' (1992) y de 'Million Dollar Baby' (2004)— y dos nominaciones como actor por esas mismas películas, porque a Eastwood nunca le premió la Academia por actuar. Leone le dio un poncho y una silueta ('Por un puñado de dólares', 'El bueno, el feo y el malo'), la serie 'Rawhide' lo hizo serial y en 1971 llegó Harry Callahan, el inspector de San Francisco que interpretó cinco veces y del que salió ese «Anda, alégrame el día». Después vendrían 'Los puentes de Madison', 'Gran Torino' o 'El francotirador', los escenarios de Warner y Paramount y un capítulo de política local: alcalde de Carmel-by-the-Sea entre 1986 y 1988, donde había rescatado y restaurado el Mission Ranch.",
+        "Las reacciones llenaron el resto de la semana. Su compañero en 'Sin perdón' y 'Million Dollar Baby', Morgan Freeman, habló de «un amigo» con «talento excepcional, sabiduría serena y generosidad de espíritu»; Steven Spielberg, que lo conocía desde 1971, de alguien que «creó algunas de las mejores películas de los últimos 55 años» y a quien «con el paso del tiempo» echaría «de menos cada vez más»; Joe Russo sentenció en X que «no era solo una estrella de cine; él ERA Hollywood». Arnold Schwarzenegger recordó que «de niños, todos soñamos con conocer a nuestros ídolos» y que él logró «que el mío se convirtiera en mi colega»; Viola Davis escribió que «el nombre de Clint Eastwood es sinónimo de cine»; DiCaprio, que «era una leyenda y un absoluto original»; Warner recordó que «los escenarios nunca volverán a ser lo mismo sin él» y Paramount habló de «una de las figuras más perdurables de Hollywood».",
+        "En España el adiós tuvo un dato de pantalla: TRECE dedicó el día de Navidad a un ciclo Eastwood y 'La muerte tiene un precio', 'Por un puñado de dólares' y 'El principiante' ocuparon los tres primeros puestos de las TDT, hasta el punto de dejar al canal confesional por encima de La 2 en el cómputo del 25 de diciembre, según FormulaTV. Se va un director que rodaba en semanas y con presupuesto corto, y que en su última etapa pública lamentaba «la era de remakes y franquicias» e instaba a los cineastas a «hacer algo nuevo»; su última película fue 'Jurado Nº2' (2024) y su siguiente proyecto seguía en preproducción. En este zine lo dibujamos con un sombrero de ala ancha sobre una claqueta, un poncho de tinta y un cartel 1930-2026: porque el Oeste, al final, era sobre todo un oficio.",
+      ],
+      quote: "«Él ERA Hollywood», Joe Russo: cuatro Oscars, un poncho, un revolver del 44 y una despedida en el rancho de Carmel.",
+    },
+    en: {
+      title: "Clint Eastwood dies at 96: Hollywood's last hard man left while still rolling",
+      deck: "He died of natural causes on Tuesday, December 22 at his ranch in Carmel, California, confirmed his agent and family spokesperson Susie Arons; a private funeral followed. Four Oscars as director and producer, mayor of Carmel-by-the-Sea, and 'Juror #2' (2024) as his final film.",
+      body: [
+        "Clint Eastwood died on Tuesday, December 22, 2026, aged 96. His agent and the family's spokesperson, Susie Arons, confirmed the death from natural causes and placed it at home: «He died peacefully at his ranch in Carmel, California, surrounded by rolling hills and century oaks, madrones and centenary pines.» The funeral is private, limited to his children and family, and no further circumstances were released. Born on May 31, 1930 in San Francisco, his career runs from a first credited role in 1955 to a film he directed and starred in well past his ninetieth year.",
+        "He left four Oscars — directing and producing 'Unforgiven' (1992) and 'Million Dollar Baby' (2004)— and two acting nominations for those same films, because the Academy never rewarded him as a performer. Leone gave him a poncho and a silhouette ('A Fistful of Dollars', 'The Good, the Bad and the Ugly'), 'Rawhide' made him a serial presence, and in 1971 came Harry Callahan, the San Francisco inspector he played five times and the source of «Go ahead, make my day». Then came 'The Bridges of Madison County', 'Gran Torino', 'American Sniper', the lots of Warner and Paramount, and a detour into local politics: mayor of Carmel-by-the-Sea from 1986 to 1988, after he had rescued and restored the Mission Ranch.",
+        "The tributes filled the rest of the week. His 'Unforgiven' and 'Million Dollar Baby' co-star Morgan Freeman spoke of «a friend» with «exceptional talent, serene wisdom and generosity of spirit»; Steven Spielberg, who had known him since 1971, of a man who «created some of the best films of the last 55 years» and whom «with time» he would miss «more and more»; Joe Russo ruled on X that he «was not just a movie star; he WAS Hollywood». Arnold Schwarzenegger remembered that «as kids we all dreamed of meeting our idols» and that he got «to make mine a colleague»; Viola Davis wrote that «the name Clint Eastwood is synonymous with cinema»; DiCaprio called him «a legend and an absolute original»; Warner said «the stages will never be the same without him» and Paramount, «one of Hollywood's most enduring figures».",
+        "In Spain the farewell had a ratings footnote: TRECE built Christmas Day around an Eastwood cycle, with 'La muerte tiene un precio', 'A Fistful of Dollars' and 'The Rookie' taking the top three slots among the digital channels and lifting the small religious broadcaster above La 2 in the December 25 tally, per FormulaTV. He was a director who shot in weeks on small budgets, and who in his last public years lamented «the era of remakes and franchises» and urged filmmakers to «do something new»; his final film was 'Juror #2' (2024) and his next project was still in preproduction. In this zine we draw him with a wide-brim hat over a clapperboard, an ink poncho and a 1930-2026 card: because the West, in the end, was mostly a trade.",
+      ],
+      quote: "'He WAS Hollywood', Joe Russo: four Oscars, a poncho, a .44 magnum and a farewell at the Carmel ranch.",
+    },
+  },
+  {
     slug: 'audiencias-nochebuena-24-diciembre-2026-telepasion-raphael',
     category: 'tv',
     motif: 'nochebuena',
     kanji: '聖',
-    date: '2026-12-26',
+    date: '2026-12-27',
     sources: [
       {
         title: "Vertele / elDiario.es — Audiencias del jueves 24 de diciembre de 2026: La 1 lidera la Nochebuena con 'Telepasión', Raphael y Camilo",
@@ -51,6 +153,14 @@ export const CULTURA_ARTICLES: CulturaArticle[] = [
         url: 'https://www.formulatv.com/noticias/audiencias-jueves-24-diciembre-telepasion-raphael-139061/',
       },
       {
+        title: "FormulaTV — El discurso del Rey interesa a 5,5 millones de espectadores",
+        url: 'https://www.formulatv.com/noticias/discurso-rey-interesa-5-5-millones-espectadores-139062/',
+      },
+      {
+        title: "Vertele / elDiario.es — El discurso del rey Felipe VI firma su mínimo histórico de espectadores en 2026, pero logra su mejor cuota desde 2020",
+        url: 'https://www.eldiario.es/vertele/audiencias-tv/discurso-rey-felipe-vi-firma-minimo-historico-espectadores-2026-logra-mejor-cuota_1_13759637.html',
+      },
+      {
         title: "Vertele / elDiario.es — Telepasión 2026: el 'secuestro' de un presentador sacude la tradicional gala navideña de RTVE",
         url: 'https://www.eldiario.es/vertele/noticias/telepasion-2026-secuestro-presentador-sacude-tradicional-gala-navidena-rtve_1_13758853.html',
       },
@@ -59,10 +169,10 @@ export const CULTURA_ARTICLES: CulturaArticle[] = [
       title: "'Telepasión' (24%) y Raphael (22,1%) dan a La 1 la Nochebuena",
       deck: "La 1 lidera el día con un 14,3% frente al 12,7% de Antena 3, que se queda en 'Lo mejor de cada casa' (13,3%); 'Amigos imaginarios' pincha en Cuatro con un 2,9% y La 2 anota un 8,9% con 'Cómo nos reímos'.",
       body: [
-        "La Nochebuena televisiva de 2026 se resolvió en favor de RTVE. La 1 terminó el jueves 24 de diciembre como cadena más vista del día con un 14,3% de cuota, por delante del 12,7% de Antena 3, el 9,7% de las autonómicas de la FORTA, el 7,5% de Telecinco, el 5,0% de Cuatro, el 4,8% de laSexta, el 4,1% de La 2 y el 2,2% de La Séptima, según los datos de Kantar Media recogidos por Vertele y FormulaTV. El prime time fue un monólogo de la cadena pública: el mensaje del rey reunió a 1.847.000 espectadores (22%), 'Telepasión' firmó 1.957.000 y un 24%, el especial de Raphael 'Yo sigo siendo aquel' anotó 1.765.000 y un 22,1%, y el de Camilo, 'Noche de cuentos', se quedó en 1.202.000 y un 16,8%.",
+        "La Nochebuena televisiva de 2026 se resolvió en favor de RTVE. La 1 terminó el jueves 24 de diciembre como cadena más vista del día con un 14,3% de cuota, por delante del 12,7% de Antena 3, el 9,7% de las autonómicas de la FORTA, el 7,5% de Telecinco, el 5,0% de Cuatro, el 4,8% de laSexta, el 4,1% de La 2 y el 2,2% de La Séptima, según los datos de Kantar Media recogidos por Vertele y FormulaTV. El prime time fue un monólogo de la cadena pública: el mensaje del rey reunió a 1.847.000 espectadores (22%) solo en La 1 y, contando las 31 cadenas que lo emitieron en abierto, a 5.539.000 personas y un 66,1% de cuota en once minutos —mínimo histórico de espectadores de Felipe VI, que en 2025 fue visto por 5.921.000 personas (65,7%), aunque con su mejor cuota desde 2020—; 'Telepasión' firmó 1.957.000 y un 24%, el especial de Raphael 'Yo sigo siendo aquel' anotó 1.765.000 y un 22,1%, y el de Camilo, 'Noche de cuentos', se quedó en 1.202.000 y un 16,8%.",
         "El 'show' de RTVE volvió a ser la gala coral de la casa. Más de un centenar de presentadores y catorce números musicales en una parodia ambientada en el hotel Villa Telepasión, con Paula Vázquez y Aitor Albizua al frente y un secuestro de mentira: el botones Javi Hoyos se llevaba a Albizua para quedarse con la conducción. Por el escenario pasaron rostros como David Broncano, Chenoa, Anne Igartiburu, Jordi Hurtado, Jacob Petrus, Lalachus, Mónica López, Manu Sánchez, Grison o Gemma Nierga, y el final se resolvió con una coreografía al ritmo de Bonnie Tyler y su 'Holding Out For A Hero'.",
         "El resto de la noche, el reparto fue desigual. En Antena 3, el mensaje del rey marcó un 14,1% y 1.178.000 espectadores, 'Lo mejor de cada casa' se quedó en un 13,3% y 1.076.000 y 'Nochebuena con tu cara me suena' en un 11% y 655.000; 'First Dates Nochebuena' firmó un 7,6% y 569.000 en Telecinco; 'Amigos imaginarios' pinchó en Cuatro con un 2,9% y 239.000 frente al 3,1% y 209.000 de 'Cine Sahara'; y La 2 sacó un 8,9% y 635.000 con 'Cómo nos reímos: 70 años de sonrisas'. El minuto de oro llegó a las 21:11 en La 1, con 2.230.820 espectadores y un 26%.",
-        "La sobremesa también sonrió a La 1 y Antena 3: 'Sueños de libertad' logró un 14,6% y 1.291.000, 'Antena 3 Noticias 1' un 23,1% y 2.026.000, 'La Promesa' un 11,4% y 871.000 y 'Pasapalabra' un 11,8% y 902.000. En el 'late', 'Viaje al centro de la tele' marcó un 14,9% y 705.000, y 'First Dates Navidad' un 7,5% y 356.000. En el acumulado de diciembre, Antena 3 sigue al frente con un 12,5% frente a La 1 (11,7%), FORTA (8,8%), Telecinco (8,0%), Cuatro (6,9%), laSexta (5,3%), La 2 (3,1%) y La Séptima (3,0%). En este zine lo dibujamos con un televisor de antenas, un árbol de Navidad y un 24% en pantalla: porque la Nochebuena también se mide en cuota.",
+        "La sobremesa también sonrió a La 1 y Antena 3: 'Sueños de libertad' logró un 14,6% y 1.291.000, 'Antena 3 Noticias 1' un 23,1% y 2.026.000, 'La Promesa' un 11,4% y 871.000 y 'Pasapalabra' un 11,8% y 902.000. En el 'late', 'Viaje al centro de la tele' marcó un 14,9% y 705.000, y 'First Dates Navidad' un 7,5% y 356.000. En el acumulado de diciembre hasta el día 25, Antena 3 sigue al frente con un 12,4% frente a La 1 (11,8%), FORTA (8,7%), Telecinco (7,9%), Cuatro (6,9%), laSexta (5,3%), La 2 (3,1%) y La Séptima (2,9%). En este zine lo dibujamos con un televisor de antenas, un árbol de Navidad y un 24% en pantalla: porque la Nochebuena también se mide en cuota.",
       ],
       quote: "«'Telepasión' (24% y 1.957.000) y el especial de Raphael (22,1% y 1.765.000) dan a La 1 la Nochebuena.»",
     },
@@ -70,10 +180,10 @@ export const CULTURA_ARTICLES: CulturaArticle[] = [
       title: "'Telepasión' (24%) and Raphael (22.1%) hand La 1 Christmas Eve",
       deck: "La 1 leads the day with 14.3% against Antena 3's 12.7%, which settles for 'Lo mejor de cada casa' (13.3%); 'Amigos imaginarios' flops on Cuatro at 2.9% and La 2 scores 8.9% with 'Cómo nos reímos'.",
       body: [
-        "TV's Christmas Eve 2026 went RTVE's way. La 1 finished Thursday, December 24 as the day's most-watched channel with a 14.3% share, ahead of Antena 3 (12.7%), FORTA regional channels (9.7%), Telecinco (7.5%), Cuatro (5.0%), laSexta (4.8%), La 2 (4.1%) and La Séptima (2.2%), according to Kantar Media data reported by Vertele and FormulaTV. Prime time was a monologue for the public broadcaster: the king's message drew 1,847,000 viewers (22%), 'Telepasión' scored 1,957,000 and 24%, Raphael's special 'Yo sigo siendo aquel' took 1,765,000 and 22.1%, and Camilo's 'Noche de cuentos' stayed at 1,202,000 and 16.8%.",
+        "TV's Christmas Eve 2026 went RTVE's way. La 1 finished Thursday, December 24 as the day's most-watched channel with a 14.3% share, ahead of Antena 3 (12.7%), FORTA regional channels (9.7%), Telecinco (7.5%), Cuatro (5.0%), laSexta (4.8%), La 2 (4.1%) and La Séptima (2.2%), according to Kantar Media data reported by Vertele and FormulaTV. Prime time was a monologue for the public broadcaster: the king's message drew 1,847,000 viewers (22%) on La 1 alone and, adding up the 31 channels that carried it free-to-air, 5,539,000 people and a 66.1% share over eleven minutes — the lowest audience ever for Felipe VI, watched by 5,921,000 (65.7%) in 2025, yet his best share since 2020 —; 'Telepasión' scored 1,957,000 and 24%, Raphael's special 'Yo sigo siendo aquel' took 1,765,000 and 22.1%, and Camilo's 'Noche de cuentos' stayed at 1,202,000 and 16.8%.",
         "RTVE's show was once again the house's ensemble gala. More than a hundred presenters and fourteen musical numbers in a parody set at the Hotel Villa Telepasión, led by Paula Vázquez and Aitor Albizua with a fake kidnapping: bellboy Javi Hoyos carried off Albizua to take over hosting. Faces such as David Broncano, Chenoa, Anne Igartiburu, Jordi Hurtado, Jacob Petrus, Lalachus, Mónica López, Manu Sánchez, Grison and Gemma Nierga came through, and the finale was a choreography to Bonnie Tyler's 'Holding Out For A Hero'.",
         "The rest of the night was unevenly split. On Antena 3, the king's message scored 14.1% and 1,178,000 viewers, 'Lo mejor de cada casa' took 13.3% and 1,076,000 and 'Nochebuena con tu cara me suena' 11% and 655,000; 'First Dates Nochebuena' posted 7.6% and 569,000 on Telecinco; 'Amigos imaginarios' flopped on Cuatro with 2.9% and 239,000 against 3.1% and 209,000 for 'Cine Sahara'; and La 2 pulled 8.9% and 635,000 with 'Cómo nos reímos: 70 años de sonrisas'. The golden minute came at 21:11 on La 1, with 2,230,820 viewers and 26%.",
-        "The afternoon also smiled on La 1 and Antena 3: 'Sueños de libertad' hit 14.6% and 1,291,000, 'Antena 3 Noticias 1' 23.1% and 2,026,000, 'La Promesa' 11.4% and 871,000 and 'Pasapalabra' 11.8% and 902,000. In late night, 'Viaje al centro de la tele' scored 14.9% and 705,000, and 'First Dates Navidad' 7.5% and 356,000. In the December cumulative, Antena 3 stays ahead with 12.5% against La 1 (11.7%), FORTA (8.8%), Telecinco (8.0%), Cuatro (6.9%), laSexta (5.3%), La 2 (3.1%) and La Séptima (3.0%). In this zine we draw it with an antenna TV, a Christmas tree and a 24% on screen: because Christmas Eve is also measured in share.",
+        "The afternoon also smiled on La 1 and Antena 3: 'Sueños de libertad' hit 14.6% and 1,291,000, 'Antena 3 Noticias 1' 23.1% and 2,026,000, 'La Promesa' 11.4% and 871,000 and 'Pasapalabra' 11.8% and 902,000. In late night, 'Viaje al centro de la tele' scored 14.9% and 705,000, and 'First Dates Navidad' 7.5% and 356,000. In the December cumulative through the 25th, Antena 3 stays ahead with 12.4% against La 1 (11.8%), FORTA (8.7%), Telecinco (7.9%), Cuatro (6.9%), laSexta (5.3%), La 2 (3.1%) and La Séptima (2.9%). In this zine we draw it with an antenna TV, a Christmas tree and a 24% on screen: because Christmas Eve is also measured in share.",
       ],
       quote: "'Telepasión' (24% and 1,957,000) and Raphael's special (22.1% and 1,765,000) hand La 1 Christmas Eve.",
     },
@@ -1426,7 +1536,7 @@ export const CULTURA_ARTICLES: CulturaArticle[] = [
     category: 'cine',
     motif: 'goya',
     kanji: '賞',
-    date: '2026-12-16',
+    date: '2026-12-27',
     sources: [
       {
         title: "Heraldo — La bola negra, El ser querido y Amarga Navidad, favoritas en las nominaciones de los Goya 2027",
@@ -1461,6 +1571,14 @@ export const CULTURA_ARTICLES: CulturaArticle[] = [
         url: 'https://www.abc.es/cultura/carmen-machi-presentara-gala-premios-goya-2027-20261209121839-nt.html',
       },
       {
+        title: 'Academia de Cine — Carmen Maura, Goya de Honor 2027',
+        url: 'https://www.academiadecine.com/2026-12-21/carmen-maura-goya-de-honor-2027/',
+      },
+      {
+        title: "eCartelera — Carmen Maura, reconocida con el Goya de Honor 2027 por una carrera referente",
+        url: 'https://www.ecartelera.com/noticias/carmen-maura-goya-honor-2027-84170/',
+      },
+      {
         title: 'Premios Goya — 41 edición',
         url: 'https://www.premiosgoya.com/41-edicion/',
       },
@@ -1472,7 +1590,7 @@ export const CULTURA_ARTICLES: CulturaArticle[] = [
         'La Academia de Cine ha confirmado que 232 largometrajes españoles aspiran a los Goya 2027: 139 de ficción, 85 documentales y 8 de animación. Son catorce más que el año pasado, y entre ellos hay 75 óperas primas: casi un tercio de la carrera lo firman cineastas que van a por su primer cabezón.',
         'El desglose completo da la medida del año: 145 guiones originales y 44 adaptados, 19 películas europeas y 19 iberoamericanas compitiendo en sus categorías, y 45 cortometrajes repartidos a partes iguales entre ficción, documental y animación. En la lista larga conviven los nombres esperados —La bola negra, Amarga Navidad, Karateka— con debuts que nadie tenía apuntados.',
         'La lista que leyeron Irene Escolar y Ricardo Gómez el martes 15 de diciembre confirmó el favoritismo: La bola negra, de Javier Ambrossi y Javier Calvo, suma 20 nominaciones e iguala el récord que El buen patrón firmó en 2021. Le siguen El ser querido, de Rodrigo Sorogoyen, con 14; Amarga Navidad, de Pedro Almodóvar, con 9; 5 minutos más, de Javier Ruiz Caldera, con 7; Sacamantecas, con 6; y Yo no moriré de amor, de Marta Matute, con 5. Mejor película se decide entre 5 minutos más, El director, El ser querido, La bola negra y Tres adioses. En dirección compiten Ruiz Caldera, Almodóvar, Sorogoyen, Ambrossi y Calvo e Isabel Coixet. En interpretación, Bárbara Lennie, Carmen Maura, Victoria Luengo, Marina Salas y Aina Clotet; y Álvaro Cervantes, David Verdaguer, Eduard Fernández, Javier Bardem y Alberto San Juan. La bola negra coloca además a Lola Dueñas, Penélope Cruz, Carlos González, Miguel Bernardeau, Yenesi y Guitarricadelafuente entre sus candidatos.',
-        'Con la lista ya sobre la mesa, la gala mantiene presentadora con nombre propio: Carmen Machi conducirá la 41ª edición el sábado 6 de febrero de 2027 en el Navarra Arena de Pamplona, con guion de Félix Sabroso y dirección de Ángel Custodio y Tinet Rubira. La actriz vuelve al escenario de los Goya dieciocho años después de presentarlos en 2009 y llega con un mensaje de celebración: «Estamos viviendo un año de cine español esplendoroso». En la misma jornada del 15, La bola negra pasó el corte de los Oscar en cinco categorías —película internacional, casting, fotografía, banda sonora y canción original—, así que diciembre y enero van a ser un serial en sí mismos: Goya, shortlist, Feroz, campaña y alfombra roja.',
+        'Con la lista ya sobre la mesa, la gala mantiene presentadora con nombre propio: Carmen Machi conducirá la 41ª edición el sábado 6 de febrero de 2027 en el Navarra Arena de Pamplona, con guion de Félix Sabroso y dirección de Ángel Custodio y Tinet Rubira. La actriz vuelve al escenario de los Goya dieciocho años después de presentarlos en 2009 y llega con un mensaje de celebración: «Estamos viviendo un año de cine español esplendoroso». El 21 de diciembre se confirmó también quién abre la noche: Carmen Maura recibirá el Goya de Honor 2027. Madrileña de septiembre de 1945, casi sesenta años de carrera y más de 150 películas a la espalda, la Academia la define como «la mejor comediante viva del cine europeo»; y como además sigue nominada este año por Calle Málaga, puede acabar la gala con dos cabezones bajo el brazo. En la misma jornada del 15, La bola negra pasó el corte de los Oscar en cinco categorías —película internacional, casting, fotografía, banda sonora y canción original—, así que diciembre y enero van a ser un serial en sí mismos: Goya, shortlist, Feroz, campaña y alfombra roja.',
       ],
       quote: '«20 nominaciones: La bola negra no rompe el récord de El buen patrón, lo comparte —y convierte los Goya en una carrera de tres.»',
     },
@@ -1483,7 +1601,7 @@ export const CULTURA_ARTICLES: CulturaArticle[] = [
         'Spain\'s Film Academy has confirmed 232 Spanish features in the race for the 2027 Goya Awards: 139 fiction films, 85 documentaries and 8 animated works. That is fourteen more than last year, and 75 of them are first features: nearly a third of the field is chasing a first-ever bust of Goya.',
         'The full breakdown measures the year: 145 original screenplays and 44 adapted, 19 European and 19 Ibero-American films competing in their categories, and 45 shorts split evenly between fiction, documentary and animation. The longlist mixes the expected names —La bola negra, Amarga Navidad, Karateka— with debuts nobody had pencilled in.',
         'The list read by Irene Escolar and Ricardo Gómez on Tuesday, December 15 confirmed the favourites: La bola negra, by Javier Ambrossi and Javier Calvo, takes 20 nominations and matches the record El buen patrón set in 2021. Behind come El ser querido, by Rodrigo Sorogoyen, with 14; Amarga Navidad, by Pedro Almodóvar, with 9; 5 minutos más, by Javier Ruiz Caldera, with 7; Sacamantecas, with 6; and Yo no moriré de amor, by Marta Matute, with 5. Best picture is between 5 minutos más, El director, El ser querido, La bola negra and Tres adioses. Directing nominees are Ruiz Caldera, Almodóvar, Sorogoyen, Ambrossi and Calvo, and Isabel Coixet. In acting: Bárbara Lennie, Carmen Maura, Victoria Luengo, Marina Salas and Aina Clotet; and Álvaro Cervantes, David Verdaguer, Eduard Fernández, Javier Bardem and Alberto San Juan. La bola negra also places Lola Dueñas, Penélope Cruz, Carlos González, Miguel Bernardeau, Yenesi and Guitarricadelafuente among its nominees.',
-        'With the list now on the table, the gala still has a host with a name: Carmen Machi will emcee the 41st edition on Saturday, February 6, 2027 at Navarra Arena in Pamplona, with a script by Félix Sabroso and direction by Ángel Custodio and Tinet Rubira. The actress returns to the Goya stage eighteen years after hosting in 2009, carrying a message of celebration: "We are living a splendid year for Spanish cinema." On the same day, December 15, La bola negra cleared the Oscars shortlist in five categories —international feature, casting, cinematography, score and original song—, so December and January will be a serial in themselves: Goya, shortlist, Feroz, campaign trail and red carpet.',
+        'With the list now on the table, the gala still has a host with a name: Carmen Machi will emcee the 41st edition on Saturday, February 6, 2027 at Navarra Arena in Pamplona, with a script by Félix Sabroso and direction by Ángel Custodio and Tinet Rubira. The actress returns to the Goya stage eighteen years after hosting in 2009, carrying a message of celebration: "We are living a splendid year for Spanish cinema." On December 21 the academy also confirmed who opens the night: Carmen Maura will receive the 2027 Goya de Honor. Born in Madrid in September 1945, with almost sixty years of career and more than 150 films behind her, the academy calls her "the best living comedienne in European cinema"; and since she is also nominated this year for Calle Málaga, she could leave the gala with two busts under her arm. On the same day, December 15, La bola negra cleared the Oscars shortlist in five categories —international feature, casting, cinematography, score and original song—, so December and January will be a serial in themselves: Goya, shortlist, Feroz, campaign trail and red carpet.',
       ],
       quote: '"20 nominations: La bola negra does not break El buen patrón\'s record, it shares it — and turns the Goyas into a three-way race."',
     },
@@ -2069,6 +2187,13 @@ export const CULTURA_AGENDA: AgendaEvent[] = [
     url: 'https://www.eldiario.es/vertele/noticias/movistar-plus-anuncia-fecha-estreno-la-bola-negra-javis-historia-cines_1_13721162.html',
   },
   {
+    name: 'Animal · T2 · Netflix',
+    kanji: '獣',
+    place: 'Netflix · España',
+    window: { es: '1 ENE 2027 · confirmado', en: 'JAN 1, 2027 · confirmed' },
+    url: 'https://about.netflix.com/es_es/news/netflix-presents-the-official-trailer-and-new-images-of-the-second-season-of-old-dog-new-tricks',
+  },
+  {
     name: 'Oscar 2027 · 99ª edición: nominaciones y gala',
     kanji: '金',
     place: 'Los Ángeles · Dolby Theatre',
@@ -2259,6 +2384,11 @@ export const CULTURA_UI = {
     heroCta2: 'La temporada',
     heroVertical: 'シネマ・ドラマ・テレビ',
     ticker: [
+      'Navidad · La 1 14,0% del día con El rey león (20,6%) y Mufasa (13,5%)',
+      'Clint Eastwood 1930-2026 · Hollywood le despide y TRECE le repone',
+      'Discurso del Rey · mínimo histórico: 5.539.000 y 66,1% en 31 cadenas',
+      '¡De viernes! · mínimo del año de Telecinco: 8,1% y 536.000',
+      'Goya 2027 · Carmen Maura, Goya de Honor',
       'Nochebuena · Telepasión 24% y Raphael 22,1% dan el día a La 1',
       'Audiencias 24 dic · La 1 14,3% y Antena 3 12,7%',
       'Holika 2027 · Marco Carola, Paco Osuna y 4 Of A Kind',
@@ -2358,6 +2488,11 @@ export const CULTURA_UI = {
     heroCta2: 'The season',
     heroVertical: 'シネマ・ドラマ・テレビ',
     ticker: [
+      'Christmas · La 1 takes Dec 25 with 14.0%: The Lion King 20.6%, Mufasa 13.5%',
+      'Clint Eastwood 1930-2026 · Hollywood says goodbye, TRECE re-runs him',
+      "King's speech · record low: 5,539,000 viewers and 66.1% across 31 channels",
+      "¡De viernes! · Telecinco's yearly low: 8.1% and 536,000",
+      'Goya 2027 · Carmen Maura to receive the Goya de Honor',
       'Christmas Eve · Telepasión 24% and Raphael 22.1% lead La 1',
       'Ratings Dec 24 · La 1 14.3% and Antena 3 12.7%',
       'Holika 2027 · Marco Carola, Paco Osuna & 4 Of A Kind',

@@ -1362,6 +1362,75 @@ const crowd = [62, 94, 126, 158, 190, 222, 254, 286, 318, 350];
     </g>
   )}
 
+  {motif === 'leon' && (
+    <g>
+      <rect x="0" y="206" width="400" height="44" fill="#ffb703" opacity="0.2" />
+      <path d="M120 52 L96 20 M178 52 L206 22" stroke="#1c1712" stroke-width="5" fill="none" />
+      <circle cx="96" cy="20" r="5" fill="#e8402a" stroke="#1c1712" stroke-width="2" />
+      <circle cx="206" cy="22" r="5" fill="#2b44ff" stroke="#1c1712" stroke-width="2" />
+      <rect x="44" y="52" width="210" height="140" rx="14" fill="#1c1712" />
+      <rect x="56" y="64" width="186" height="104" rx="6" fill="#ffb703" stroke="#1c1712" stroke-width="3" />
+      <rect x="56" y="64" width="186" height="104" fill={`url(#ht-${uid})`} opacity="0.3" />
+      <path d="M197 118 L179 126 L191 142 L171 140 L173 160 L157 148 L149 166 L141 148 L125 160 L127 140 L107 142 L119 126 L101 118 L119 110 L107 94 L127 96 L125 76 L141 88 L149 70 L157 88 L173 76 L171 96 L191 94 L179 110 Z" fill="#e8402a" stroke="#1c1712" stroke-width="4" />
+      <circle cx="149" cy="118" r="24" fill="#fbf5e6" stroke="#1c1712" stroke-width="4" />
+      <circle cx="141" cy="112" r="3.5" fill="#1c1712" />
+      <circle cx="157" cy="112" r="3.5" fill="#1c1712" />
+      <path d="M149 120 l-7 9 l14 0 Z" fill="#1c1712" />
+      <path d="M149 129 L149 134 M142 135 C146 140 152 140 156 135" fill="none" stroke="#1c1712" stroke-width="3" />
+      <path d="M124 92 L136 96 M174 92 L162 96" stroke="#1c1712" stroke-width="3" />
+      <rect x="72" y="174" width="46" height="12" rx="3" fill="#fbf5e6" opacity="0.7" />
+      <circle cx="234" cy="180" r="6" fill="#ff2e88" stroke="#1c1712" stroke-width="2" />
+      <rect x="76" y="192" width="12" height="18" fill="#1c1712" />
+      <rect x="210" y="192" width="12" height="18" fill="#1c1712" />
+      <rect x="256" y="56" width="112" height="28" fill="#e8402a" stroke="#1c1712" stroke-width="4" />
+      <text x="312" y="77" text-anchor="middle" font-family="'Archivo Black', sans-serif" font-size="16" fill="#fbf5e6">14,0%</text>
+      <rect x="256" y="94" width="112" height="24" fill="#2b44ff" stroke="#1c1712" stroke-width="4" />
+      <text x="312" y="111" text-anchor="middle" font-family="'Archivo Black', sans-serif" font-size="10" fill="#fbf5e6">EL REY LEÓN</text>
+      <text x="312" y="136" text-anchor="middle" font-family="'Archivo Black', sans-serif" font-size="11" fill="#1c1712">20,6%</text>
+      <text x="312" y="148" text-anchor="middle" font-family="'Archivo Black', sans-serif" font-size="7" fill="#1c1712">SOBREMESA · 25 DIC</text>
+      {[40, 72, 104, 136, 168, 200, 232, 264, 296, 328, 360].map((x, i) => (
+        <circle cx={x} cy={218 + (i % 2) * 6} r="9" fill="#1c1712" opacity="0.72" />
+      ))}
+      <path d="M362 168 l4 10 l10 4 l-10 4 l-4 10 l-4 -10 l-10 -4 l10 -4 Z" fill="#ffb703" stroke="#1c1712" stroke-width="3" />
+      <text x="24" y="46" font-family="'Zen Kaku Gothic New', sans-serif" font-weight="900" font-size="26" fill="#1c1712">獅</text>
+    </g>
+  )}
+
+  {motif === 'eastwood' && (
+    <g>
+      <rect x="0" y="196" width="400" height="54" fill="#e8402a" opacity="0.14" />
+      <circle cx="344" cy="44" r="22" fill="#ffb703" stroke="#1c1712" stroke-width="4" />
+      <path d="M344 14 L344 4 M372 22 L380 15 M316 22 L308 15" stroke="#1c1712" stroke-width="4" />
+      <path d="M118 110 C118 66 132 52 170 52 C208 52 222 66 222 110 Z" fill="#1c1712" />
+      <path d="M138 96 C150 74 190 74 202 96" fill="none" stroke="#fbf5e6" stroke-width="4" opacity="0.4" />
+      <rect x="120" y="94" width="100" height="14" fill="#e8402a" stroke="#1c1712" stroke-width="3" />
+      <ellipse cx="170" cy="110" rx="112" ry="19" fill="#1c1712" />
+      <ellipse cx="170" cy="106" rx="112" ry="17" fill={`url(#htw-${uid})`} opacity="0.25" />
+      <circle cx="170" cy="126" r="16" fill="#1c1712" />
+      <path d="M170 132 L94 216 L246 216 Z" fill="#2b44ff" stroke="#1c1712" stroke-width="5" />
+      <path d="M170 132 L94 216 L246 216 Z" fill={`url(#ht-${uid})`} opacity="0.3" />
+      <path d="M132 178 L208 178 M120 198 L220 198" stroke="#fbf5e6" stroke-width="5" opacity="0.65" />
+      <path d="M158 136 L170 152 L182 136" fill="none" stroke="#1c1712" stroke-width="4" />
+      <rect x="16" y="150" width="70" height="42" fill="#1c1712" />
+      {[156, 168, 180].map((y) => (
+        <g>
+          <rect x="22" y={y} width="8" height="7" fill="#fbf5e6" />
+          <rect x="38" y={y} width="8" height="7" fill="#fbf5e6" />
+          <rect x="54" y={y} width="8" height="7" fill="#fbf5e6" />
+          <rect x="70" y={y} width="8" height="7" fill="#fbf5e6" />
+        </g>
+      ))}
+      <path d="M262 100 L384 90 L386 112 L264 122 Z" fill="#fbf5e6" stroke="#1c1712" stroke-width="5" />
+      <path d="M263 111 L384 101" stroke="#e8402a" stroke-width="16" stroke-dasharray="9 9" fill="none" />
+      <rect x="266" y="122" width="116" height="72" fill="#1c1712" />
+      <text x="324" y="152" text-anchor="middle" font-family="'Archivo Black', sans-serif" font-size="17" fill="#fbf5e6">1930</text>
+      <text x="324" y="172" text-anchor="middle" font-family="'Archivo Black', sans-serif" font-size="17" fill="#ffb703">2026</text>
+      <text x="324" y="186" text-anchor="middle" font-family="'Archivo Black', sans-serif" font-size="7" fill="#fbf5e6">CARMEL BY THE SEA</text>
+      <path d="M170 196 L174 206 L184 210 L174 214 L170 224 L166 214 L156 210 L166 206 Z" fill="#ffb703" stroke="#1c1712" stroke-width="3" />
+      <text x="24" y="46" font-family="'Zen Kaku Gothic New', sans-serif" font-weight="900" font-size="26" fill="#1c1712">東</text>
+    </g>
+  )}
+
   <g transform="translate(324,166) scale(0.3)">
     <MangaKid uid={`stamp-${uid}`} />
   </g>
