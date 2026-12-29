@@ -1431,6 +1431,92 @@ const crowd = [62, 94, 126, 158, 190, 222, 254, 286, 318, 350];
     </g>
   )}
 
+  {motif === 'palomitas' && (
+    <g>
+      <rect x="0" y="196" width="400" height="54" fill="#ffb703" opacity="0.18" />
+      <path d="M40 34 L286 24 L288 44 L42 54 Z" fill="#fbf5e6" stroke="#1c1712" stroke-width="5" />
+      <path d="M46 44 L284 34" stroke="#2b44ff" stroke-width="4" opacity="0.5" />
+      <rect x="52" y="54" width="228" height="112" fill="#1c1712" />
+      <rect x="62" y="64" width="208" height="84" fill="#2b44ff" />
+      <rect x="62" y="64" width="208" height="84" fill={`url(#htw-${uid})`} opacity="0.22" />
+      <text x="166" y="98" text-anchor="middle" font-family="'Archivo Black', sans-serif" font-size="26" fill="#fbf5e6">10,29 M€</text>
+      <text x="166" y="116" text-anchor="middle" font-family="'Archivo Black', sans-serif" font-size="9" fill="#ffb703">25–27 DIC · ESPAÑA</text>
+      <text x="166" y="134" text-anchor="middle" font-family="'Archivo Black', sans-serif" font-size="8" fill="#fbf5e6">1,2 MILLONES DE ENTRADAS</text>
+      {[0, 1, 2].map((i) => (
+        <path
+          d={`M${74 + i * 62} 148 l46 0 l-6 10 l-34 0 Z`}
+          fill={['#e8402a', '#ffb703', '#ff2e88'][i]}
+          stroke="#1c1712"
+          stroke-width="3"
+        />
+      ))}
+      <path d="M96 148 L102 122 L130 122 L136 148 Z" fill="#e8402a" stroke="#1c1712" stroke-width="5" />
+      <path d="M100 130 L132 130 M102 140 L130 140" stroke="#fbf5e6" stroke-width="4" />
+      {[104, 116, 128, 122, 134].map((x, i) => (
+        <circle key={x} cx={x} cy={116 - (i % 2) * 8} r="6" fill="#fbf5e6" stroke="#1c1712" stroke-width="3" />
+      ))}
+      <rect x="292" y="56" width="86" height="30" fill="#e8402a" stroke="#1c1712" stroke-width="4" />
+      <text x="335" y="78" text-anchor="middle" font-family="'Archivo Black', sans-serif" font-size="15" fill="#fbf5e6">21,09 M€</text>
+      <text x="335" y="98" text-anchor="middle" font-family="'Archivo Black', sans-serif" font-size="7" fill="#1c1712">DOOMSDAY · 2º FINDE</text>
+      <path d="M300 108 L370 108 L364 122 L306 122 Z" fill="#fbf5e6" stroke="#1c1712" stroke-width="4" />
+      <text x="335" y="118" text-anchor="middle" font-family="'Archivo Black', sans-serif" font-size="9" fill="#1c1712">−59%</text>
+      {[
+        { h: 62, c: '#e8402a' },
+        { h: 44, c: '#ffb703' },
+        { h: 26, c: '#2b44ff' },
+      ].map((b, i) => (
+        <rect key={i} x={296 + i * 28} y={196 - b.h} width="20" height={b.h} fill={b.c} stroke="#1c1712" stroke-width="4" />
+      ))}
+      <text x="335" y="212" text-anchor="middle" font-family="'Archivo Black', sans-serif" font-size="7" fill="#1c1712">TOP 3</text>
+      {[40, 72, 104, 136, 168, 200, 232, 264].map((x, i) => (
+        <circle key={x} cx={x} cy={218 + (i % 2) * 7} r="8" fill="#1c1712" opacity="0.7" />
+      ))}
+      <path d="M262 20 l4 10 l10 4 l-10 4 l-4 10 l-4 -10 l-10 -4 l10 -4 Z" fill="#ffb703" stroke="#1c1712" stroke-width="3" />
+      <text x="24" y="46" font-family="'Zen Kaku Gothic New', sans-serif" font-weight="900" font-size="26" fill="#1c1712">券</text>
+    </g>
+  )}
+
+  {motif === 'sanesteban' && (
+    <g>
+      <rect x="0" y="200" width="400" height="50" fill="#2b44ff" opacity="0.14" />
+      <path d="M118 48 L94 20 M176 48 L202 22" stroke="#1c1712" stroke-width="5" fill="none" />
+      <circle cx="94" cy="20" r="5" fill="#ffb703" stroke="#1c1712" stroke-width="2" />
+      <circle cx="202" cy="22" r="5" fill="#e8402a" stroke="#1c1712" stroke-width="2" />
+      <rect x="42" y="48" width="208" height="140" rx="12" fill="#1c1712" />
+      <rect x="54" y="60" width="184" height="104" rx="6" fill="#ffb703" stroke="#1c1712" stroke-width="3" />
+      <rect x="54" y="60" width="184" height="104" fill={`url(#ht-${uid})`} opacity="0.3" />
+      <path d="M98 108 C98 82 112 72 146 72 C180 72 194 82 194 108 Z" fill="#1c1712" />
+      <path d="M116 96 C128 80 164 80 176 96" fill="none" stroke="#fbf5e6" stroke-width="4" opacity="0.45" />
+      <ellipse cx="146" cy="108" rx="82" ry="14" fill="#1c1712" />
+      <ellipse cx="146" cy="105" rx="82" ry="12" fill={`url(#htw-${uid})`} opacity="0.25" />
+      <path d="M146 120 L138 138 L154 138 Z" fill="#e8402a" stroke="#1c1712" stroke-width="3" />
+      <path d="M124 142 L146 130 L168 142 L160 160 L132 160 Z" fill="#e8402a" stroke="#1c1712" stroke-width="4" />
+      <circle cx="146" cy="146" r="5" fill="#fbf5e6" />
+      <rect x="74" y="148" width="42" height="12" rx="3" fill="#fbf5e6" opacity="0.7" />
+      <rect x="70" y="188" width="12" height="18" fill="#1c1712" />
+      <rect x="208" y="188" width="12" height="18" fill="#1c1712" />
+      <rect x="262" y="52" width="104" height="26" fill="#e8402a" stroke="#1c1712" stroke-width="4" />
+      <text x="314" y="72" text-anchor="middle" font-family="'Archivo Black', sans-serif" font-size="15" fill="#fbf5e6">12,1%</text>
+      <text x="314" y="92" text-anchor="middle" font-family="'Archivo Black', sans-serif" font-size="7" fill="#1c1712">LA 1 · SÁBADO 26 DIC</text>
+      <text x="314" y="106" text-anchor="middle" font-family="'Archivo Black', sans-serif" font-size="7" fill="#1c1712">LA 2 ↑1,8 PUNTOS</text>
+      {[
+        { v: '10,9', h: 30, c: '#2b44ff' },
+        { v: '4,3', h: 46, c: '#ff2e88' },
+        { v: '8,2', h: 62, c: '#ffb703' },
+      ].map((b, i) => (
+        <g key={b.v}>
+          <rect x={260 + i * 36} y={196 - b.h} width="28" height={b.h} fill={b.c} stroke="#1c1712" stroke-width="4" />
+          <text x={274 + i * 36} y={203 - b.h} text-anchor="middle" font-family="'Archivo Black', sans-serif" font-size="8" fill="#1c1712">{b.v}</text>
+        </g>
+      ))}
+      {[36, 68, 100, 132, 164, 196, 228].map((x, i) => (
+        <circle key={x} cx={x} cy={222 + (i % 2) * 6} r="8" fill="#1c1712" opacity="0.68" />
+      ))}
+      <path d="M244 24 l3 9 l9 3 l-9 3 l-3 9 l-3 -9 l-9 -3 l9 -3 Z" fill="#ffb703" stroke="#1c1712" stroke-width="3" />
+      <text x="24" y="46" font-family="'Zen Kaku Gothic New', sans-serif" font-weight="900" font-size="26" fill="#1c1712">野</text>
+    </g>
+  )}
+
   <g transform="translate(324,166) scale(0.3)">
     <MangaKid uid={`stamp-${uid}`} />
   </g>
