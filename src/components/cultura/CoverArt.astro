@@ -1517,6 +1517,90 @@ const crowd = [62, 94, 126, 158, 190, 222, 254, 286, 318, 350];
     </g>
   )}
 
+  {motif === 'inocente' && (
+    <g>
+      <rect x="0" y="200" width="400" height="50" fill="#e8402a" opacity="0.14" />
+      <path
+        d="M112 184 C32 136 44 58 96 58 C110 58 112 74 112 74 C112 74 114 58 128 58 C180 58 192 136 112 184 Z"
+        fill="#e8402a"
+        stroke="#1c1712"
+        stroke-width="6"
+      />
+      <path
+        d="M112 184 C32 136 44 58 96 58 C110 58 112 74 112 74 C112 74 114 58 128 58 C180 58 192 136 112 184 Z"
+        fill={`url(#htw-${uid})`}
+        opacity="0.4"
+      />
+      <path d="M112 74 L112 184" stroke="#1c1712" stroke-width="3" opacity="0.35" />
+      <path d="M70 74 C64 96 66 124 78 148" stroke="#fbf5e6" stroke-width="4" fill="none" opacity="0.5" />
+      <rect x="196" y="114" width="26" height="74" fill="#fbf5e6" stroke="#1c1712" stroke-width="5" />
+      <path d="M200 134 L218 134 M200 154 L218 154" stroke="#1c1712" stroke-width="2" opacity="0.45" />
+      <path d="M209 114 C196 96 202 84 209 74 C216 84 222 96 209 114 Z" fill="#ffb703" stroke="#1c1712" stroke-width="4" />
+      <path d="M209 106 C204 96 206 88 209 82" stroke="#e8402a" stroke-width="3" fill="none" />
+      <ellipse cx="209" cy="192" rx="36" ry="8" fill="#1c1712" />
+      <rect x="246" y="46" width="118" height="30" fill="#2b44ff" stroke="#1c1712" stroke-width="4" />
+      <text x="305" y="68" text-anchor="middle" font-family="'Archivo Black', sans-serif" font-size="17" fill="#fbf5e6">11,3%</text>
+      <text x="305" y="90" text-anchor="middle" font-family="'Archivo Black', sans-serif" font-size="7" fill="#1c1712">GALA INOCENTE · LA 1</text>
+      <text x="305" y="103" text-anchor="middle" font-family="'Archivo Black', sans-serif" font-size="7" fill="#1c1712">MÍNIMO: 768.000</text>
+      {[
+        { v: '842 K', h: 66, c: '#ffb703' },
+        { v: '768 K', h: 58, c: '#ff2e88' },
+      ].map((b, i) => (
+        <g key={b.v}>
+          <rect x={250 + i * 48} y={198 - b.h} width="36" height={b.h} fill={b.c} stroke="#1c1712" stroke-width="4" />
+          <rect x={250 + i * 48} y={198 - b.h} width="36" height={b.h} fill={`url(#ht-${uid})`} opacity="0.3" />
+          <text x={268 + i * 48} y={207 - b.h} text-anchor="middle" font-family="'Archivo Black', sans-serif" font-size="8" fill="#1c1712">{b.v}</text>
+        </g>
+      ))}
+      <text x="305" y="212" text-anchor="middle" font-family="'Archivo Black', sans-serif" font-size="7" fill="#1c1712">842 K · 768 K</text>
+      {[38, 70, 102, 134, 166, 198, 230].map((x, i) => (
+        <circle key={x} cx={x} cy={224 + (i % 2) * 6} r="8" fill="#1c1712" opacity="0.66" />
+      ))}
+      <path d="M356 22 l3 9 l9 3 l-9 3 l-3 9 l-3 -9 l-9 -3 l9 -3 Z" fill="#ffb703" stroke="#1c1712" stroke-width="3" />
+      <text x="24" y="46" font-family="'Zen Kaku Gothic New', sans-serif" font-weight="900" font-size="26" fill="#1c1712">慈</text>
+    </g>
+  )}
+
+  {motif === 'casamusica' && (
+    <g>
+      <rect x="0" y="198" width="400" height="52" fill="#ffb703" opacity="0.16" />
+      <rect x="194" y="58" width="26" height="46" fill="#e8402a" stroke="#1c1712" stroke-width="4" />
+      <path d="M44 118 L146 44 L248 118 Z" fill="#1c1712" />
+      <path d="M44 118 L146 44 L248 118" fill="none" stroke="#1c1712" stroke-width="6" />
+      <rect x="66" y="118" width="160" height="82" fill="#fbf5e6" stroke="#1c1712" stroke-width="6" />
+      <rect x="66" y="118" width="160" height="82" fill={`url(#ht-${uid})`} opacity="0.3" />
+      <rect x="126" y="152" width="40" height="48" fill="#1c1712" />
+      <circle cx="158" cy="176" r="3" fill="#ffb703" />
+      <rect x="80" y="130" width="34" height="30" fill="#2b44ff" stroke="#1c1712" stroke-width="4" />
+      <path d="M97 130 L97 160 M80 145 L114 145" stroke="#fbf5e6" stroke-width="3" />
+      <rect x="178" y="130" width="34" height="30" fill="#ffb703" stroke="#1c1712" stroke-width="4" />
+      <path d="M195 130 L195 160 M178 145 L212 145" stroke="#1c1712" stroke-width="2" opacity="0.6" />
+      {[
+        { x: 228, y: 44 },
+        { x: 258, y: 22 },
+        { x: 290, y: 40 },
+      ].map((n) => (
+        <g key={n.x}>
+          <ellipse cx={n.x} cy={n.y + 14} rx="8" ry="6" fill="#1c1712" transform={`rotate(-18 ${n.x} ${n.y + 14})`} />
+          <path d={`M${n.x + 7} ${n.y + 13} L${n.x + 7} ${n.y - 4}`} stroke="#1c1712" stroke-width="4" />
+          <path d={`M${n.x + 7} ${n.y - 4} C${n.x + 14} ${n.y - 2} ${n.x + 15} ${n.y + 3} ${n.x + 12} ${n.y + 7}`} fill="none" stroke="#1c1712" stroke-width="4" />
+        </g>
+      ))}
+      <circle cx="316" cy="112" r="42" fill="#fbf5e6" stroke="#1c1712" stroke-width="6" />
+      <circle cx="316" cy="112" r="42" fill={`url(#ht-${uid})`} opacity="0.25" />
+      <path d="M316 112 L316 84 M316 112 L336 122" stroke="#1c1712" stroke-width="5" fill="none" />
+      <circle cx="316" cy="112" r="5" fill="#e8402a" />
+      <rect x="252" y="158" width="106" height="24" fill="#ff2e88" stroke="#1c1712" stroke-width="4" />
+      <text x="305" y="175" text-anchor="middle" font-family="'Archivo Black', sans-serif" font-size="11" fill="#fbf5e6">LA 1 · 31 DIC</text>
+      <text x="146" y="214" text-anchor="middle" font-family="'Archivo Black', sans-serif" font-size="7" fill="#1c1712">7 ARTISTAS · 40 MINUTOS · 39% EN 2025</text>
+      {[52, 84, 116, 148, 180, 212, 244].map((x, i) => (
+        <circle key={x} cx={x} cy={230 + (i % 2) * 4} r="8" fill="#1c1712" opacity="0.6" />
+      ))}
+      <path d="M262 16 l3 9 l9 3 l-9 3 l-3 9 l-3 -9 l-9 -3 l9 -3 Z" fill="#ffb703" stroke="#1c1712" stroke-width="3" />
+      <text x="24" y="46" font-family="'Zen Kaku Gothic New', sans-serif" font-weight="900" font-size="26" fill="#1c1712">楽</text>
+    </g>
+  )}
+
   <g transform="translate(324,166) scale(0.3)">
     <MangaKid uid={`stamp-${uid}`} />
   </g>

@@ -36,6 +36,116 @@ export const CULTURA_CATEGORY_META: Record<
 
 export const CULTURA_ARTICLES: CulturaArticle[] = [
   {
+    slug: 'audiencias-lunes-28-diciembre-2026-gala-inocente-en-tierra-lejana',
+    category: 'tv',
+    motif: 'inocente',
+    kanji: '慈',
+    date: '2026-12-30',
+    sources: [
+      {
+        title: "Vertele / elDiario.es — La 'Gala Inocente 2026' firma mínimo histórico en RTVE y pierde ante el nuevo liderazgo de 'En tierra lejana' (11.3%)",
+        url: 'https://www.eldiario.es/vertele/audiencias-tv/lunes-28-diciembre-2026-gala-inocente-2026-rtve-firma-minimo-historico-pierde-nuevo-liderazgo-tierra-lejana_1_13763383.html',
+      },
+      {
+        title: "FormulaTV — La Gala Inocente 2026 y 'En tierra lejana' se reparten la noche del lunes con un 11,3% (Antena 3 lidera con un 12,7%)",
+        url: 'https://www.formulatv.com/noticias/audiencias-lunes-28-diciembre-gala-inocente-2026-139081/',
+      },
+      {
+        title: 'FormulaTV — Ficha de audiencias del lunes 28 de diciembre de 2026',
+        url: 'https://www.formulatv.com/audiencias/2026-12-28/',
+      },
+      {
+        title: "Vertele / elDiario.es — 'La hora de La 1' (23.1%) copa la atención con el ataque de Trump a Cuba, y Marta Flich y Javier Ruiz firman su mejor dato de diciembre",
+        url: 'https://www.eldiario.es/vertele/audiencias-tv/lunes-28-diciembre-2026-la-hora-de-la-1-rtve-copa-atencion-ataque-trump-cuba-marta-flich-javier-ruiz-septima-firman-mejor-dato-diciembre_1_13763449.html',
+      },
+      {
+        title: 'Heraldo de Aragón — La 1, líder de audiencia en 2026, con La Revuelta y el Mundial como motores (12,8% frente al 12,5% de Antena 3)',
+        url: 'https://www.heraldo.es/noticias/ocio-y-cultura/2026-12-23/1-lider-audiencia-2026-con-revuelta-mundial-como-motores-2079629.html',
+      },
+      {
+        title: 'Barlovento Comunicación — Informe Anual 2026: análisis del ecosistema audiovisual, La 1 líder después de quince años',
+        url: 'https://barloventocomunicacion.es/audiencias-anuales/informe-anual-de-la-industria-televisiva-audiovisual/',
+      },
+    ],
+    es: {
+      title: "Antena 3 cierra el último lunes del año (12,7%) y 'En tierra lejana' (11,3%) deja a la Gala Inocente en su mínimo de espectadores",
+      deck: "La 'Gala Inocente 2026' hace un 11,3% y 768.000 en La 1, la edición menos seguida de su historia —3,7 puntos y 320.000 televidentes menos que en 2025—; la serie turca de Antena 3 le gana por 9 décimas (11,3% frente a 10,4%) en la franja de coincidencia y 'El Hormiguero' manda en el access con Julio Iglesias Jr. (10,3% y 1.198.000).",
+      body: [
+        "El último lunes del año se resolvió en tres décimas. Antena 3 cerró el 28 de diciembre como cadena más vista con un 12,7% de cuota, por delante del 12,4% de La 1, según las fichas de FormulaTV y el desglose de Barlovento sobre los datos de Kantar Media (ahora Fifty5Blue). Detrás quedaron Telecinco (7,8%), Cuatro (6,9%), laSexta (5,0%), La 2 (3,4%) y La Séptima (3,2%), en una jornada en la que los tres grandes grupos tampoco se sacaron ventaja: Grupo Antena 3, 23,1%; Mediaset España, 21,3%; RTVE, 18,9%. Lo más visto del día volvió a ser un informativo —'Antena 3 Noticias 1', 2.251.000 espectadores y 23,5%, seguido de 'Antena 3 Noticias 2' (1.998.000 y 17,8%) y 'Pasapalabra' (1.583.000 y 16,7%)—, con el 'Telediario 2' en 1.582.000 y un 14,1%.",
+        "La noche la ganó una serie turca que empieza a las 23:10. 'En tierra lejana' firmó un 11,3% y 842.000 espectadores en Antena 3 y encadenó su segundo liderazgo consecutivo en lunes, en plena Navidad y sin estrenar nada. Su rival era un especial solidario con 23 ediciones a cuestas: la 'Gala Inocente 2026', conducida por Paula Vázquez, Juanma Iturriaga, Jacob Petrus y Carolina Casado, se quedó en un 11,3% y 768.000, su mínimo histórico de espectadores y 3,7 puntos y 320.000 televidentes menos que la edición de 2025 (15% y 1.088.000), según Vertele. La media de las cuatro horas y media de programa engaña: en la franja de estricta coincidencia, de 23:10 a 00:52, la ficción se impuso por 9 décimas y 66.000 espectadores (11,3% y 842.000 frente a 10,4% y 776.000). La serie histórica de la gala —2004, 26,8% y 3.159.000 en Antena 3; 2015, 17,6% y 2.211.000 en La 1; 2023, el peor share, 10,5%— deja 2026 como el año con menos público desde que hay registro, aunque no con la cuota más baja.",
+        "El access quedó repartido y con nombres propios. 'El Hormiguero' se llevó la franja con un 10,3% y 1.198.000 espectadores y Julio Iglesias Jr. de invitado; en Cuatro, 'Horizonte' hizo un 9,9% y 1.133.000 y superó a 'La que se avecina', tercera opción de la noche en Telecinco con un 8,1% y 569.000, mientras 'El Comité' de Risto Mejide se quedaba en un 8% y 462.000 y 'First Dates' firmaba un 7,6% y 870.000 en su arranque. La sobremesa explicó el liderato de Antena 3: 'La ruleta de la suerte' (1.473.000 y 20,3%), 'Sueños de libertad' (1.241.000 y 13,6%), el 'Cocina abierta' de Arguiñano (753.000 y 15,9%) y 'Y ahora Sonsoles' (717.000 y 9,0%).",
+        "El día dejó además las dos cifras de la temporada. 'La hora de La 1' tocó un 23,1% de cuota siguiendo el ataque de Estados Unidos a Cuba —con un especial informativo a las 14:20 que reunió a 1.042.000 espectadores y un 13,0%— y La Séptima cerró un 3,2% de día con 'La última hora' de Javier Ruiz en su mejor dato de diciembre. Y con el ejercicio casi cerrado, el balance anual cambia de manos: La 1 termina 2026 como cadena líder con un 12,8%, tres décimas por delante del 12,5% de Antena 3 y con su mejor registro en quince años, mientras Telecinco se hunde hasta el 8,5%, otro mínimo, según Heraldo y el informe anual de Barlovento. Queda el 31: las Campanadas cierran el último día y confirman —o no— la tabla definitiva. En este zine lo dibujamos con un corazón de trama punto, una vela y dos barras gemelas que no valen lo mismo: porque 11,3% con 842.000 no es 11,3% con 768.000.",
+      ],
+      quote: "«Dos 11,3% la misma noche: 'En tierra lejana' (842.000) y la 'Gala Inocente 2026' (768.000), su mínimo de espectadores en 23 ediciones.»",
+    },
+    en: {
+      title: "Antena 3 takes the year's last Monday (12.7%) as 'En tierra lejana' (11.3%) pushes the Inocente Gala to a record low",
+      deck: "The 'Gala Inocente 2026' posts 11.3% and 768,000 on La 1, the least-watched edition of its history — down 3.7 points and 320,000 on 2025; Antena 3's Turkish series wins the overlap by nine tenths (11.3% vs 10.4%) and El Hormiguero takes access with Julio Iglesias Jr. (10.3% and 1,198,000).",
+      body: [
+        "The year's final Monday was settled by three tenths. Antena 3 closed December 28 as the most-watched channel with a 12.7% share, ahead of La 1's 12.4%, per FormulaTV's daily sheets and Barlovento's breakdown of Kantar Media (now Fifty5Blue) data. Behind them: Telecinco (7.8%), Cuatro (6.9%), laSexta (5.0%), La 2 (3.4%) and La Séptima (3.2%), on a day when the three big groups barely separated either — Atresmedia Group 23.1%, Mediaset España 21.3%, RTVE 18.9%. The most-watched item was again a newscast: 'Antena 3 Noticias 1' with 2,251,000 viewers and 23.5%, then 'Antena 3 Noticias 2' (1,998,000 and 17.8%) and 'Pasapalabra' (1,583,000 and 16.7%), with 'Telediario 2' at 1,582,000 and 14.1%.",
+        "Prime time went to a Turkish series that starts at 23:10. 'En tierra lejana' took an 11.3% share and 842,000 viewers on Antena 3, chaining a second consecutive Monday win, right in the middle of Christmas and without premiering anything. Its rival was a charity gala with 23 editions behind it: the 'Gala Inocente 2026', hosted by Paula Vázquez, Juanma Iturriaga, Jacob Petrus and Carolina Casado, stayed at 11.3% and 768,000 — its record low in viewers, 3.7 points and 320,000 below the 2025 edition (15% and 1,088,000), according to Vertele. The four-and-a-half-hour average flatters it: inside the window where the two actually collided, 23:10 to 00:52, the fiction won by nine tenths and 66,000 viewers (11.3% and 842,000 against 10.4% and 776,000). The gala's own history — 2004, 26.8% and 3,159,000 on Antena 3; 2015, 17.6% and 2,211,000 on La 1; 2023, its weakest share at 10.5% — makes 2026 the smallest audience on record, though not the lowest share.",
+        "Access time split, with names attached. 'El Hormiguero' took the slot with a 10.3% share and 1,198,000 viewers and Julio Iglesias Jr. as guest; on Cuatro, 'Horizonte' hit 9.9% and 1,133,000 and beat 'La que se avecina', the night's third option on Telecinco at 8.1% and 569,000, while Risto Mejide's 'El Comité' settled at 8% and 462,000 and 'First Dates' opened its stretch at 7.6% and 870,000. Teatime explained Atresmedia's lead: 'La ruleta de la suerte' (1,473,000 and 20.3%), 'Sueños de libertad' (1,241,000 and 13.6%), Arguiñano's 'Cocina abierta' (753,000 and 15.9%) and 'Y ahora Sonsoles' (717,000 and 9.0%).",
+        "The day also delivered the season's two big numbers. 'La hora de La 1' peaked at a 23.1% share covering the United States' strike on Cuba — with a 14:20 news special pulling 1,042,000 viewers and 13.0% — and La Séptima finished on a 3.2% day, with Javier Ruiz's 'La última hora' posting its best figure of December. And with the year nearly done, the annual table changes hands: La 1 closes 2026 as leader with 12.8%, three tenths above Antena 3's 12.5% and its best mark in fifteen years, while Telecinco slides to 8.5%, another record low, per Heraldo and Barlovento's annual report. Only the 31st is left: the Bell Tower broadcasts close the last day and confirm — or not — the final table. In this zine we draw it with a halftone heart, a candle and two identical bars that are not worth the same: because 11.3% with 842,000 is not 11.3% with 768,000.",
+      ],
+      quote: "«Two 11.3% shares on the same night: 'En tierra lejana' (842,000) and the 'Gala Inocente 2026' (768,000), its lowest audience in 23 editions.»",
+    },
+  },
+  {
+    slug: 'casa-de-la-musica-nochevieja-2026-estopa-bisbal-alboran-judeline',
+    category: 'conciertos',
+    motif: 'casamusica',
+    kanji: '楽',
+    date: '2026-12-30',
+    sources: [
+      {
+        title: "RTVE Comunicación — David Bisbal, Manuel Turizo, Abraham Mateo, Pablo Alborán, Estopa, Judeline y Rodrigo Cuevas protagonizan 'La Casa de la Música' (31 de diciembre, 23:00)",
+        url: 'https://www.rtve.es/rtve/20261229/david-bisbal-manuel-turizo-abraham-mateo-pablo-alboran-estopa-judeline-rodrigo-cuevas-protagonizan-casa-musica/17377337.shtml',
+      },
+      {
+        title: "Vertele / elDiario.es — RTVE anuncia el cartel de 7 artistas para 'La casa de la música' de Nochevieja, con Estopa, Bisbal y una sola voz femenina",
+        url: 'https://www.eldiario.es/vertele/noticias/rtve-anuncia-cartel-7-artistas-casa-musica-nochevieja-estopa-bisbal-sola-voz-femenina_1_13763605.html',
+      },
+      {
+        title: "RTVE Play — Horario y dónde ver el especial de La casa de la música en Nochevieja",
+        url: 'https://www.rtve.es/play/noticias/20261230/bisbal-estopa-judeline-casa-musica-2026/17375945.shtml',
+      },
+      {
+        title: "Los40 — David Bisbal, Judeline, Manuel Turizo y Estopa se unen en Nochevieja en La 1: qué cantará cada uno",
+        url: 'https://los40.com/2026-12-29/david-bisbal-judeline-manuel-turizo-y-estopa-se-unen-en-nochevieja-en-la-1-que-cantara-cada-uno/',
+      },
+      {
+        title: "elPeriodico — Estopa, David Bisbal y Pablo Alborán cierran el año en 'La casa de la música', justo antes de las Campanadas",
+        url: 'https://www.elperiodico.com/es/tele/yotele/20261229/estopa-david-bisbal-pablo-alboran-casa-de-la-musica-campanadas-137906125',
+      },
+      {
+        title: "Vertele / elDiario.es — Las Campanadas de La Séptima: así será la primera Nochevieja del canal con 12 presentadores y la música de Ana Torroja",
+        url: 'https://www.eldiario.es/vertele/noticias/campanadas-la-septima-primera-nochevieja-canal-12-presentadores-musica-ana-torroja-31-diciembre_1_13763983.html',
+      },
+    ],
+    es: {
+      title: "La casa de la música despide 2026 con siete artistas: Estopa, Bisbal, Alborán, Turizo, Abraham Mateo, Cuevas y Judeline",
+      deck: "RTVE anunció el martes 29 el cartel del tercer especial de 'La casa de la música', que se emite el jueves 31 de diciembre a las 23:00 en La 1 y RTVE Play, justo antes de las Campanadas: unos 40 minutos producidos con Gestmusic como broche del 70º aniversario de TVE. La edición pasada fue el programa musical más visto en veinte años: 39% y 4.564.000.",
+      body: [
+        "RTVE ya tiene telonero para las uvas. La corporación hizo pública el martes 29 de diciembre la lista de artistas del tercer especial de 'La casa de la música', que se emitirá el jueves 31 a las 23:00 horas en La 1 y RTVE Play, inmediatamente antes de las Campanadas: cerca de cuarenta minutos de música producidos por RTVE con Gestmusic que pondrán el broche a la celebración del 70º aniversario de TVE. El cartel lo forman Estopa, David Bisbal, Pablo Alborán, Abraham Mateo, Manuel Turizo, Rodrigo Cuevas y Judeline, siete piezas audiovisuales concebidas cada una para un valor —legado, sentimiento, ilusión, honestidad, cercanía, identidad y raíces— y rodadas en localizaciones singulares con público convocado sobre la marcha, en algunos casos sin saber qué iba a ocurrir.",
+        "El mapa de la noche sale de la propia nota de prensa. Bisbal canta 'Te quiero, te quiero' en el Florida Park madrileño, sala de fiestas ligada a la memoria musical de la casa y con puesta en escena de gala setentera; Turizo lleva 'Por un pendejo no se llora' y 'Como fuera' al Museo La Neomudéjar, de la bachata íntima a la verbena callejera; Abraham Mateo hace 'Carita Disney' en la recreación de una calle neoyorquina dentro del Parque Warner de Madrid; y Alborán interpreta 'Hablemos de amor' con orquesta en el claustro de la Escuela de Arquitectura de la Universidad de Alcalá de Henares. Completan el reparto Estopa, que vuelve a Cornellà de Llobregat para cantar 'Bicho raro' en la plaça de Catalunya y acabar en concierto sorpresa; Judeline, que lleva 'La falda' a una corrala de Jerez de la Frontera con coros de zambomba y bailaoras; y Rodrigo Cuevas, que cierra en El Borge, pueblo de La Axarquía malagueña, con 'La fiesta', un pasacalles con un grupo de verdiales y la formación gallega PAN.SEN.FRON.",
+        "El anuncio tiene un detalle que RTVE no subraya y Vertele sí: Judeline es la única voz femenina del cartel, lo contrario que la edición de 2025, casi íntegramente de mujeres —Amaia, Ana Torroja, Lola Índigo, Nicki Nicole y Rosario Flores con Ketama, más el cierre de Shakira desde Miami—, y que el segundo especial del año, equitativo. Fue entonces cuando el formato inventó su techo: 39% de cuota, 4.564.000 espectadores de media, casi 7,5 millones de únicos y una franja liderada con 22,8 puntos sobre la segunda opción, lo que lo convirtió en el programa musical más visto de los últimos veinte años en RTVE. El especial disfruta además de la mejor ventana de la noche —entre el humor de José Mota y las Campanadas—, así que la duda de 2026 no es si habrá público, sino si se mantiene en cifras de acontecimiento con un reparto de voces masculinas y latinas.",
+        "La casa de la música no estará sola en la noche más vista del año. Atresmedia dará sus Campanadas con Cristina Pedroche y Alberto Chicote y un homenaje a 'La bola negra' en el gráfico de las uvas por el estreno de la película de Los Javis en Movistar Plus+ el 1 de enero, y La Séptima estrenará su primera Nochevieja con doce presentadores y música de Ana Torroja. La métrica para el 1 de enero es simple: si el especial vuelve a superar el 30% habrá consolidado una franja propia para la música en TVE; si se queda por debajo del 20%, el 70º aniversario se despedirá con fuegos artificiales y no con un concierto. En este zine lo dibujamos con una casa de techo inclinado, notas saliendo de la chimenea y un reloj clavado en las 23:00: porque la música de TVE se despide justo antes de las uvas.",
+      ],
+      quote: "«Siete artistas, 40 minutos y un 23:00: la casa de la música cierra los 70 años de TVE con Estopa, Bisbal, Alborán, Turizo, Mateo, Cuevas y una sola voz femenina, Judeline.»",
+    },
+    en: {
+      title: "La casa de la música closes 2026 with seven acts: Estopa, Bisbal, Alborán, Turizo, Abraham Mateo, Cuevas and Judeline",
+      deck: "RTVE announced its lineup on Tuesday, December 29 for the third special of 'La casa de la música', airing Thursday, December 31 at 23:00 on La 1 and RTVE Play, right before the Bell Tower: some 40 minutes produced with Gestmusic as the closing act of TVE's 70th anniversary. Last year's edition was the most-watched music programme in two decades: 39% and 4,564,000.",
+      body: [
+        "RTVE already has an opening act for the grapes. On Tuesday, December 29 the public broadcaster released the lineup for the third special of 'La casa de la música', airing Thursday, December 31 at 23:00 on La 1 and RTVE Play, immediately before the Campanadas: roughly forty minutes of music produced by RTVE with Gestmusic, closing the celebrations of TVE's 70th anniversary. The bill gathers Estopa, David Bisbal, Pablo Alborán, Abraham Mateo, Manuel Turizo, Rodrigo Cuevas and Judeline — seven audiovisual pieces built around a value each (legacy, feeling, illusion, honesty, closeness, identity and roots), shot in landmark locations with audiences summoned on the spot, in some cases without knowing what was going to happen.",
+        "The night's map comes straight from the press release. Bisbal sings 'Te quiero, te quiero' at Madrid's Florida Park, a dance hall tied to the network's musical memory, staged as a seventies gala; Turizo takes 'Por un pendejo no se llora' and 'Como fuera' to the Museo La Neomudéjar, from intimate bachata to a street verbena; Abraham Mateo performs 'Carita Disney' in a recreated New York street inside Parque Warner Madrid; and Alborán plays 'Hablemos de amor' with an orchestra in the cloister of the School of Architecture at the University of Alcalá de Henares. The rest: Estopa returning to Cornellà de Llobregat to sing 'Bicho raro' at the plaça de Catalunya and end up in a surprise concert; Judeline bringing 'La falda' to a corrala in Jerez de la Frontera with zambomba choirs and dancers; and Rodrigo Cuevas closing in El Borge, a village in Málaga's Axarquía, with 'La fiesta', a parade with a verdiales group and the Galician outfit PAN.SEN.FRON.",
+        "The announcement carries one detail RTVE does not highlight and Vertele does: Judeline is the only female voice on the poster, the opposite of the 2025 edition, almost entirely women — Amaia, Ana Torroja, Lola Índigo, Nicki Nicole and Rosario Flores with Ketama, plus Shakira's finale from Miami — and of the year's second special, which was balanced. That is when the format found its ceiling: a 39% share, 4,564,000 average viewers, close to 7.5 million unique ones and a slot won by 22.8 points over the runner-up, making it RTVE's most-watched music programme in twenty years. The special also enjoys the night's friendliest window — between José Mota's humour and the bells — so the 2026 question is not whether there will be an audience but whether it stays at event numbers with a male, Latino-heavy cast.",
+        "The house of music will not be alone on television's biggest night. Atresmedia will ring in the year with Cristina Pedroche and Alberto Chicote and a tribute to 'La bola negra' inside its grape graphic, timed to the film's Movistar Plus+ launch on January 1, while La Séptima stages its first-ever New Year's Eve with twelve hosts and music by Ana Torroja. The metric to watch on January 1 is simple: above 30% and RTVE has carved out its own music slot for the night; under 20% and the 70th anniversary says goodbye with fireworks rather than a concert. In this zine we draw it as a pitched-roof house with notes coming out of the chimney and a clock stuck at 23:00: because TVE's music signs off right before the grapes.",
+      ],
+      quote: "«Seven acts, 40 minutes, 23:00: La casa de la música wraps TVE's 70 years with Estopa, Bisbal, Alborán, Turizo, Mateo, Cuevas and a single female voice, Judeline.»",
+    },
+  },
+  {
     slug: 'taquilla-navidad-2026-ultimo-fin-de-semana-doomsday-jumanji',
     category: 'cine',
     motif: 'palomitas',
@@ -1141,8 +1251,16 @@ export const CULTURA_ARTICLES: CulturaArticle[] = [
     category: 'series',
     motif: 'varita',
     kanji: '杖',
-    date: '2026-12-26',
+    date: '2026-12-30',
     sources: [
+      {
+        title: 'Variety — ‘Harry Potter’ HBO Series Hits a Record 46.8 Million Global Viewers in Three Days',
+        url: 'https://variety.com/2026/tv/news/harry-potter-hbo-premiere-ratings-1236985154/',
+      },
+      {
+        title: 'Vertele / elDiario.es — La serie de Harry Potter hace magia con 46,8 millones de espectadores y firma el estreno más visto en la historia de HBO',
+        url: 'https://www.eldiario.es/vertele/series/serie-harry-potter-magia-46-millones-espectadores-estreno-visto-historia-hbo_1_13763644.html',
+      },
       {
         title: 'FormulaTV — J.K. Rowling no acudirá a la premiere de la serie de Harry Potter de HBO en Londres',
         url: 'https://www.formulatv.com/noticias/j-k-rowling-acudira-premiere-serie-harry-potter-138967/',
@@ -1165,26 +1283,26 @@ export const CULTURA_ARTICLES: CulturaArticle[] = [
       },
     ],
     es: {
-      title: "'Harry Potter' ya está en HBO Max: críticas entre la fidelidad al libro y la nostalgia innecesaria",
-      deck: "HBO Max estrenó el 25 de diciembre los dos primeros de los ocho episodios; el resto llega cada lunes en España desde el 4 de enero. La crítica aplaude el reparto infantil y una Diagon Alley a la altura de la saga, celebra el ritmo pausado y discute si la serie era necesaria o si Paapa Essiedu paga el precio de ser Snape.",
+      title: "'Harry Potter' ya está en HBO Max: 46,8 millones de espectadores y el estreno más visto de la historia de HBO",
+      deck: "HBO Max estrenó el 25 de diciembre los dos primeros de los ocho episodios y el capítulo uno hizo 46,8 millones de espectadores globales en tres días, récord histórico de la cadena. La crítica aplaude el reparto infantil y el ritmo pausado y discute si la serie era necesaria; el resto llega los domingos a las 20:00 ET, lunes en España, hasta el 7 de febrero.",
       body: [
         "La nueva 'Harry Potter' ya está en HBO Max. La serie estrenó el viernes 25 de diciembre sus dos primeros episodios, presentados una semana antes en Leicester Square con J. K. Rowling ausente, y el resto de la primera temporada llegará en España cada lunes a partir del 4 de enero. Son ocho episodios en total, los dos primeros adaptan 'Harry Potter y la piedra filosofal', la ficción la han desarrollado Francesca Gardiner y Mark Mylod y Rowling sigue como productora ejecutiva; el plan de la cadena es llevar los siete libros a pantalla a lo largo de una década. El trío protagonista es nuevo: Dominic McLaughlin, Arabella Stanton y Alastair Stout salieron de un proceso de casting por el que pasaron unos 40.000 niños.",
         "La primera criba de críticas ya ha visto los dos capítulos. Vertele habla de «4 aciertos y una duda»: la fidelidad página a página al libro, el tiempo para respirar —más de ocho horas de serie frente a las dos y media de la primera película; el primer capítulo pasa de una hora y adapta unas 60 páginas que el filme despachaba en unos 20 minutos—, el reparto infantil y una ambientación 'muggle' de los noventa muy cuidada. También destaca los fichajes de Lox Pratt como Draco y Rory Wilmot como Neville. La duda es si el público irá con la mente abierta y cómo digerirá a Paapa Essiedu como Snape.",
         "SensaCine, por su parte, no se anda con rodeos en su crítica: «Es totalmente innecesaria, pero funcionará y será todo un éxito». El texto aplaude a los jóvenes protagonistas, valora que la serie tenga tiempo para desarrollar personajes que las películas apenas tocaban —pone como ejemplo a Petunia, con más arco gracias a Bel Powley— y celebra una Diagon Alley digna de la saga, un Dumbledore más divertido y una McGonagall estupenda, aunque recuerda que Maggie Smith es muy difícil de superar. También señala que Hogwarts parece más pequeño que en el cine y que, fuera de la pantalla, la sombra de las opiniones de Rowling sigue pesando.",
-        "La ausencia de Rowling sigue marcando el regreso a Hogwarts. Desde 2020, sus posiciones sobre los derechos de las personas trans han abierto una distancia pública con Daniel Radcliffe, Emma Watson y Rupert Grint, que salieron en defensa de las personas trans; la autora llegó a decir en 2024 que no perdonaría a Radcliffe y Watson si se disculpasen. La serie, mientras, se mide ya con la nostalgia de ocho películas y con la exigencia de una adaptación más fiel a los libros. En este zine lo dibujamos con una varita, unas gafas redondas y un rayo: porque la magia también se hereda, aunque quien la escribió prefiera no pisar la alfombra roja.",
+        "La duda sobre si el público acompañaría ya está resuelta: la serie estrena como ninguna antes. El primer capítulo reunió 46,8 millones de espectadores globales en sus tres primeros días, la mejor apertura en la historia de HBO y HBO Max, y el segundo sumó 43,1 millones en el mismo margen. El dato mezcla la medición de Nielsen del canal de pago con el recuento interno de reproducciones de la plataforma, y queda muy por encima de los 28,8 millones de 'House of the Dragon' —cuya tercera temporada abrió en verano con 21,5—, los 21,6 de 'The Last of Us', los 11,1 de 'A Knight of the Seven Kingdoms' o los 9,3 de 'Lanterns'. La serie ayudó además a batir el récord de altas de suscriptor en 24 horas y las películas originales subieron un 110% de una semana a otra, su mejor semana siempre en el servicio. Casey Bloys, copresidente y director de contenidos de Skydance Direct-to-Consumer, lo admitió en un comunicado: «Superó incluso nuestras mayores expectativas». Los ocho episodios siguen los domingos a las 20:00 ET —lunes en España— hasta el 7 de febrero, con un 75% en Rotten Tomatoes sobre 28 reseñas. Rowling, ausente en Leicester Square, sigue siendo el fantasma del estreno: en este zine la dibujamos con varita, gafas redondas y un rayo, porque la magia también se hereda, aunque quien la escribió prefiera no pisar la alfombra roja.",
       ],
-      quote: '«Es totalmente innecesaria, pero funcionará y será todo un éxito», resume SensaCine.',
+      quote: '«Superó incluso nuestras mayores expectativas», reconoció Casey Bloys tras el estreno récord.',
     },
     en: {
-      title: "'Harry Potter' is now on HBO Max: reviews split between book fidelity and unnecessary nostalgia",
-      deck: `HBO Max released the first two of its eight episodes on December 25; the rest arrive weekly in Spain from January 4. Critics praise the child cast and a Diagon Alley worthy of the saga, welcome the slower pace and argue over whether the series was necessary or whether Paapa Essiedu pays for being Snape.`,
+      title: "'Harry Potter' is now on HBO Max: 46.8 million viewers make it the biggest debut in HBO history",
+      deck: `HBO Max released the first two of its eight episodes on December 25 and episode one pulled 46.8 million global viewers in three days, an all-time record for the network. Critics praise the child cast and the slower pace and argue over whether the series was necessary; the rest arrive Sundays at 8 p.m. ET, Mondays in Spain, through February 7.`,
       body: [
         `The new 'Harry Potter' is already on HBO Max. The series released its first two episodes on Friday, December 25, unveiled a week earlier in Leicester Square with J. K. Rowling absent, and the rest of the first season will arrive in Spain every Monday from January 4. There are eight episodes in total, the first two adapt 'Harry Potter and the Philosopher's Stone', the show was developed by Francesca Gardiner and Mark Mylod and Rowling remains an executive producer; the network's plan is to adapt all seven books over a decade. The lead trio is new: Dominic McLaughlin, Arabella Stanton and Alastair Stout came out of a casting process that saw around 40,000 children.`,
         `The first wave of reviews has already watched the two chapters. Vertele frames it as 'four wins and one doubt': page-by-page fidelity to the book, room to breathe — more than eight hours of series against the two and a half hours of the first film; the first episode runs over an hour and adapts some 60 pages that the movie covered in about 20 minutes —, the child cast and a carefully drawn 1990s 'muggle' atmosphere. It also highlights the signings of Lox Pratt as Draco and Rory Wilmot as Neville. The doubt is whether audiences will come with an open mind and how they will take Paapa Essiedu as Snape.`,
         `SensaCine, for its part, pulls no punches in its review: 'It is entirely unnecessary, but it will work and it will be a hit.' The piece praises the young leads, values the series having time to develop characters the films barely touched — it cites Petunia, given more of an arc by Bel Powley — and welcomes a Diagon Alley worthy of the saga, a funnier Dumbledore and a great McGonagall, though it notes Maggie Smith is very hard to beat. It also points out that Hogwarts looks smaller than on film and that, off screen, the shadow of Rowling's views still weighs.`,
-        `Rowling's absence continues to mark the return to Hogwarts. Since 2020, her positions on transgender rights have opened a public rift with Daniel Radcliffe, Emma Watson and Rupert Grint, who spoke up in defence of trans people; in 2024 the author said she would not forgive Radcliffe and Watson if they apologised. The series, meanwhile, is already being measured against the nostalgia of eight films and the demand for a more faithful adaptation of the books. In this zine we draw it with a wand, round glasses and a lightning bolt: because magic is inherited too, even if the person who wrote it would rather not step on the red carpet.`,
+        `The doubt about whether audiences would show up is settled: the series debuts like nothing before it. The first chapter gathered 46.8 million global viewers in its first three days, the best opening in the history of HBO and HBO Max, and the second added 43.1 million in the same window. The figure blends Nielsen's measurement of the pay channel with the platform's internal stream count, and sits far above the 28.8 million of 'House of the Dragon' — whose third season opened in the summer at 21.5 —, the 21.6 million of 'The Last of Us', the 11.1 million of 'A Knight of the Seven Kingdoms' or the 9.3 million of 'Lanterns'. The show also helped set a record for subscriber sign-ups within 24 hours, while the original films jumped 110% week to week for their best week ever on the service. Casey Bloys, co-chair and chief content officer of Skydance Direct-to-Consumer, admitted in a statement: 'The embrace of this story across the world exceeded even our highest expectations.' The eight episodes continue Sundays at 8 p.m. ET — Mondays in Spain — through February 7, with a 75% on Rotten Tomatoes across 28 reviews. Rowling, absent in Leicester Square, remains the ghost at the premiere: in this zine we draw her wizard school with a wand, round glasses and a lightning bolt, because magic is inherited too, even if the person who wrote it would rather not step on the red carpet.`,
       ],
-      quote: `'It is entirely unnecessary, but it will work and it will be a hit,' SensaCine sums up.`,
+      quote: `'The embrace of this story across the world exceeded even our highest expectations,' Casey Bloys conceded after the record debut.`,
     },
   },
   {
@@ -2296,6 +2414,13 @@ export interface AgendaEvent {
 
 export const CULTURA_AGENDA: AgendaEvent[] = [
   {
+    name: 'La casa de la música · RTVE (Nochevieja)',
+    kanji: '楽',
+    place: 'La 1 · RTVE Play · 23:00',
+    window: { es: '31 DIC 2026 · 23:00', en: 'DEC 31, 2026 · 11:00 p.m.' },
+    url: 'https://www.rtve.es/play/noticias/20261230/bisbal-estopa-judeline-casa-musica-2026/17375945.shtml',
+  },
+  {
     name: 'Campanadas · Atresmedia (Pedroche y Chicote)',
     kanji: '鐘',
     place: 'Antena 3 · laSexta · Atresplayer',
@@ -2315,6 +2440,13 @@ export const CULTURA_AGENDA: AgendaEvent[] = [
     place: 'Netflix · España',
     window: { es: '1 ENE 2027 · confirmado', en: 'JAN 1, 2027 · confirmed' },
     url: 'https://about.netflix.com/es_es/news/netflix-presents-the-official-trailer-and-new-images-of-the-second-season-of-old-dog-new-tricks',
+  },
+  {
+    name: 'El problema de los 3 cuerpos · T2 · Netflix',
+    kanji: '星',
+    place: 'Netflix · España',
+    window: { es: '14 ENE 2027 · confirmado', en: 'JAN 14, 2027 · confirmed' },
+    url: 'https://cincodias.elpais.com/smartlife/smart-tv/2026-12-29/todos-los-estrenos-de-netflix-en-enero-de-2027-peliculas-y-series-que-no-debes-perderte.html',
   },
   {
     name: 'Oscar 2027 · 99ª edición: nominaciones y gala',
@@ -2507,6 +2639,12 @@ export const CULTURA_UI = {
     heroCta2: 'La temporada',
     heroVertical: 'シネマ・ドラマ・テレビ',
     ticker: [
+      'Gala Inocente 2026 · mínimo histórico: 11,3% y 768.000 espectadores en La 1',
+      'En tierra lejana · 11,3% y 842.000 ganan la noche del lunes por 9 décimas',
+      '28 dic · Antena 3 12,7% líder y La hora de La 1 23,1% con el ataque a Cuba',
+      'Audiencias 2026 · La 1 cierra el año como líder con 12,8%, primera vez en 15 años',
+      'La casa de la música · 31 dic, 23:00: Estopa, Bisbal, Alborán, Turizo, Cuevas y Judeline',
+      'Harry Potter · récord: 46,8 M de espectadores globales en sus tres primeros días',
       'Taquilla 25–27 dic · 10.287.854 € el último fin de semana de 2026',
       'Doomsday · número 1 por segundo finde y ya 21.088.007 € en España',
       'Campanadas · Atresmedia homenajea La bola negra en el gráfico de las uvas',
@@ -2616,6 +2754,12 @@ export const CULTURA_UI = {
     heroCta2: 'The season',
     heroVertical: 'シネマ・ドラマ・テレビ',
     ticker: [
+      'Gala Inocente 2026 · all-time low: 11.3% and 768,000 viewers on La 1',
+      'En tierra lejana · 11.3% and 842,000 take Monday night by nine tenths',
+      'Dec 28 · Antena 3 leads with 12.7%; La hora de La 1 hits 23.1% on the Cuba strike',
+      '2026 ratings · La 1 ends the year as leader at 12.8%, its first time in 15 years',
+      'La casa de la música · Dec 31, 11 p.m.: Estopa, Bisbal, Alborán, Turizo, Cuevas, Judeline',
+      'Harry Potter · record: 46.8 M global viewers in its first three days',
       'Box office Dec 25-27 · €10,287,854 in the last weekend of 2026',
       'Doomsday · number one for a second weekend, €21,088,007 in Spain',
       "New Year's Eve · Atresmedia toasts La bola negra in the grapes sketch",
